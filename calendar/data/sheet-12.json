@@ -1,0 +1,220 @@
+{
+ "page": 12,
+ "en": {
+  "month": "September 2026",
+  "grade": "Grade 6",
+  "title": "Classifying objects based on hardness and softness",
+  "intro": "We use many different objects in daily life. Some objects can be easily pressed, bent or scratched. We call these soft objects. Some objects cannot be easily pressed, bent or scratched. We call these hard objects. In this activity, let us test different objects and identify and classify them as soft or hard.",
+  "materials": [
+   "Iron nails",
+   "Sponge",
+   "Chalk",
+   "Iron piece",
+   "Wax candle",
+   "Soap",
+   "Ball",
+   "Wooden piece"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the objects",
+    "d": "Arrange on the table separately the different objects to be tested. Observe the shape, material and surface of each object."
+   },
+   {
+    "t": "Test by pressing",
+    "d": "Hold each object in your hand one by one and press it carefully. Observe whether there is a change in the shape or form of the object when it is pressed, and how easily it gets pressed."
+   },
+   {
+    "t": "Test by scratching",
+    "d": "Using an iron nail or a coin, scratch the surface of each object carefully. Observe whether a scratch appears on the surface and how easily it appears. While testing, do not press the nail with too much force."
+   },
+   {
+    "t": "Observe and compare",
+    "d": "Record clearly the changes seen when objects are pressed and scratched. Write down your results based on your own observation."
+   },
+   {
+    "t": "Classify",
+    "d": "Compare your observation results and classify the objects as soft, medium soft and hard. Identify the objects that can be easily pressed or scratched as soft, the objects that show slight change as medium soft, and the objects that cannot be easily pressed or scratched as hard."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Sample object",
+    "When pressed by hand",
+    "When scratched with a nail",
+    "Classification"
+   ],
+   "rows": [
+    [
+     "1",
+     "Sponge",
+     "Gets pressed easily",
+     "No scratch appears",
+     "Soft object"
+    ],
+    [
+     "2",
+     "Iron piece",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Wax candle",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Wooden piece",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Chalk",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Why are soft materials used to make cushions and pillows?",
+   "Why are hard materials like stone, brick and iron used to build buildings?",
+   "Can all objects be classified only as \"soft\" and \"hard\"? Why?",
+   "Identify any two soft and two hard objects around you.",
+   "If an object is easy to scratch, what kind of object could it be? Give an example."
+  ],
+  "tryit": "Take a dry lump of clay and a burnt brick, and soak both separately in water for a little while. Then take them out of the water and press both carefully by hand. Observe which object has become softer and which is harder. Compare the difference seen in their hardness and record your observation.",
+  "outcomes": [
+   "Practical skill: By testing various objects through pressing and scratching, they observe their properties, record the results and classify them as soft and hard objects.",
+   "Scientific understanding: Understand that the softness and hardness of objects can be identified based on the changes that occur when they are pressed or scratched.",
+   "Connection to daily life: Understand that various objects such as cushions, bricks, buildings and tools are made by selecting soft or hard objects according to their properties."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "सितंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "वस्तुओं का कठोरता और कोमलता के आधार पर वर्गीकरण",
+  "intro": "हम रोज़मर्रा के जीवन में कई तरह की वस्तुओं का उपयोग करते हैं। कुछ वस्तुओं को आसानी से दबाया, मोड़ा या खरोंचा जा सकता है। इन्हें हम मुलायम वस्तुएँ कहते हैं। कुछ वस्तुओं को आसानी से दबाना, मोड़ना या खरोंचना संभव नहीं होता। इन्हें हम कठोर वस्तुएँ कहते हैं। इस गतिविधि में विभिन्न वस्तुओं की जाँच करके पहचानें कि वे मुलायम हैं या कठोर और उनका वर्गीकरण करें।",
+  "materials": [
+   "लोहे की कीलें",
+   "स्पंज",
+   "चॉक",
+   "लोहे का टुकड़ा",
+   "मोम की बत्ती",
+   "साबुन",
+   "गेंद",
+   "लकड़ी का टुकड़ा"
+  ],
+  "steps": [
+   {
+    "t": "वस्तुओं को तैयार करें",
+    "d": "जाँच की जाने वाली अलग-अलग वस्तुओं को मेज़ पर अलग-अलग रखें। हर वस्तु का आकार, पदार्थ और सतह देखें।"
+   },
+   {
+    "t": "दबाकर देखें",
+    "d": "हर वस्तु को एक-एक करके हाथ में लेकर सावधानी से दबाएँ। देखें कि दबाने पर वस्तु के आकार या रूप में बदलाव होता है या नहीं और वह कितनी आसानी से दबती है।"
+   },
+   {
+    "t": "खरोंचकर देखें",
+    "d": "लोहे की कील या सिक्के से हर वस्तु की सतह को सावधानी से खरोंचें। देखें कि सतह पर खरोंच पड़ती है या नहीं और कितनी आसानी से पड़ती है। जाँच करते समय कील को बहुत ज़ोर से न दबाएँ।"
+   },
+   {
+    "t": "निरीक्षण करें और तुलना करें",
+    "d": "वस्तुओं को दबाने और खरोंचने पर दिखने वाले बदलावों को स्पष्ट रूप से दर्ज करें। अपने निरीक्षण के आधार पर परिणाम लिखें।"
+   },
+   {
+    "t": "वर्गीकरण करें",
+    "d": "अपने निरीक्षण के परिणामों की तुलना करके वस्तुओं को मुलायम, मध्यम मुलायम और कठोर में वर्गीकृत करें। जो वस्तुएँ आसानी से दबती या खरोंची जाती हैं उन्हें मुलायम, जिनमें थोड़ा बदलाव दिखता है उन्हें मध्यम मुलायम और जिन्हें आसानी से दबाया या खरोंचा नहीं जा सकता उन्हें कठोर पहचानें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "नमूना वस्तु",
+    "हाथ से दबाने पर",
+    "कील से खरोंचने पर",
+    "वर्गीकरण"
+   ],
+   "rows": [
+    [
+     "1",
+     "स्पंज",
+     "आसानी से दब जाता है",
+     "खरोंच नहीं पड़ती",
+     "मुलायम वस्तु"
+    ],
+    [
+     "2",
+     "लोहे का टुकड़ा",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "मोम की बत्ती",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "लकड़ी का टुकड़ा",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "चॉक",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "तकिए और गद्दे बनाने के लिए मुलायम पदार्थों का उपयोग क्यों किया जाता है?",
+   "इमारतें बनाने के लिए पत्थर, ईंट और लोहे जैसी कठोर वस्तुओं का उपयोग क्यों किया जाता है?",
+   "क्या सभी वस्तुओं को केवल \"मुलायम\" और \"कठोर\" में ही बाँटा जा सकता है? क्यों?",
+   "अपने आस-पास की किन्हीं दो मुलायम और दो कठोर वस्तुओं को पहचानें।",
+   "यदि कोई वस्तु आसानी से खरोंची जा सकती है, तो वह किस प्रकार की वस्तु हो सकती है? एक उदाहरण दें।"
+  ],
+  "tryit": "सूखी मिट्टी का एक ढेला और पकी हुई ईंट लें और दोनों को अलग-अलग थोड़ी देर पानी में भिगो दें। फिर उन्हें पानी से निकालकर दोनों को हाथ से सावधानी से दबाएँ। देखें कि कौन-सी वस्तु अधिक मुलायम हो गई है और कौन-सी अधिक कठोर है। दोनों की कठोरता में दिखने वाले अंतर की तुलना करें और अपना निरीक्षण दर्ज करें।",
+  "outcomes": [
+   "प्रायोगिक कौशल: विभिन्न वस्तुओं को दबाकर और खरोंचकर उनके गुणों का निरीक्षण करते हैं, परिणाम दर्ज करते हैं और उन्हें मुलायम तथा कठोर वस्तुओं में वर्गीकृत करते हैं।",
+   "वैज्ञानिक समझ: समझते हैं कि वस्तुओं की कोमलता और कठोरता को उन्हें दबाने या खरोंचने पर होने वाले बदलावों के आधार पर पहचाना जा सकता है।",
+   "दैनिक जीवन से संबंध: समझते हैं कि तकिए, ईंट, इमारतें, औज़ार जैसी अनेक वस्तुएँ उनके गुणों के अनुसार मुलायम या कठोर वस्तुओं को चुनकर बनाई जाती हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat12.webp",
+  "centers": [
+   8.1,
+   21.1,
+   34.0,
+   49.2,
+   59.9,
+   70.4,
+   79.7,
+   93.0
+  ],
+  "aspect": 8.679,
+  "qr": [
+   "calendar/img/qr12_1.webp"
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "page": 26,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 7",
+  "title": "Transpiration - Experiment to see water vapour released from leaves",
+  "intro": "We know that plants absorb water through their roots and carry it to the leaves through tubes called xylem. But plants do not use all the water for photosynthesis; a large amount of water is released into the atmosphere as vapour through the stomata (pores) of the leaves. This process is called 'Transpiration'. In this activity, a transparent plastic sheet is used to see directly and prove the release of water vapour from leaves.",
+  "materials": [
+   "A well-grown plant",
+   "Two transparent polythene bags",
+   "Thread",
+   "Rubber bands"
+  ],
+  "steps": [
+   {
+    "t": "Choosing the branches",
+    "d": "Select two branches of the plant in a sunny place. Choose the first branch with 8-10 healthy green leaves; for the second, remove the leaves (or keep only a bare stem). Make sure both branches are in the same container."
+   },
+   {
+    "t": "Tying the bags",
+    "d": "Cover the branch of plant A that has leaves with transparent bag A and tie the mouth tightly with thread so that air cannot pass. Make sure there are no water drops inside the bag. It is important to tie it securely so that the water vapour inside does not escape."
+   },
+   {
+    "t": "Tying the control bag",
+    "d": "Tie transparent bag B in the same way (with air) over the branch without leaves (or an empty branch). This helps to compare and see the result of the experiment."
+   },
+   {
+    "t": "Keeping in sunlight",
+    "d": "Keep this setup in sunlight for 2 to 3 hours. Observe the inside of the bags once every hour. In the sunshine, transpiration from the leaves of the branch goes on faster."
+   },
+   {
+    "t": "Observing the water drops",
+    "d": "After 3 hours, carefully check the inside of bag A and bag B. Note in which bag water drops (like fine dew) have collected. Write down the difference between the two bags in your notebook."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "S.No.",
+    "Bag/branch details",
+    "Total seeds",
+    "After 1 hour",
+    "Observation after 3 hours"
+   ],
+   "rows": [
+    [
+     "1",
+     "Bag A",
+     "Branch with leaves",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Bag B",
+     "Branch without leaves",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Where did the water drops seen inside bag A come from?",
+   "Why are water drops not seen in bag B, which has no leaves?",
+   "What are the tiny pores that help water go out of the leaves of a plant called?",
+   "How does transpiration help the plant to pull water up from the roots?",
+   "Why is the rate of transpiration lower at night than in the hot afternoon?"
+  ],
+  "tryit": "At home, take two identical transparent bags, tie one over a branch of the same plant kept in the sun and the other over a branch in the shade. After 2 hours, observe in which bag more water drops have collected, and record the relationship between temperature and the amount of water vapour.",
+  "outcomes": [
+   "Students understand that plants release water as vapour through their leaves, a process called transpiration.",
+   "They learn that transpiration works like a suction pull that helps water rise from the roots to the leaves.",
+   "They recognise the important role of trees and plants in giving water vapour to the atmosphere in the water cycle.",
+   "They learn the importance of a control setup (bag B) in a scientific experiment."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 7",
+  "title": "वाष्पोत्सर्जन - पत्तियों से निकलती जलवाष्प देखने का प्रयोग",
+  "intro": "हम जानते हैं कि पौधे जड़ों से पानी सोखकर जाइलम नामक नलिकाओं से पत्तियों तक पहुँचाते हैं। लेकिन पौधे सारा पानी प्रकाश संश्लेषण में नहीं लगाते; पानी की काफ़ी मात्रा पत्तियों के रंध्रों (स्टोमेटा) से जलवाष्प के रूप में वातावरण में निकल जाती है। इस क्रिया को 'वाष्पोत्सर्जन' (Transpiration) कहते हैं। इस गतिविधि में पारदर्शी प्लास्टिक की थैली की मदद से पत्तियों से जलवाष्प निकलने को सीधे देखकर सिद्ध किया जाता है।",
+  "materials": [
+   "अच्छी तरह उगा हुआ पौधा",
+   "दो पारदर्शी पॉलीथीन की थैलियाँ",
+   "धागा",
+   "रबर बैंड"
+  ],
+  "steps": [
+   {
+    "t": "टहनियों का चयन",
+    "d": "धूप वाली जगह पर रखे पौधे की दो टहनियाँ चुनें। पहली टहनी ऐसी लें जिस पर 8-10 स्वस्थ हरी पत्तियाँ हों; दूसरी टहनी की पत्तियाँ हटा दें (या केवल डंठल रखें)। ध्यान रखें कि दोनों टहनियाँ एक ही बर्तन में हों।"
+   },
+   {
+    "t": "थैलियाँ बाँधना",
+    "d": "पौधे A की पत्तियों वाली टहनी पर पारदर्शी थैली A चढ़ाएँ और मुँह को धागे से कसकर बाँधें ताकि हवा न निकले। देख लें कि थैली के अंदर पानी की बूँदें न हों। मज़बूती से बाँधना ज़रूरी है ताकि अंदर की जलवाष्प बाहर न जाए।"
+   },
+   {
+    "t": "नियंत्रित थैली बाँधना",
+    "d": "बिना पत्तियों वाली (या खाली) टहनी पर पारदर्शी थैली B इसी तरह (हवा के साथ) बाँधें। इससे प्रयोग के परिणाम की तुलना करने में मदद मिलती है।"
+   },
+   {
+    "t": "धूप में रखना",
+    "d": "इस व्यवस्था को 2 से 3 घंटे धूप में रखें। हर घंटे थैलियों के अंदर के हिस्से को देखें। तेज़ धूप में पत्तियों से वाष्पोत्सर्जन की क्रिया जल्दी होती है।"
+   },
+   {
+    "t": "पानी की बूँदों का अवलोकन",
+    "d": "3 घंटे बाद थैली A और थैली B के अंदर ध्यान से जाँचें। देखें कि किस थैली के अंदर महीन ओस जैसी छोटी बूँदें जमा हुई हैं। दोनों थैलियों का अंतर अपनी नोटबुक में लिखें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "थैली/टहनी का विवरण",
+    "कुल बीज",
+    "1 घंटे बाद",
+    "3 घंटे बाद का अवलोकन"
+   ],
+   "rows": [
+    [
+     "1",
+     "थैली A",
+     "पत्तियों वाली टहनी",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "थैली B",
+     "बिना पत्तियों वाली टहनी",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "थैली A के अंदर दिखी पानी की बूँदें कहाँ से आईं?",
+   "बिना पत्तियों वाली थैली B में पानी की बूँदें क्यों नहीं दिखीं?",
+   "पौधे की पत्तियों से पानी बाहर निकालने में मदद करने वाले सूक्ष्म छिद्रों को क्या कहते हैं?",
+   "वाष्पोत्सर्जन पौधे को जड़ों से पानी ऊपर खींचने में कैसे मदद करता है?",
+   "गर्म दोपहर की तुलना में रात में वाष्पोत्सर्जन की दर कम क्यों होती है?"
+  ],
+  "tryit": "घर पर दो एक जैसी पारदर्शी थैलियाँ लें। एक थैली को धूप में रखे पौधे की टहनी पर और दूसरी को छाँव में रखे उसी पौधे की टहनी पर बाँधें। 2 घंटे बाद देखें कि किस थैली में अधिक पानी की बूँदें जमा हुईं और तापमान तथा जलवाष्प की मात्रा के संबंध को दर्ज करें।",
+  "outcomes": [
+   "विद्यार्थी समझते हैं कि पौधे पत्तियों से जलवाष्प के रूप में पानी छोड़ते हैं, जिसे वाष्पोत्सर्जन कहते हैं।",
+   "वे जानते हैं कि वाष्पोत्सर्जन एक चूषण बल (Suction pull) की तरह काम करता है जो जड़ों से पत्तियों तक पानी चढ़ाने में मदद करता है।",
+   "वे जलचक्र (Water cycle) में पेड़-पौधों द्वारा वातावरण को जलवाष्प देने की महत्वपूर्ण भूमिका को पहचानते हैं।",
+   "वे वैज्ञानिक प्रयोग में नियंत्रित व्यवस्था (Control setup - थैली B) का महत्व सीखते हैं।"
+  ],
+  "resourcesNote": "मूल पत्रक पर दिए गए QR कोड स्कैन करके वीडियो संसाधन देखें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat26.webp",
+  "centers": [
+   9.4,
+   33.3,
+   60.4,
+   86.3
+  ],
+  "aspect": 8.205,
+  "qr": [
+   "calendar/img/qr26_1.webp",
+   "calendar/img/qr26_2.webp"
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "page": 2,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 6",
+  "title": "Exploring Magnets",
+  "intro": "Magnets attract magnetic materials such as iron and steel. In this experiment, let us make a Magic Science toy, in which a spinning top (Magnetic Top) is made by placing a magnet inside a half-cut plastic ball, and it moves and turns on a steel wire or cycle spoke through the magnetic force and the force of friction, without any direct touch.",
+  "materials": [
+   "Plastic ball",
+   "Horseshoe-shaped magnet",
+   "Cycle spoke",
+   "Thin aluminium sheet",
+   "Paper colour wheel",
+   "Glue / Gum"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the top",
+    "d": "Cut the plastic ball in half, apply gum on the inside of its bottom part, and stick a small round magnet firmly."
+   },
+   {
+    "t": "Attach the colour wheel",
+    "d": "Stick a paper wheel with different colours on top of the magnet using gum (Color Wheel). Now the 'magnetic top' is ready."
+   },
+   {
+    "t": "Spoke test",
+    "d": "Place the top prepared on a cycle spoke and move the spoke up and down. Observe how the top sticks to the metal spoke and turns like a top by rolling."
+   },
+   {
+    "t": "Aluminium sheet and wire track",
+    "d": "Stick a steel wire in an S shape (S-curve) on the back of the aluminium sheet with tape. Mark with a pencil the path on the front of the sheet where the wire is."
+   },
+   {
+    "t": "Track movement",
+    "d": "Place the top on the aluminium sheet and tilt the sheet slightly. Although the magnet does not stick to aluminium, the top moves, turning along the path marked by the attraction of the steel wire below."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Material / situation used",
+    "Was the magnet attracted? (Yes / No)",
+    "Movement of the top (Observation)"
+   ],
+   "rows": [
+    [
+     "1",
+     "Cycle spoke (steel)",
+     "Yes",
+     "The top rolls along the whole length of the spoke and turns easily."
+    ],
+    [
+     "2",
+     "Thin aluminium sheet",
+     "No",
+     "It does not stick directly, and slips down."
+    ],
+    [
+     "3",
+     "Steel wire stuck below the sheet",
+     "Yes",
+     "Even though it is on the sheet, the top moves only along the fixed path because of the attraction of the wire below."
+    ]
+   ]
+  },
+  "questions": [
+   "Although the magnet does not stick to the aluminium sheet, what is the reason that the top placed on the sheet moves only along a particular path?",
+   "When the cycle spoke is moved up and down, which property of the magnet makes the top move forward by turning without slipping and falling?",
+   "Of the steel wire and the aluminium sheet used in this experiment, which is a magnetic material and which is a non-magnetic material?",
+   "Give examples of 2 devices that work using magnetic attraction in daily life."
+  ],
+  "tryit": "On a piece of cardboard (Cardboard) available in your house or on a thin plastic sheet, make different shaped Zig-Zag paths with a steel wire/wire below, and play and test by making this magnetic top run along those paths!",
+  "outcomes": [
+   "Identification: Students experimentally identify the difference between magnetic (steel/iron) and non-magnetic (aluminium/plastic) materials.",
+   "Experimental test: Students test and learn that magnetic force works through any medium (aluminium sheet).",
+   "STEM application: Students design their own games that move using magnetic force and friction."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 6",
+  "title": "चुंबकों की खोज",
+  "intro": "चुंबक लोहा, स्टील आदि चुंबकीय वस्तुओं को आकर्षित करते हैं। इस प्रयोग में, हम एक जादुई विज्ञान खिलौना बनाएँगे, जिसमें आधी कटी प्लास्टिक की गेंद में चुंबक लगाकर लट्टू (Magnetic Top) बनाया जाता है, और वह बिना किसी सीधे स्पर्श के, चुंबकीय बल और घर्षण बल के कारण स्टील के तार या साइकिल की तीली पर चलता और घूमता है।",
+  "materials": [
+   "प्लास्टिक की गेंद",
+   "घोड़े की नाल के आकार का चुंबक",
+   "साइकिल की तीली",
+   "पतली एल्यूमीनियम की चादर",
+   "रंगीन कागज़ का चक्र",
+   "गोंद / गम"
+  ],
+  "steps": [
+   {
+    "t": "लट्टू तैयार कीजिए",
+    "d": "प्लास्टिक की गेंद को आधा काट लीजिए, उसके निचले हिस्से के अंदर गम लगाकर एक छोटा गोल चुंबक मज़बूती से चिपका दीजिए।"
+   },
+   {
+    "t": "रंगीन चक्र जोड़िए",
+    "d": "चुंबक के ऊपर अलग-अलग रंगों वाला कागज़ का चक्र (Color Wheel) गम से चिपकाइए। अब 'चुंबकीय लट्टू' तैयार है।"
+   },
+   {
+    "t": "तीली की जाँच",
+    "d": "तैयार लट्टू को साइकिल की तीली पर रखकर तीली को ऊपर-नीचे कीजिए। देखिए कि लट्टू धातु की तीली से चिपककर लुढ़कते हुए लट्टू की तरह कैसे घूमता है।"
+   },
+   {
+    "t": "एल्यूमीनियम की चादर और तार का मार्ग",
+    "d": "एल्यूमीनियम की चादर के पीछे स्टील के तार को S आकार (S-curve) में टेप से चिपकाइए। चादर के सामने जहाँ तार है, उस मार्ग को पेंसिल से चिह्नित कीजिए।"
+   },
+   {
+    "t": "ट्रैक पर गति",
+    "d": "लट्टू को एल्यूमीनियम की चादर पर रखकर चादर को थोड़ा झुकाइए। एल्यूमीनियम से चुंबक नहीं चिपकता, फिर भी नीचे के स्टील के तार के आकर्षण से लट्टू चिह्नित मार्ग पर घूमता हुआ चलता है।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "उपयोग की गई सामग्री / स्थिति",
+    "क्या चुंबक आकर्षित हुआ? (हाँ / नहीं)",
+    "लट्टू की गति (Observation)"
+   ],
+   "rows": [
+    [
+     "1",
+     "साइकिल की तीली (स्टील)",
+     "हाँ",
+     "लट्टू तीली की पूरी लंबाई पर लुढ़कता है और आसानी से घूमता है।"
+    ],
+    [
+     "2",
+     "पतली एल्यूमीनियम की चादर",
+     "नहीं",
+     "सीधे चिपकता नहीं, फिसलकर नीचे गिर जाता है।"
+    ],
+    [
+     "3",
+     "चादर के नीचे चिपकाया गया स्टील का तार",
+     "हाँ",
+     "चादर के ऊपर होने पर भी, नीचे के तार के आकर्षण के कारण लट्टू निर्धारित मार्ग पर ही चलता है।"
+    ]
+   ]
+  },
+  "questions": [
+   "एल्यूमीनियम की चादर से चुंबक नहीं चिपकता, फिर भी चादर पर रखा लट्टू केवल एक विशेष मार्ग पर ही क्यों चलता है?",
+   "तीली को ऊपर-नीचे करने पर लट्टू फिसलकर गिरे बिना घूमते हुए आगे बढ़ता है, इसमें चुंबक का कौन-सा गुण कारण है?",
+   "इस प्रयोग में उपयोग किए गए स्टील के तार और एल्यूमीनियम की चादर में से कौन-सी चुंबकीय वस्तु है और कौन-सी अचुंबकीय वस्तु?",
+   "दैनिक जीवन में चुंबकीय आकर्षण से काम करने वाले 2 उपकरणों के उदाहरण दीजिए।"
+  ],
+  "tryit": "अपने घर में उपलब्ध मोटे कागज़ (Cardboard) या पतली प्लास्टिक की चादर पर नीचे स्टील के तार/तार से अलग-अलग आकार के ज़िग-ज़ैग (Zig-Zag) मार्ग बनाइए, और इस चुंबकीय लट्टू को उन मार्गों पर चलाकर खेलिए और जाँचिए!",
+  "outcomes": [
+   "पहचान: विद्यार्थी प्रयोग द्वारा चुंबकीय (स्टील/लोहा) और अचुंबकीय (एल्यूमीनियम/प्लास्टिक) वस्तुओं के बीच का अंतर पहचानते हैं।",
+   "प्रायोगिक जाँच: विद्यार्थी जाँचकर सीखते हैं कि चुंबकीय बल किसी भी माध्यम (एल्यूमीनियम की चादर) के आर-पार काम करता है।",
+   "STEM अनुप्रयोग: विद्यार्थी चुंबकीय बल और घर्षण से चलने वाले अपने खुद के खेल बनाते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन कीजिए।"
+ },
+ "assets": {
+  "even": true,
+  "mat": "calendar/img/mat02.webp",
+  "centers": [
+   8.3,
+   25.0,
+   41.7,
+   58.3,
+   75.0,
+   91.7
+  ],
+  "aspect": 9.353,
+  "qr": [
+   "calendar/img/qr02_1.webp",
+   "calendar/img/qr02_2.webp"
+  ]
+ }
+}

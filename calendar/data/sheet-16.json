@@ -1,0 +1,199 @@
+{
+ "page": 16,
+ "en": {
+  "month": "October 2026",
+  "grade": "Grade 7",
+  "title": "Heat Transfer in Nature",
+  "intro": "In daily life we can notice that things become hot in sunlight and that hot air rises upward. The temperature of water kept in sunlight and in shade may not be the same. Similarly, light objects can move because of the movement of hot air.\nIn this activity, students are divided into two groups. Group 1 measures the temperature of the water in the sunlight and in the shade. Group 2 observes the movement of hot air. Both groups carry out their experiments at the same time, record their observations and compare the results.",
+  "materials": [
+   "Bottles",
+   "Water",
+   "Thin paper",
+   "Thermometer",
+   "Pencil",
+   "Paper and pen",
+   "Candle",
+   "Thread",
+   "Timer"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the materials",
+    "d": "Group 1: Take two identical bottles and fill them with equal amounts of water. Mark them A and B. Group 2: Cut thin paper into a spiral shape, tie a thread to it, and hang the paper spiral from a pencil or a stick."
+   },
+   {
+    "t": "Observe the initial condition",
+    "d": "Group 1: Measure the initial temperature of the water in bottles A and B with a thermometer and record it. Group 2: Observe where the paper spiral is at the start and note whether it is still or moving."
+   },
+   {
+    "t": "Start the experiment",
+    "d": "Group 1: Place bottle A in the sunlight and bottle B in the shade. Keep both bottles at the same time. Group 2: The teacher lights a candle at a safe distance below the paper spiral. The students observe the movement of the paper spiral."
+   },
+   {
+    "t": "Observe the changes",
+    "d": "Group 1: Keep the bottles in the same places for about 20 minutes. Observe the condition of the sunlight and the shade during this time. Group 2: Observe the movement of the paper spiral as the air heated by the candle rises upward. Record the change that happens after lighting the candle."
+   },
+   {
+    "t": "Record and compare the results",
+    "d": "Group 1: After 20 minutes, measure the temperature of the water in both bottles again. Compare the initial and final temperatures. Group 2: Record when the paper spiral started to move and what happened after the candle was lit."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying Results",
+   "cols": [
+    "Sl. No.",
+    "Test / Observation",
+    "Initial condition",
+    "Final condition / Result"
+   ],
+   "rows": [
+    [
+     "1",
+     "Group 1 - Water in sunlight",
+     "Temperature: ____ °C",
+     "Temperature: ____ °C"
+    ],
+    [
+     "2",
+     "Group 1 - Water in shade",
+     "Temperature: ____ °C",
+     "Temperature: ____ °C"
+    ],
+    [
+     "3",
+     "Group 2 - Paper spiral above the candle",
+     "Condition: ____",
+     "Observation of movement: ____"
+    ],
+    [
+     "4",
+     "Comparison of the two groups",
+     "Initial observations",
+     "Final results: ____"
+    ]
+   ]
+  },
+  "questions": [
+   "Why should we place the bottle in the shade to cool the drinking water, instead of putting it directly in the sunlight?",
+   "If you find a difference between the temperature of a stone in the sunlight and a stone in the shade of a tree in the school ground, what is the reason?",
+   "If hot air collects in the upper part of a classroom, how can windows be opened to suit the movement of the air?",
+   "A room in your house becomes hotter in the afternoon. What two steps will you take to reduce the effect of the heat?",
+   "When you put one of two identical water bottles in the sunlight and the other in the shade, what measurements will you examine if the temperatures of the two are not the same?"
+  ],
+  "tryit": "With the help of the teacher, take two identical stones or tiles from around your school or home. Place one in the sunlight and the other in the shade. After a few minutes, compare their temperatures using a thermometer or under the teacher's guidance.\nThen the students of Group 1 and Group 2 share their observations and discuss why there may be a difference in the temperatures of the objects in the sunlight and in the shade.",
+  "outcomes": [
+   "Practical skill: Measuring and recording the temperature of water using a thermometer.",
+   "Scientific understanding: Understanding that the temperature of objects can change because of heat and that hot air can rise upward.",
+   "Analysis and interpretation: Comparing the changes seen in two situations and explaining the results."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अक्टूबर 2026",
+  "grade": "कक्षा 7",
+  "title": "प्रकृति में ऊष्मा का स्थानांतरण",
+  "intro": "हम रोज़मर्रा के जीवन में देखते हैं कि सूर्य की रोशनी में चीज़ें गर्म हो जाती हैं और गर्म हवा ऊपर की ओर उठती है। धूप में और छाँव में रखे पानी का तापमान एक जैसा नहीं होता। इसी तरह, गर्म हवा की गति से हल्की वस्तुएँ हिल सकती हैं।\nइस गतिविधि में विद्यार्थियों को दो समूहों में बाँटा जाता है। समूह 1 धूप और छाँव में रखे पानी का तापमान मापता है। समूह 2 गर्म हवा की गति का अवलोकन करता है। दोनों समूह एक ही समय पर अपने प्रयोग करते हैं, अवलोकन दर्ज करते हैं और परिणामों की तुलना करते हैं।",
+  "materials": [
+   "बोतलें",
+   "पानी",
+   "पतला कागज़",
+   "थर्मामीटर",
+   "पेंसिल",
+   "कागज़ और पेन",
+   "मोमबत्ती",
+   "धागा",
+   "टाइमर"
+  ],
+  "steps": [
+   {
+    "t": "सामग्री तैयार करें",
+    "d": "समूह 1: दो एक जैसी बोतलें लें और उनमें बराबर मात्रा में पानी भरें। उन्हें A और B नाम दें। समूह 2: पतले कागज़ को सर्पिल (कुंडली) के आकार में काटें, उसमें धागा बाँधें और कागज़ की कुंडली को पेंसिल या डंडी से लटका दें।"
+   },
+   {
+    "t": "प्रारंभिक स्थिति देखें",
+    "d": "समूह 1: थर्मामीटर से बोतल A और B के पानी का प्रारंभिक तापमान मापें और दर्ज करें। समूह 2: शुरुआत में कागज़ की कुंडली कहाँ है, यह देखें और नोट करें कि वह स्थिर है या हिल रही है।"
+   },
+   {
+    "t": "प्रयोग शुरू करें",
+    "d": "समूह 1: बोतल A को धूप में और बोतल B को छाँव में रखें। दोनों बोतलें एक ही समय पर रखें। समूह 2: शिक्षक कागज़ की कुंडली के नीचे सुरक्षित दूरी पर मोमबत्ती जलाते हैं। विद्यार्थी कागज़ की कुंडली की गति देखते हैं।"
+   },
+   {
+    "t": "बदलाव देखें",
+    "d": "समूह 1: बोतलों को लगभग 20 मिनट तक उन्हीं जगहों पर रखें। इस अवधि में धूप और छाँव की स्थिति देखें। समूह 2: मोमबत्ती से गर्म हुई हवा के ऊपर उठने पर कागज़ की कुंडली की गति देखें। मोमबत्ती जलाने के बाद जो बदलाव हो, उसे दर्ज करें।"
+   },
+   {
+    "t": "परिणाम दर्ज करें और तुलना करें",
+    "d": "समूह 1: 20 मिनट बाद दोनों बोतलों के पानी का तापमान फिर से मापें। प्रारंभिक और अंतिम तापमान की तुलना करें। समूह 2: दर्ज करें कि कागज़ की कुंडली कब हिलने लगी और मोमबत्ती जलाने के बाद क्या हुआ।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "परीक्षण / अवलोकन",
+    "प्रारंभिक स्थिति",
+    "अंतिम स्थिति / परिणाम"
+   ],
+   "rows": [
+    [
+     "1",
+     "समूह 1 - धूप में रखा पानी",
+     "तापमान: ____ °C",
+     "तापमान: ____ °C"
+    ],
+    [
+     "2",
+     "समूह 1 - छाँव में रखा पानी",
+     "तापमान: ____ °C",
+     "तापमान: ____ °C"
+    ],
+    [
+     "3",
+     "समूह 2 - मोमबत्ती के ऊपर कागज़ की कुंडली",
+     "स्थिति: ____",
+     "गति का अवलोकन: ____"
+    ],
+    [
+     "4",
+     "दोनों समूहों की तुलना",
+     "प्रारंभिक अवलोकन",
+     "अंतिम परिणाम: ____"
+    ]
+   ]
+  },
+  "questions": [
+   "पीने के पानी को ठंडा करने के लिए बोतल को सीधे धूप में रखने के बजाय छाँव में क्यों रखना चाहिए?",
+   "यदि स्कूल के मैदान में धूप में रखे पत्थर और पेड़ की छाँव में रखे पत्थर के तापमान में अंतर दिखे, तो उसका कारण क्या है?",
+   "यदि किसी कक्षा में गर्म हवा ऊपरी भाग में जमा हो रही हो, तो हवा की गति के अनुसार खिड़कियाँ कैसे खोली जा सकती हैं?",
+   "आपके घर का एक कमरा दोपहर में ज़्यादा गर्म हो जाता है। गर्मी का असर कम करने के लिए आप कौन-से दो उपाय अपनाएँगे?",
+   "जब आप दो एक जैसी पानी की बोतलों में से एक को धूप में और दूसरी को छाँव में रखते हैं, और दोनों का तापमान एक जैसा नहीं होता, तो आप कौन-से माप जाँचेंगे?"
+  ],
+  "tryit": "शिक्षक की सहायता से अपने स्कूल या घर के आसपास से दो एक जैसे पत्थर या टाइलें लें। एक को धूप में और दूसरे को छाँव में रखें। कुछ मिनट बाद थर्मामीटर से या शिक्षक के मार्गदर्शन में उनके तापमान की तुलना करें।\nफिर समूह 1 और समूह 2 के विद्यार्थी अपने अवलोकन साझा करें और चर्चा करें कि धूप और छाँव में रखी वस्तुओं के तापमान में अंतर क्यों हो सकता है।",
+  "outcomes": [
+   "प्रायोगिक कौशल: थर्मामीटर से पानी का तापमान मापना और दर्ज करना।",
+   "वैज्ञानिक समझ: यह समझना कि ऊष्मा के कारण वस्तुओं का तापमान बदल सकता है और गर्म हवा ऊपर की ओर उठ सकती है।",
+   "विश्लेषण और व्याख्या: दो स्थितियों में दिखे बदलावों की तुलना करना और परिणामों की व्याख्या करना।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्र पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat16.webp",
+  "centers": [
+   5.1,
+   16.0,
+   26.2,
+   39.3,
+   50.2,
+   63.9,
+   73.6,
+   84.3,
+   95.0
+  ],
+  "aspect": 8.732,
+  "qr": [
+   "calendar/img/qr16_1.webp"
+  ]
+ }
+}

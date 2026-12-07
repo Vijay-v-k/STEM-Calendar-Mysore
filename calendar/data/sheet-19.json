@@ -1,0 +1,193 @@
+{
+ "page": 19,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 6",
+  "title": "A Journey Through the States of Water",
+  "intro": "The process in which water changes from the liquid state to the gaseous state is called evaporation (Evaporation). Evaporation is faster when water is spread over a large surface. For example, a wet cloth dries faster when spread out than when folded. In this activity, let us put equal amounts of water in vessels of different widths and compare the speed of evaporation.",
+  "materials": [
+   "Bottle caps",
+   "Plastic cups",
+   "Dinner plates",
+   "Water",
+   "Measuring syringe",
+   "Timer",
+   "Marker pen"
+  ],
+  "steps": [
+   {
+    "t": "Arrange the vessels",
+    "d": "Take a small bottle cap (A), an ordinary-width plastic cup (B) and a wide plate (C), and place all three side by side in the same place. Observe that the surface area of the vessels differs from one to another. This makes it possible to compare the speed of evaporation."
+   },
+   {
+    "t": "Measure the water",
+    "d": "Using a measuring syringe, measure exactly 20 ml of water for each vessel and pour it in. Make sure the amount of water is equal in all three vessels. If there is a difference in the amount, the results of the experiment will not be correct."
+   },
+   {
+    "t": "Keep in the sunlight",
+    "d": "Keep all three vessels at the same time in direct sunlight and in a windy place for 2-3 hours. During this time the water evaporates slowly into the air. Make sure the vessels are kept in the same surroundings."
+   },
+   {
+    "t": "Measure the remaining water",
+    "d": "After the given time, take out the three vessels and measure the remaining water in each one separately using the measuring syringe. Record the amount of water in each vessel. Be careful that water does not spill while measuring."
+   },
+   {
+    "t": "Compare and record",
+    "d": "Subtract the amount of water remaining from the 20 ml of water put in at the start. This tells the amount of water that evaporated. Compare in which vessel more water and in which vessel less water has evaporated, and record your observations in your notebook."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying Results",
+   "cols": [
+    "Sl. No.",
+    "Type of vessel",
+    "Initial amount",
+    "Remaining water (example)",
+    "Evaporated water"
+   ],
+   "rows": [
+    [
+     "1",
+     "Small bottle",
+     "20 ml",
+     "18 ml",
+     "2 ml"
+    ],
+    [
+     "2",
+     "Ordinary cup",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Wide plate",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "When the same amount of water is put in a small bottle and a wide plate, in which vessel does the water evaporate faster? Why?",
+   "What difference is there in the speed of evaporation if water is put in a metal vessel instead of a clay pot?",
+   "When the same amount of water is kept in the sunlight and in the shade, what change is seen in the speed of evaporation? Why?",
+   "What is the reason for water evaporating quickly in a windy place? How does the wind affect evaporation?",
+   "If two identical wet cloths are put out to dry, one folded and the other spread out, which cloth dries first? Give the scientific reason."
+  ],
+  "tryit": "At home, take two wide plates and put an equal amount of water in both. Keep one plate directly in the sunlight and the other in the shade for 2-3 hours. After that, measure and compare the amount of water remaining in the two plates.\nRecord your observations and answer these questions: In which plate has more water evaporated? How do sunlight and temperature affect the speed of evaporation? What methods can be followed to reduce evaporation in daily life?",
+  "outcomes": [
+   "They understand the process of evaporation, in which water changes from the liquid state to the gaseous state.",
+   "They learn that evaporation increases as the surface area increases.",
+   "They identify the effect of temperature, wind and humidity on the speed of evaporation.",
+   "They identify and explain examples of evaporation in daily life.",
+   "They develop observation, comparison and analysis skills through the experiment."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "पानी की अवस्थाओं के माध्यम से एक यात्रा",
+  "intro": "पानी के द्रव अवस्था से गैस अवस्था में बदलने की प्रक्रिया को वाष्पीकरण (Evaporation) कहते हैं। जब पानी बड़े क्षेत्र में फैला होता है, तो वाष्पीकरण की गति तेज़ होती है। उदाहरण के लिए, गीला कपड़ा तह करके रखने की तुलना में फैलाकर सुखाने पर जल्दी सूखता है। इस गतिविधि में अलग-अलग चौड़ाई के बर्तनों में बराबर मात्रा में पानी रखकर वाष्पीकरण की गति की तुलना करें।",
+  "materials": [
+   "बोतल के ढक्कन",
+   "प्लास्टिक के कप",
+   "खाने की थालियाँ",
+   "पानी",
+   "मापने वाली सिरिंज",
+   "टाइमर",
+   "मार्कर पेन"
+  ],
+  "steps": [
+   {
+    "t": "बर्तनों को व्यवस्थित करें",
+    "d": "एक छोटा बोतल का ढक्कन (A), सामान्य चौड़ाई का प्लास्टिक कप (B) और एक चौड़ी थाली (C) लें, और तीनों को एक ही जगह पास-पास रखें। देखें कि बर्तनों का सतही क्षेत्रफल एक से दूसरे में अलग है। इससे वाष्पीकरण की गति की तुलना करना संभव होता है।"
+   },
+   {
+    "t": "पानी मापें",
+    "d": "मापने वाली सिरिंज से हर बर्तन के लिए ठीक 20 ml पानी मापकर डालें। सुनिश्चित करें कि तीनों बर्तनों में पानी की मात्रा बराबर हो। यदि मात्रा में अंतर होगा तो प्रयोग के परिणाम सही नहीं होंगे।"
+   },
+   {
+    "t": "धूप में रखें",
+    "d": "तीनों बर्तनों को एक ही समय पर सीधी धूप में और हवा चलने वाली जगह पर 2-3 घंटे के लिए रखें। इस दौरान पानी धीरे-धीरे हवा में वाष्पित होता है। सुनिश्चित करें कि बर्तन एक जैसे वातावरण में रखे गए हों।"
+   },
+   {
+    "t": "बचा हुआ पानी मापें",
+    "d": "निर्धारित समय के बाद तीनों बर्तनों को निकालें और हर एक में बचे पानी को मापने वाली सिरिंज से अलग-अलग मापें। हर बर्तन में पानी की मात्रा दर्ज करें। मापते समय ध्यान रखें कि पानी छलके नहीं।"
+   },
+   {
+    "t": "तुलना करें और दर्ज करें",
+    "d": "शुरू में डाले गए 20 ml पानी में से बचे हुए पानी की मात्रा घटाएँ। इससे वाष्पित हुए पानी की मात्रा पता चलती है। तुलना करें कि किस बर्तन में ज़्यादा पानी और किसमें कम पानी वाष्पित हुआ, और अपने अवलोकन कॉपी में दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "बर्तन का प्रकार",
+    "प्रारंभिक मात्रा",
+    "बचा हुआ पानी (उदाहरण)",
+    "वाष्पित पानी"
+   ],
+   "rows": [
+    [
+     "1",
+     "छोटी बोतल",
+     "20 ml",
+     "18 ml",
+     "2 ml"
+    ],
+    [
+     "2",
+     "सामान्य कप",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "चौड़ी थाली",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "छोटी बोतल और चौड़ी थाली में बराबर मात्रा में पानी डालने पर किस बर्तन में पानी जल्दी वाष्पित होता है? क्यों?",
+   "मिट्टी के घड़े की जगह धातु के बर्तन में पानी रखने पर वाष्पीकरण की गति में क्या अंतर होता है?",
+   "बराबर मात्रा का पानी धूप में और छाँव में रखने पर वाष्पीकरण की गति में क्या बदलाव दिखता है? क्यों?",
+   "हवा चलने वाली जगह पर पानी जल्दी वाष्पित होने का कारण क्या है? हवा वाष्पीकरण को कैसे प्रभावित करती है?",
+   "दो एक जैसे गीले कपड़ों को सुखाने डालें, एक को तह करके और दूसरे को फैलाकर, तो कौन-सा कपड़ा पहले सूखेगा? वैज्ञानिक कारण बताइए।"
+  ],
+  "tryit": "घर पर दो चौड़ी थालियाँ लें और दोनों में बराबर मात्रा में पानी डालें। एक थाली को सीधी धूप में और दूसरी को छाँव में 2-3 घंटे तक रखें। उसके बाद दोनों थालियों में बचे पानी की मात्रा मापकर तुलना करें।\nअपने अवलोकन दर्ज करें और इन प्रश्नों के उत्तर दें: किस थाली में ज़्यादा पानी वाष्पित हुआ? धूप और तापमान वाष्पीकरण की गति को कैसे प्रभावित करते हैं? दैनिक जीवन में वाष्पीकरण को कम करने के लिए कौन-से उपाय अपनाए जा सकते हैं?",
+  "outcomes": [
+   "वे वाष्पीकरण की प्रक्रिया को समझते हैं, जिसमें पानी द्रव अवस्था से गैस अवस्था में बदलता है।",
+   "वे जानते हैं कि सतही क्षेत्रफल बढ़ने पर वाष्पीकरण बढ़ता है।",
+   "वे वाष्पीकरण की गति पर तापमान, हवा और आर्द्रता के प्रभाव को पहचानते हैं।",
+   "वे दैनिक जीवन में वाष्पीकरण के उदाहरणों को पहचानते हैं और समझाते हैं।",
+   "वे प्रयोग के माध्यम से अवलोकन, तुलना और विश्लेषण के कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्र पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat19.webp",
+  "centers": [
+   6.4,
+   19.4,
+   35.3,
+   48.8,
+   62.0,
+   80.5,
+   94.0
+  ],
+  "aspect": 8.524,
+  "qr": [
+   "calendar/img/qr19_1.webp"
+  ]
+ }
+}

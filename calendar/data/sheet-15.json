@@ -1,0 +1,236 @@
+{
+ "page": 15,
+ "en": {
+  "month": "October 2026",
+  "grade": "Grade 6",
+  "title": "Mystery box: which is hot? which is cold?",
+  "intro": "The objects around us have different temperatures. Some objects are hot, some are warm and some are cold. By just touching with the hand, the exact temperature of an object cannot be known. In this activity, we touch various objects in a mystery box and guess their feeling of hotness or coldness. Then we measure their temperatures using a thermometer and examine our guesses.",
+  "materials": [
+   "Box with a hole to keep objects",
+   "Iron spoon and wooden spoon",
+   "Iron nail, coin and eraser",
+   "Warm and cold water",
+   "Thermometer",
+   "Two glasses",
+   "Paper and pen",
+   "Timer"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the mystery box",
+    "d": "Take a box and put in it an iron spoon, a wooden spoon, a coin, an eraser and other safe objects. Arrange them so that the students cannot see the objects inside."
+   },
+   {
+    "t": "Touch and observe the objects",
+    "d": "Students put a hand inside through the hole in the box and touch the objects one by one. Guess whether each object is hot or cold and record it."
+   },
+   {
+    "t": "Record the guess",
+    "d": "Students write in a list the names of the objects they touched and their guess about the temperature. Compare the experience they get when touching a metal object and a wooden object."
+   },
+   {
+    "t": "Measure the temperature with a thermometer",
+    "d": "Use a suitable thermometer to measure the temperature of water. Measure the temperature of warm water and cold water and record it in °C. To compare the actual temperature of the objects with the guess, keep them in the same environment and measure them with a suitable contact thermometer."
+   },
+   {
+    "t": "Compare and record the results",
+    "d": "Students record their guesses and measurements, discuss the difference between the experience of touch and the accurate measurement, and determine whether a temperature measuring device is necessary."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Object tested",
+    "My guess (hot/cold)",
+    "Measured temperature (°C)",
+    "Was the guess correct?"
+   ],
+   "rows": [
+    [
+     "1",
+     "Iron spoon",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Wooden spoon",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Coin",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Eraser",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Warm water",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "Cold water",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "If you feel that the water taken out of the fridge is cold, how would you find out its exact temperature?",
+   "When hot tea is poured into a saucer, it may cool faster than the tea in the cup. What is the reason for this?",
+   "Ice cream kept in the heat melts, but ice cream kept in the fridge stays solid. What is the reason for this?",
+   "How does wearing warm clothes in the cold season help the body? What change can occur in the temperature of water when it is kept in a room? Why?",
+   "If you find a difference in the coolness of water kept in a metal vessel and water kept in a clay pot in summer, how would you explain the reason for it?"
+  ],
+  "tryit": "Keep an iron spoon and a wooden spoon in the same room at home for a little while. Touch both by hand and note which feels hotter or warmer. Then measure the temperature of both objects with a thermometer carefully. Record your guess and measurements, and discuss with the teacher why the feeling of touch can be different even if both objects are at the same temperature.",
+  "outcomes": [
+   "Practical skill: Observe various objects and record their feeling of hotness or coldness.",
+   "Scientific understanding: Understand the difference between the feeling of touch and the accurate measurement of temperature.",
+   "Measurement skill: Record temperature in °C using a thermometer.",
+   "Connection to daily life: Recognise the importance of knowing the temperature of objects, water and other substances."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अक्टूबर 2026",
+  "grade": "कक्षा 6",
+  "title": "रहस्यमय डिब्बा: क्या गर्म है? क्या ठंडा है?",
+  "intro": "हमारे आस-पास की वस्तुओं का तापमान अलग-अलग होता है। कुछ वस्तुएँ गर्म होती हैं, कुछ गुनगुनी और कुछ ठंडी। केवल हाथ से छूकर किसी वस्तु का सटीक तापमान नहीं जाना जा सकता। इस गतिविधि में हम रहस्यमय डिब्बे में रखी विभिन्न वस्तुओं को छूकर उनके गर्म या ठंडे होने के अनुभव का अनुमान लगाते हैं। फिर थर्मामीटर से उनका तापमान मापकर अपने अनुमान की जाँच करते हैं।",
+  "materials": [
+   "वस्तुएँ रखने के लिए छेद वाला डिब्बा",
+   "लोहे का चम्मच और लकड़ी का चम्मच",
+   "लोहे की कील, सिक्का और रबड़ (इरेज़र)",
+   "गुनगुना और ठंडा पानी",
+   "थर्मामीटर",
+   "दो गिलास",
+   "कागज़ और पेन",
+   "टाइमर"
+  ],
+  "steps": [
+   {
+    "t": "रहस्यमय डिब्बा तैयार करें",
+    "d": "एक डिब्बा लें और उसमें लोहे का चम्मच, लकड़ी का चम्मच, सिक्का, रबड़ और अन्य सुरक्षित वस्तुएँ रखें। इन्हें इस तरह रखें कि विद्यार्थी अंदर की वस्तुओं को देख न सकें।"
+   },
+   {
+    "t": "वस्तुओं को छूकर देखें",
+    "d": "विद्यार्थी डिब्बे के छेद से हाथ अंदर डालकर एक-एक वस्तु को छुएँ। अनुमान लगाएँ कि वस्तु गर्म है या ठंडी और उसे लिख लें।"
+   },
+   {
+    "t": "अनुमान दर्ज करें",
+    "d": "विद्यार्थी छुई गई वस्तुओं के नाम और उनके तापमान के बारे में अपना अनुमान सूची में लिखें। धातु की वस्तु और लकड़ी की वस्तु को छूने पर होने वाले अनुभव की तुलना करें।"
+   },
+   {
+    "t": "थर्मामीटर से तापमान मापें",
+    "d": "पानी का तापमान मापने के लिए उपयुक्त थर्मामीटर का उपयोग करें। गुनगुने पानी और ठंडे पानी का तापमान मापकर °C में दर्ज करें। वस्तुओं के वास्तविक तापमान की अनुमान से तुलना करने के लिए उन्हें एक ही वातावरण में रखें और उपयुक्त संपर्क थर्मामीटर से मापें।"
+   },
+   {
+    "t": "तुलना करें और परिणाम दर्ज करें",
+    "d": "विद्यार्थी अपने अनुमान और मापन दर्ज करें, स्पर्श के अनुभव और सटीक मापन के अंतर पर चर्चा करें और निर्धारित करें कि तापमान मापक यंत्र आवश्यक है या नहीं।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "जाँची गई वस्तु",
+    "मेरा अनुमान (गर्म/ठंडा)",
+    "मापा गया तापमान (°C)",
+    "क्या अनुमान सही था?"
+   ],
+   "rows": [
+    [
+     "1",
+     "लोहे का चम्मच",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "लकड़ी का चम्मच",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "सिक्का",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "रबड़ (इरेज़र)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "गुनगुना पानी",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "ठंडा पानी",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "यदि आपको लगे कि फ़्रिज से निकाला गया पानी ठंडा है, तो आप उसका सटीक तापमान कैसे पता करेंगे?",
+   "गर्म चाय को तश्तरी में डालने पर वह कप में रखी चाय से जल्दी ठंडी हो सकती है। इसका क्या कारण है?",
+   "धूप में रखी आइसक्रीम पिघल जाती है, लेकिन फ़्रिज में रखी आइसक्रीम जमी रहती है। इसका क्या कारण है?",
+   "ठंड के मौसम में गर्म कपड़े पहनने से शरीर को कैसे मदद मिलती है? पानी को कमरे में रखने पर उसके तापमान में क्या बदलाव हो सकता है? क्यों?",
+   "यदि गर्मी में धातु के बर्तन में रखे पानी और मिट्टी के मटके में रखे पानी की ठंडक में अंतर दिखे, तो आप उसका कारण कैसे समझाएँगे?"
+  ],
+  "tryit": "घर में रखे लोहे के चम्मच और लकड़ी के चम्मच को एक ही कमरे में थोड़ी देर रखें। दोनों को हाथ से छूकर नोट करें कि कौन-सा अधिक गर्म या गुनगुना लगता है। फिर दोनों वस्तुओं का तापमान थर्मामीटर से सावधानी से मापें। अपने अनुमान और मापनों को दर्ज करें और शिक्षक के साथ चर्चा करें कि दोनों वस्तुओं का तापमान एक ही होने पर भी स्पर्श का अनुभव अलग क्यों हो सकता है।",
+  "outcomes": [
+   "प्रायोगिक कौशल: विभिन्न वस्तुओं का निरीक्षण करके उनके गर्म या ठंडे होने के अनुभव को दर्ज करते हैं।",
+   "वैज्ञानिक समझ: स्पर्श के अनुभव और तापमान के सटीक मापन के बीच का अंतर समझते हैं।",
+   "मापन कौशल: थर्मामीटर का उपयोग करके तापमान को °C में दर्ज करते हैं।",
+   "दैनिक जीवन से संबंध: वस्तुओं, पानी और अन्य पदार्थों का तापमान जानने के महत्व को पहचानते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat15.webp",
+  "centers": [
+   6.4,
+   22.9,
+   38.3,
+   50.9,
+   62.1,
+   73.8,
+   84.7,
+   94.8
+  ],
+  "aspect": 8.679,
+  "qr": [
+   "calendar/img/qr15_1.webp"
+  ]
+ }
+}

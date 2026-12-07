@@ -1,0 +1,176 @@
+{
+ "page": 20,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 7",
+  "title": "Heat Transfer in Nature - Radiation Test of Heat Absorption by Colours",
+  "intro": "The sun's rays warm us without any medium, through a method of heat transfer called radiation (Radiation). Not all colours absorb the sun's heat equally. In this activity, let us test which coloured objects absorb more heat, using black and white coloured cans.",
+  "materials": [
+   "Metal cans",
+   "Water",
+   "Black and white paint",
+   "Thermometer",
+   "Measuring container",
+   "Stopwatch"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the cans",
+    "d": "Paint the entire outer surface of one can black. Paint the other can white. Pour 100 ml of water into each of the two cans. Make sure the amount of water in both cans is equal."
+   },
+   {
+    "t": "Measure the initial temperature",
+    "d": "Using a thermometer, measure and record separately the initial temperature of the water in both cans. Make sure that the initial temperature of the water in both cans is the same."
+   },
+   {
+    "t": "Keep in the sunlight",
+    "d": "Keep both cans side by side at the same time for 20 minutes in a place where the sun's rays fall directly. Make sure both cans receive the same amount of sunlight."
+   },
+   {
+    "t": "Measure the final temperature",
+    "d": "After 20 minutes, measure the temperature of the water in both cans using a thermometer. Record the measured temperatures in the table."
+   },
+   {
+    "t": "Compare and record",
+    "d": "Compare the initial and final temperatures of the two cans. Identify in which can the temperature rose more. Record your observations in the table."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying Results",
+   "cols": [
+    "Sl. No.",
+    "Type of can",
+    "Initial temperature",
+    "Final temperature",
+    "Temperature rise"
+   ],
+   "rows": [
+    [
+     "1",
+     "Black can",
+     "28°C",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "White can",
+     "28°C",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Why does science advise wearing white or light-coloured clothes instead of black clothes in the summer?",
+   "What is the reason for painting the inside of solar cookers and solar water heaters black?",
+   "By which method of heat transfer does the sun's light that warms the earth travel?",
+   "How does painting the roofs of houses with lime or white colour in summer help control the temperature inside the house?",
+   "What is the reason for the inside of a thermos flask being made with a shiny silver coating?"
+  ],
+  "tryit": "At home, take two identical metal or plastic plates. Stick black paper on one plate and white paper on the other. Put equal-sized pieces of ice on both plates, and keep both in the sunlight at the same time. After 15-20 minutes, observe and record how much of the ice has melted.",
+  "outcomes": [
+   "They understand the heat transfer method of radiation (Radiation).",
+   "They learn through the experiment that black colour absorbs more heat than white colour.",
+   "They compare the heat absorption capacity of different colours.",
+   "They develop the skills of measuring, recording and analysing temperature.",
+   "They identify the relationship between the choice of colours and heat absorption in daily life."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 7",
+  "title": "प्रकृति में ऊष्मा का स्थानांतरण - रंगों द्वारा ऊष्मा अवशोषण का विकिरण परीक्षण",
+  "intro": "सूर्य की किरणें बिना किसी माध्यम के हमें गर्म करती हैं, यह ऊष्मा स्थानांतरण की विकिरण (Radiation) नामक विधि से होता है। सभी रंग सूर्य की ऊष्मा को बराबर मात्रा में अवशोषित नहीं करते। इस गतिविधि में काले और सफ़ेद रंग के कैन का उपयोग करके परखें कि किस रंग की वस्तुएँ ज़्यादा ऊष्मा अवशोषित करती हैं।",
+  "materials": [
+   "धातु के कैन",
+   "पानी",
+   "काला और सफ़ेद रंग",
+   "थर्मामीटर",
+   "मापने का बर्तन",
+   "स्टॉपवॉच"
+  ],
+  "steps": [
+   {
+    "t": "कैन तैयार करें",
+    "d": "एक कैन की पूरी बाहरी सतह को काले रंग से रंगें। दूसरे कैन को सफ़ेद रंग से रंगें। दोनों कैन में 100 ml-100 ml पानी डालें। सुनिश्चित करें कि दोनों कैन में पानी की मात्रा बराबर हो।"
+   },
+   {
+    "t": "प्रारंभिक तापमान मापें",
+    "d": "थर्मामीटर से दोनों कैन के पानी का प्रारंभिक तापमान अलग-अलग मापें और दर्ज करें। सुनिश्चित करें कि दोनों कैन के पानी का प्रारंभिक तापमान एक ही हो।"
+   },
+   {
+    "t": "धूप में रखें",
+    "d": "दोनों कैन को एक ही समय पर, जहाँ सूर्य की किरणें सीधे पड़ती हों, वहाँ पास-पास 20 मिनट के लिए रखें। सुनिश्चित करें कि दोनों कैन को बराबर धूप मिले।"
+   },
+   {
+    "t": "अंतिम तापमान मापें",
+    "d": "20 मिनट बाद थर्मामीटर से दोनों कैन के पानी का तापमान मापें। मापे गए तापमान को तालिका में दर्ज करें।"
+   },
+   {
+    "t": "तुलना करें और दर्ज करें",
+    "d": "दोनों कैन के प्रारंभिक और अंतिम तापमान की तुलना करें। पहचानें कि किस कैन में तापमान ज़्यादा बढ़ा। अपने अवलोकन तालिका में दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "कैन का प्रकार",
+    "प्रारंभिक तापमान",
+    "अंतिम तापमान",
+    "तापमान में वृद्धि"
+   ],
+   "rows": [
+    [
+     "1",
+     "काला कैन",
+     "28°C",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "सफ़ेद कैन",
+     "28°C",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "गर्मी के मौसम में काले कपड़ों की जगह सफ़ेद या हल्के रंग के कपड़े पहनने की सलाह विज्ञान की दृष्टि से क्यों दी जाती है?",
+   "सौर कुकर (Solar Cooker) और सोलर वाटर हीटर के अंदरूनी भाग को काला रंगने का कारण क्या है?",
+   "पृथ्वी को गर्म करने वाला सूर्य का प्रकाश ऊष्मा स्थानांतरण की किस विधि से आता है?",
+   "गर्मियों में घरों की छत पर चूना या सफ़ेद रंग पोतने से घर के अंदर का तापमान नियंत्रित रखने में कैसे मदद मिलती है?",
+   "थर्मस फ़्लास्क के अंदरूनी भाग को चमकदार चाँदी जैसी परत से बनाने का कारण क्या है?"
+  ],
+  "tryit": "घर पर दो एक जैसी धातु या प्लास्टिक की थालियाँ लें। एक थाली पर काला कागज़ और दूसरी पर सफ़ेद कागज़ चिपकाएँ। दोनों थालियों पर बराबर आकार के बर्फ़ के टुकड़े रखें और दोनों को एक ही समय पर धूप में रखें। 15-20 मिनट बाद देखें और दर्ज करें कि कितनी बर्फ़ पिघली।",
+  "outcomes": [
+   "वे ऊष्मा स्थानांतरण की विकिरण (Radiation) विधि को समझते हैं।",
+   "वे प्रयोग से जानते हैं कि काला रंग सफ़ेद रंग की तुलना में ज़्यादा ऊष्मा अवशोषित करता है।",
+   "वे अलग-अलग रंगों की ऊष्मा अवशोषित करने की क्षमता की तुलना करते हैं।",
+   "वे तापमान मापने, दर्ज करने और उसका विश्लेषण करने के कौशल विकसित करते हैं।",
+   "वे दैनिक जीवन में रंगों के चुनाव और ऊष्मा अवशोषण के बीच संबंध को पहचानते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्र पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat20.webp",
+  "centers": [
+   7.0,
+   25.0,
+   41.1,
+   59.7,
+   77.0,
+   95.5
+  ],
+  "aspect": 8.302,
+  "qr": [
+   "calendar/img/qr20_1.webp"
+  ]
+ }
+}

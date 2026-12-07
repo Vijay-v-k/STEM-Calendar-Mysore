@@ -1,0 +1,217 @@
+{
+ "page": 1,
+ "en": {
+  "month": "July 2026",
+  "grade": "Grade 7",
+  "title": "Acids and Bases",
+  "intro": "Every liquid we use in daily life, such as lemon juice, soap water and tomato juice, has its own chemical nature. In this experiment, let us learn a simple and interesting method to find acids and bases naturally, without any chemical coating, using indicator paper made from hibiscus petals.",
+  "materials": [
+   "Fresh petals of red hibiscus flowers (2-3 flowers)",
+   "White drawing paper or strips of white cloth",
+   "Cotton swabs (Cotton swabs / Earbuds)",
+   "Lemon juice",
+   "Tomato juice",
+   "Soap water",
+   "Baking soda solution",
+   "Tap water (Tap Water)"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the indicator paper (Indicator Paper)",
+    "d": "Take the petals of fresh red hibiscus flowers and rub them firmly on the white paper strip until the paper turns pink/blue."
+   },
+   {
+    "t": "Dry and cut into strips",
+    "d": "Let the paper dry in the air for 2 minutes. Then cut it into 6 separate small strips (one strip to test each liquid)."
+   },
+   {
+    "t": "Arrange the sample liquids",
+    "d": "Arrange lemon juice, tomato juice, soap water, baking soda solution and tap water in small bowls."
+   },
+   {
+    "t": "Test each liquid",
+    "d": "Dip a new cotton swab (Cotton swab) in each liquid and apply it on a strip of the hibiscus paper. Use a new cotton swab for each liquid so that the liquids do not mix with one another."
+   },
+   {
+    "t": "Identify it as acid, base or neutral",
+    "d": "Observe the colour change on each strip: if it turns dark pink / red, it is an acid (Acid); if it turns green-blue / dark green, it is a base (Base); if the colour does not change (stays pink), it is neutral."
+   }
+  ],
+  "results": [
+   "Acid (Acid): turns dark pink / red.",
+   "Base (Base): turns green-blue / dark green.",
+   "Neutral (Neutral): the colour does not change and stays pink."
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Sample liquid",
+    "Colour change of the indicator paper",
+    "Nature"
+   ],
+   "rows": [
+    [
+     "1",
+     "Lemon juice",
+     "Dark pink / red",
+     "Acid (Acid)"
+    ],
+    [
+     "2",
+     "Tomato juice",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Soap water",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Baking soda solution",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Tap water",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "When any liquid in your house turns the hibiscus paper dark pink, what is the nature of that liquid? Give 2 examples of such liquids found in the kitchen.",
+   "While doing the experiment, why must a new cotton swab (Cotton swab) be used each time to avoid mixing lemon juice and soap water? Explain logically.",
+   "An unknown liquid was given to you. When the hibiscus indicator strip was dipped in it, there was no change in its colour (it stayed pink). What is the nature of that liquid, and according to the experiment, give an example of it.",
+   "Explain how the principle of neutralization (Neutralization) is used in daily life when there is acidity (hyperacidity) or burning in the stomach.",
+   "Of the 'tap water' available in the school laboratory and the 'shampoo water' you brought from home, which one is likely to have the nature of a base? Give a reason for your answer."
+  ],
+  "tryit": "Find any *2 more things* available in your kitchen (for example: turmeric, a paste of dissolved beetroot, tamarind juice, or shampoo water), test them using hibiscus paper strips, and write down whether they are acids or bases.",
+  "outcomes": [
+   "Identification: Students correctly identify acids and bases in the liquids given.",
+   "Experimental test: Students test the nature of liquids using natural indicators such as hibiscus.",
+   "Application: Students find the acidic and basic properties of everyday substances."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "जुलाई 2026",
+  "grade": "कक्षा 7",
+  "title": "अम्ल और क्षार",
+  "intro": "हमारे रोज़मर्रा के जीवन में उपयोग होने वाले नींबू का रस, साबुन का पानी, टमाटर का रस आदि हर द्रव का अपना एक रासायनिक स्वभाव होता है। इस प्रयोग में, हम गुड़हल के फूल की पंखुड़ियों से बने सूचक कागज़ की सहायता से, बिना किसी रासायनिक लेप के, प्राकृतिक रूप से अम्ल और क्षार की पहचान करने की एक सरल और रोचक विधि सीखेंगे।",
+  "materials": [
+   "ताज़े लाल गुड़हल के फूलों की पंखुड़ियाँ (2-3 फूल)",
+   "सफ़ेद ड्राइंग पेपर या सफ़ेद कपड़े की पट्टियाँ",
+   "रुई की सलाइयाँ (Cotton swabs / Earbuds)",
+   "नींबू का रस",
+   "टमाटर का रस",
+   "साबुन का पानी",
+   "खाने के सोडे का घोल",
+   "नल का पानी (Tap Water)"
+  ],
+  "steps": [
+   {
+    "t": "सूचक कागज़ (Indicator Paper) बनाइए",
+    "d": "ताज़े लाल गुड़हल के फूल की पंखुड़ियाँ लेकर उन्हें सफ़ेद कागज़ की पट्टी पर ज़ोर से रगड़िए, जब तक कागज़ गुलाबी/नीला न हो जाए।"
+   },
+   {
+    "t": "सुखाइए और पट्टियाँ काटिए",
+    "d": "कागज़ को 2 मिनट तक हवा में सूखने दीजिए। फिर उसे 6 अलग-अलग छोटी पट्टियों में काट लीजिए (हर द्रव की जाँच के लिए एक-एक पट्टी)।"
+   },
+   {
+    "t": "नमूने के द्रव सजाइए",
+    "d": "नींबू का रस, टमाटर का रस, साबुन का पानी, खाने के सोडे का घोल और नल का पानी छोटी कटोरियों में रखिए।"
+   },
+   {
+    "t": "हर द्रव की जाँच कीजिए",
+    "d": "हर द्रव में एक नई रुई की सलाई (Cotton swab) डुबोकर गुड़हल के कागज़ की पट्टी पर लगाइए। द्रव एक-दूसरे में न मिलें, इसलिए हर द्रव के लिए नई रुई की सलाई इस्तेमाल कीजिए।"
+   },
+   {
+    "t": "अम्ल, क्षार या उदासीन पहचानिए",
+    "d": "हर पट्टी पर रंग के बदलाव को देखिए: गहरे गुलाबी / लाल रंग में बदले तो अम्ल (Acid); हरे-नीले / गहरे हरे रंग में बदले तो क्षार (Base); रंग न बदले (गुलाबी ही रहे) तो उदासीन।"
+   }
+  ],
+  "results": [
+   "अम्ल (Acid): गहरे गुलाबी / लाल रंग में बदल जाता है।",
+   "क्षार (Base): हरे-नीले / गहरे हरे रंग में बदल जाता है।",
+   "उदासीन (Neutral): रंग नहीं बदलता, गुलाबी ही रहता है।"
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "नमूने का द्रव",
+    "सूचक कागज़ के रंग में बदलाव",
+    "स्वभाव"
+   ],
+   "rows": [
+    [
+     "1",
+     "नींबू का रस",
+     "गहरा गुलाबी / लाल",
+     "अम्ल (Acid)"
+    ],
+    [
+     "2",
+     "टमाटर का रस",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "साबुन का पानी",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "खाने के सोडे का घोल",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "नल का पानी",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "आपके घर का कोई द्रव गुड़हल के कागज़ को गहरा गुलाबी कर दे, तो उस द्रव का स्वभाव क्या है? रसोई में मिलने वाले ऐसे 2 द्रवों के उदाहरण दीजिए।",
+   "प्रयोग करते समय नींबू के रस और साबुन के पानी को आपस में मिलने से रोकने के लिए हर बार नई रुई की सलाई (Cotton swab) क्यों इस्तेमाल करनी चाहिए? तर्क के साथ समझाइए।",
+   "आपको एक अज्ञात द्रव दिया गया है। गुड़हल की सूचक पट्टी डुबोने पर उसके रंग में कोई बदलाव नहीं हुआ (गुलाबी ही रहा)। उस द्रव का स्वभाव क्या है और प्रयोग के अनुसार उसका एक उदाहरण दीजिए।",
+   "पेट में अम्लता (एसिडिटी) की समस्या या जलन होने पर रोज़मर्रा के जीवन में उदासीनीकरण (Neutralization) के सिद्धांत का उपयोग कैसे किया जाता है, समझाइए।",
+   "स्कूल की प्रयोगशाला में उपलब्ध 'नल के पानी' और आपके घर से लाए 'शैंपू के पानी' में से किसमें क्षारीय स्वभाव होने की संभावना है? अपने उत्तर का कारण दीजिए।"
+  ],
+  "tryit": "अपनी रसोई में मिलने वाली कोई भी *2 और चीज़ें* खोजिए (उदाहरण के लिए: हल्दी, घुला हुआ चुकंदर का लेप, इमली का रस, या शैंपू का पानी), गुड़हल के कागज़ की पट्टियों से उनकी जाँच कीजिए और लिखिए कि वे अम्ल हैं या क्षार।",
+  "outcomes": [
+   "पहचान: विद्यार्थी दिए गए द्रवों में अम्ल और क्षार को सही ढंग से पहचानते हैं।",
+   "प्रायोगिक जाँच: विद्यार्थी गुड़हल जैसे प्राकृतिक सूचकों का उपयोग करके द्रवों के स्वभाव की जाँच करते हैं।",
+   "अनुप्रयोग: विद्यार्थी दैनिक उपयोग की वस्तुओं के अम्लीय और क्षारीय गुणों को खोज निकालते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन कीजिए।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat01.webp",
+  "centers": [
+   6.6,
+   23.0,
+   40.4,
+   54.2,
+   65.2,
+   75.9,
+   86.2,
+   95.7
+  ],
+  "aspect": 10.221,
+  "qr": [
+   "calendar/img/qr01_1.webp",
+   "calendar/img/qr01_2.webp"
+  ]
+ }
+}

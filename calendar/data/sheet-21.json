@@ -1,0 +1,198 @@
+{
+ "page": 21,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 7",
+  "title": "Measuring time and motion - Making a sand clock that measures exactly 1 minute",
+  "intro": "Before modern clocks were invented, people used sand clocks to measure time. A sand clock measures time based on the sand flowing from the upper container to the lower one through a narrow hole. In this activity, we will join two transparent plastic bottles and make a simple sand clock that measures exactly 60 seconds (1 minute) by adjusting the amount of sand.",
+  "materials": [
+   "Transparent plastic bottles",
+   "Sand",
+   "Glue",
+   "Cello tape",
+   "Needle",
+   "Measuring spoons",
+   "Stopwatch"
+  ],
+  "steps": [
+   {
+    "t": "Joining the caps",
+    "d": "Join the caps of the two bottles to each other and stick them firmly with glue and cello tape. Join them in such a way that a hole can be made in the middle of the caps."
+   },
+   {
+    "t": "Making the hole",
+    "d": "Make a hole of about 2 to 3 mm in the middle of the joined caps. The hole should be straight so that the sand can flow through easily."
+   },
+   {
+    "t": "Filling the sand",
+    "d": "Fill one bottle about half full with dry, fine sand. Then join the other empty bottle to it with the help of the joined caps. Fix it properly so that the sand does not leak out."
+   },
+   {
+    "t": "Adjusting the time",
+    "d": "Turn the bottle upside down and start the stopwatch. Note the time taken for the sand to fall completely into the bottle below. If it takes more than 60 seconds, reduce the amount of sand. If it takes less than 60 seconds, increase the amount of sand. Repeat this process and adjust it to 60 seconds."
+   },
+   {
+    "t": "Testing accuracy",
+    "d": "Turn the prepared sand clock upside down and measure with the stopwatch the time taken for all the sand to fall into the bottle below. Check whether it takes 60 seconds in every attempt. Record your observations in the table."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying the results",
+   "cols": [
+    "Attempt number",
+    "Amount of sand used",
+    "Time taken for the sand to fall",
+    "Adjustment made for 1 minute (60 sec)"
+   ],
+   "rows": [
+    [
+     "Attempt 1",
+     "Initial sand",
+     "____ seconds",
+     "The amount of sand was adjusted"
+    ],
+    [
+     "Attempt 2",
+     "Adjusted sand",
+     "____ seconds",
+     ""
+    ],
+    [
+     "Attempt 3",
+     "Readjusted sand",
+     "____ seconds",
+     ""
+    ],
+    [
+     "Attempt 4",
+     "Finally adjusted sand",
+     "____ seconds",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "If the sand used in the sand clock is slightly damp, what problem will occur in measuring time?",
+   "If the hole in the caps is made bigger, will the same amount of sand take more time to fall?",
+   "How will you measure a time of 5 minutes using the 1-minute sand clock you made?",
+   "What is the similarity between the device that gives glucose (saline drip) to patients in hospitals and the principle of the sand clock?",
+   "Why are modern quartz clocks more accurate than sand clocks?"
+  ],
+  "tryit": "Make a simple pendulum using a thread, a small stone or a metal coin, and a stopwatch. Tie one end of the thread to a fixed place and attach the small stone to the other end. Pull the stone slightly to one side and let it go. Note the time it takes to make one complete oscillation. Repeat the same experiment using two threads of different lengths.",
+  "outcomes": [
+   "Students understand the working and the principle of measuring time with a sand clock.",
+   "Students understand the relationship between the speed of the flow of sand and the width of the hole.",
+   "Students develop the skill of measuring and recording time using a stopwatch.",
+   "Students learn to adjust the sand clock through experiment to a time of 60 seconds.",
+   "Students recognise and explain the importance of measuring time in daily life."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 7",
+  "title": "समय और गति का मापन - ठीक 1 मिनट मापने वाली रेत की घड़ी बनाना",
+  "intro": "आधुनिक घड़ियों के आविष्कार से पहले लोग समय मापने के लिए रेत की घड़ियों का उपयोग करते थे। रेत की घड़ी में एक छोटे छेद से ऊपर के बर्तन से नीचे के बर्तन में गिरती रेत के आधार पर समय मापा जाता है। इस गतिविधि में हम दो पारदर्शी प्लास्टिक की बोतलों को जोड़कर और रेत की मात्रा को समायोजित करके एक सरल रेत की घड़ी बनाएँगे, जो ठीक 60 सेकंड (1 मिनट) मापती है।",
+  "materials": [
+   "पारदर्शी प्लास्टिक की बोतलें",
+   "रेत",
+   "गोंद",
+   "सेलो टेप",
+   "सूई",
+   "मापने के चम्मच",
+   "स्टॉपवॉच"
+  ],
+  "steps": [
+   {
+    "t": "ढक्कनों को जोड़ना",
+    "d": "दोनों बोतलों के ढक्कनों को आपस में जोड़ें और गोंद तथा सेलो टेप की मदद से मजबूती से चिपका दें। उन्हें इस तरह जोड़ें कि ढक्कनों के बीच में छेद किया जा सके।"
+   },
+   {
+    "t": "छेद बनाना",
+    "d": "जोड़े हुए ढक्कनों के बीच में लगभग 2 से 3 मि.मी. का छेद करें। छेद सीधा होना चाहिए, ताकि रेत आसानी से गिर सके।"
+   },
+   {
+    "t": "रेत भरना",
+    "d": "एक बोतल में आधी तक सूखी और बारीक रेत भरें। फिर जोड़े हुए ढक्कनों की मदद से दूसरी खाली बोतल को उससे जोड़ दें। उसे ठीक से कस दें ताकि रेत बाहर न गिरे।"
+   },
+   {
+    "t": "समय का समायोजन",
+    "d": "बोतल को उलटा करें और स्टॉपवॉच शुरू करें। रेत को पूरी तरह नीचे की बोतल में गिरने में लगा समय नोट करें। यदि 60 सेकंड से अधिक समय लगे तो रेत की मात्रा कम करें। यदि 60 सेकंड से कम समय लगे तो रेत की मात्रा बढ़ाएँ। इस प्रक्रिया को दोहराकर 60 सेकंड के अनुसार समायोजित करें।"
+   },
+   {
+    "t": "सटीकता की जाँच",
+    "d": "तैयार की हुई रेत की घड़ी को उलटा करें और स्टॉपवॉच से मापें कि सारी रेत को नीचे की बोतल में गिरने में कितना समय लगता है। जाँचें कि क्या हर प्रयास में 60 सेकंड का समय लगता है। अपने अवलोकन तालिका में दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "प्रयास संख्या",
+    "उपयोग की गई रेत की मात्रा",
+    "रेत के गिरने में लगा समय",
+    "1 मिनट (60 सेकंड) के लिए किया गया समायोजन"
+   ],
+   "rows": [
+    [
+     "प्रयास 1",
+     "शुरुआती रेत",
+     "____ सेकंड",
+     "रेत की मात्रा समायोजित की गई"
+    ],
+    [
+     "प्रयास 2",
+     "समायोजित की हुई रेत",
+     "____ सेकंड",
+     ""
+    ],
+    [
+     "प्रयास 3",
+     "फिर से समायोजित की हुई रेत",
+     "____ सेकंड",
+     ""
+    ],
+    [
+     "प्रयास 4",
+     "अंत में समायोजित की हुई रेत",
+     "____ सेकंड",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "यदि रेत की घड़ी में प्रयोग की गई रेत थोड़ी नम हो, तो समय के मापन में क्या समस्या होगी?",
+   "यदि ढक्कनों का छेद बड़ा कर दिया जाए, तो क्या उतनी ही रेत को गिरने में अधिक समय लगेगा?",
+   "आपकी बनाई 1 मिनट की रेत की घड़ी से आप 5 मिनट का समय कैसे मापेंगे?",
+   "अस्पतालों में मरीज को ग्लूकोज़ (सैलाइन ड्रिप) देने वाले साधन और रेत की घड़ी के सिद्धांत में क्या समानता है?",
+   "रेत की घड़ी की तुलना में आधुनिक क्वार्ट्ज़ घड़ियाँ अधिक सटीक क्यों होती हैं?"
+  ],
+  "tryit": "एक धागे, छोटे पत्थर या धातु के सिक्के और स्टॉपवॉच की मदद से एक सरल लोलक (Simple Pendulum) बनाएँ। धागे के एक सिरे को किसी स्थिर जगह पर बाँधें और दूसरे सिरे पर छोटा पत्थर बाँध दें। पत्थर को थोड़ा एक ओर खींचकर छोड़ दें। उसे एक पूर्ण दोलन (Oscillation) करने में लगने वाला समय नोट करें। यही प्रयोग दो अलग-अलग लंबाई के धागों से दोहराएँ।",
+  "outcomes": [
+   "विद्यार्थी रेत की घड़ी की कार्यप्रणाली और समय मापने के सिद्धांत को समझते हैं।",
+   "विद्यार्थी रेत के गिरने की गति और छेद की चौड़ाई के बीच का संबंध समझते हैं।",
+   "विद्यार्थी स्टॉपवॉच से समय मापने और दर्ज करने का कौशल विकसित करते हैं।",
+   "विद्यार्थी प्रयोग द्वारा रेत की घड़ी को 60 सेकंड के समय के लिए समायोजित करना सीखते हैं।",
+   "विद्यार्थी दैनिक जीवन में समय मापन के महत्व को पहचानकर उसे समझाते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat21.webp",
+  "centers": [
+   6.5,
+   22.2,
+   37.8,
+   51.6,
+   64.9,
+   80.2,
+   95.5
+  ],
+  "aspect": 8.452,
+  "qr": [
+   "calendar/img/qr21_1.webp",
+   "calendar/img/qr21_2.webp"
+  ]
+ }
+}

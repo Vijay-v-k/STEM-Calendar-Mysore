@@ -1,0 +1,194 @@
+{
+ "page": 7,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 8",
+  "title": "Force and Friction",
+  "intro": "When force is applied to objects around us, their motion, shape or size may change. Through this activity, children learn how to measure force, and, through the experiment, learn about the change in the length or shape (Extension) of an object when the force is increased.",
+  "materials": [
+   "Rubber bands",
+   "Plastic cup",
+   "Thread",
+   "Paper clips",
+   "Measuring scale",
+   "Pencil"
+  ],
+  "steps": [
+   {
+    "t": "Fixed attachment",
+    "d": "Tie one end of the rubber band to a fixed place (for example, a pencil or a stick)."
+   },
+   {
+    "t": "Attaching the cup",
+    "d": "Using thread, attach a small plastic cup to the other end of the rubber band."
+   },
+   {
+    "t": "Initial measurement",
+    "d": "When the cup is empty, measure the initial length of the rubber band using the scale."
+   },
+   {
+    "t": "Adding weight/force",
+    "d": "Keep adding paper clips to the cup one by one (1, 2, 3 and 4)."
+   },
+   {
+    "t": "Observing the change",
+    "d": "Each time you add clips, measure accurately with the scale how much the rubber band has stretched in length, and record it."
+   }
+  ],
+  "results": [
+   "Learning conclusion: Force (Force) causes a change in the length/shape of an object.",
+   "As the number of clips put in the cup increases (as the force increases), the length of the rubber band increases. When there are fewer clips, the force is less and the length is less."
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "Experiment No.",
+    "Number of paper clips (amount of force)",
+    "Length of rubber band (cm)",
+    "Result / observation"
+   ],
+   "rows": [
+    [
+     "1",
+     "1 clip",
+     "________ cm",
+     "The rubber band stretches a little."
+    ],
+    [
+     "2",
+     "2 clips",
+     "________ cm",
+     "The length increases a little more."
+    ],
+    [
+     "3",
+     "3 clips",
+     "________ cm",
+     "The length increases still more."
+    ],
+    [
+     "4",
+     "4 clips",
+     "________ cm",
+     "The rubber band stretches to its maximum length."
+    ]
+   ]
+  },
+  "questions": [
+   "What is the possibility of this rubber band experiment also being used as a 'spring balance' (Spring Balance), which is used in shops to weigh vegetables or gold?",
+   "If heavy iron nuts are put in instead of paper clips, what change happens in the length of the rubber band? Why?",
+   "In this experiment, is it possible to measure force if thin thread is used instead of the rubber band? Why?",
+   "When a new rubber band of the same size and an old/loose rubber band are used, will both give the same measurement? Explain.",
+   "What can finally happen if more and more clips are continuously added to the cup? Write about the property of elasticity (Elasticity) of an object."
+  ],
+  "tryit": "Do this same experiment using different thick rubber bands of your home (a thin and a thick rubber band). Observe which rubber band stretches more when the same weight of object is attached, and write your experience.",
+  "outcomes": [
+   "Understand through experiment that force causes a change in the shape and length (Extension) of an object.",
+   "Develop the skill of doing the experiment themselves, taking accurate measurements with a scale, and recording and analysing them in a table."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 8",
+  "title": "बल और घर्षण",
+  "intro": "हमारे आसपास की वस्तुओं पर बल लगाने से उनकी गति, आकार या माप में बदलाव आ सकता है। इस गतिविधि के माध्यम से बच्चे सीखते हैं कि बल को कैसे मापा जाता है, और प्रयोग के द्वारा यह जानते हैं कि बल बढ़ाने पर वस्तु की लंबाई या आकार में क्या बदलाव (प्रसार, Extension) होता है।",
+  "materials": [
+   "रबर बैंड",
+   "प्लास्टिक का कप",
+   "धागा",
+   "पेपर क्लिप",
+   "मापने का स्केल",
+   "पेंसिल"
+  ],
+  "steps": [
+   {
+    "t": "स्थिर जोड़",
+    "d": "रबर बैंड के एक सिरे को किसी स्थिर जगह (जैसे पेंसिल या डंडी) से बाँध दें।"
+   },
+   {
+    "t": "कप जोड़ना",
+    "d": "धागे की मदद से छोटे प्लास्टिक कप को रबर बैंड के दूसरे सिरे से जोड़ें।"
+   },
+   {
+    "t": "शुरुआती माप",
+    "d": "कप खाली होने पर रबर बैंड की शुरुआती लंबाई स्केल से मापें।"
+   },
+   {
+    "t": "भार/बल जोड़ना",
+    "d": "कप में एक-एक करके पेपर क्लिप (1, 2, 3 और 4) डालते जाएँ।"
+   },
+   {
+    "t": "बदलाव का अवलोकन",
+    "d": "हर बार क्लिप जोड़ने पर रबर बैंड की लंबाई कितनी बढ़ी, इसे स्केल से सही-सही मापकर दर्ज करें।"
+   }
+  ],
+  "results": [
+   "सीख का निष्कर्ष: बल (Force) वस्तु की लंबाई/आकार में बदलाव लाता है।",
+   "कप में डाले गए क्लिपों की संख्या बढ़ने पर (बल बढ़ने पर) रबर बैंड की लंबाई बढ़ती है। क्लिप कम होने पर बल कम होता है और लंबाई भी कम रहती है।"
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "प्रयोग संख्या",
+    "पेपर क्लिपों की संख्या (बल की मात्रा)",
+    "रबर बैंड की लंबाई (cm)",
+    "परिणाम / देखी गई बात"
+   ],
+   "rows": [
+    [
+     "1",
+     "1 क्लिप",
+     "________ cm",
+     "रबर बैंड थोड़ा-सा खिंचता है।"
+    ],
+    [
+     "2",
+     "2 क्लिप",
+     "________ cm",
+     "लंबाई थोड़ी और बढ़ती है।"
+    ],
+    [
+     "3",
+     "3 क्लिप",
+     "________ cm",
+     "लंबाई और बढ़ती है।"
+    ],
+    [
+     "4",
+     "4 क्लिप",
+     "________ cm",
+     "रबर बैंड अपनी अधिकतम लंबाई तक खिंचता है।"
+    ]
+   ]
+  },
+  "questions": [
+   "दुकानों में सब्ज़ी या सोना तोलने के लिए इस्तेमाल होने वाले 'स्प्रिंग बैलेंस' (Spring Balance) के रूप में इस रबर बैंड प्रयोग के उपयोग की क्या संभावना है?",
+   "पेपर क्लिप की जगह भारी लोहे के नट डालने पर रबर बैंड की लंबाई में क्या बदलाव होता है? क्यों?",
+   "इस प्रयोग में रबर बैंड की जगह पतला धागा इस्तेमाल करने पर क्या बल को मापना संभव है? क्यों?",
+   "समान माप के नए रबर बैंड और पुराने/ढीले रबर बैंड का उपयोग करने पर क्या दोनों में एक जैसी माप मिलती है? समझाइए।",
+   "यदि कप में लगातार अधिक से अधिक क्लिप डालते जाएँ तो अंत में क्या हो सकता है? वस्तु के प्रत्यास्थता (Elasticity) गुण के बारे में लिखिए।"
+  ],
+  "tryit": "अपने घर के अलग-अलग मोटाई वाले रबर बैंड (पतला और मोटा रबर बैंड) लेकर यही प्रयोग करके देखें। एक ही भार की वस्तु जोड़ने पर कौन-सा रबर बैंड अधिक खिंचता है, इसे देखकर अपना अनुभव लिखिए।",
+  "outcomes": [
+   "प्रयोग के द्वारा समझते हैं कि बल से वस्तु के आकार और लंबाई में बदलाव (प्रसार, Extension) होता है।",
+   "स्वयं प्रयोग करने, स्केल से सटीक माप लेने और उन्हें तालिका में दर्ज करके उनका विश्लेषण करने का कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat07.webp",
+  "centers": [
+   5.4,
+   22.9,
+   39.4,
+   56.1,
+   74.4,
+   91.6
+  ],
+  "aspect": 8.944,
+  "qr": [
+   "calendar/img/qr07_1.webp"
+  ]
+ }
+}

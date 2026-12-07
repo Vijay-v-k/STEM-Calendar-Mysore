@@ -1,0 +1,201 @@
+{
+ "page": 3,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 6",
+  "title": "Measuring Distance and Motion",
+  "intro": "The objects around us move in different ways. In this experiment, let us prepare a Magic working model that actually shows straight-line motion, curved motion, circular motion and periodic motion on a single model/board using simple materials, and learn the types of motion.",
+  "materials": [
+   "Thick wooden board for the base",
+   "Straight and curved-shaped channels/tracks",
+   "Marbles",
+   "Small plastic fan",
+   "Thread for hanging and a small weighted ball",
+   "Toy top",
+   "Glue / Gum"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the model board",
+    "d": "Take a thick cardboard or wooden board as the base (Base Board), and fix on it straight and curved tracks, a pendulum stand, and a fan/wheels, and prepare the 'working model showing the types of motion'."
+   },
+   {
+    "t": "Straight-line motion",
+    "d": "Release a marble in the sloping straight track on the board, let it roll from top to bottom, and observe it moving in a straight line."
+   },
+   {
+    "t": "Curved motion",
+    "d": "Release the marble in the curved (S-shaped) track and observe that it moves along a curved or winding path."
+   },
+   {
+    "t": "Circular motion",
+    "d": "Turn the plastic wheel/fan in the model with your hand and observe it moving in a circle around the central point."
+   },
+   {
+    "t": "Periodic motion",
+    "d": "Pull the pendulum ball tied to the stand to one side and let go. Observe that it swings back and forth along the same path at regular intervals."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Object/Model component",
+    "Key characteristics of the motion",
+    "Is there a fixed time/centre point?",
+    "Type of motion"
+   ],
+   "rows": [
+    [
+     "1",
+     "Marble moving in a straight track",
+     "The direction of motion never changes and it is along one straight line",
+     "There is no fixed centre, a straight path",
+     "Rectilinear Motion"
+    ],
+    [
+     "2",
+     "Ball rolling in the S-shaped track",
+     "The path of movement is full of turns and bends",
+     "The direction changes again and again",
+     "Curvilinear Motion"
+    ],
+    [
+     "3",
+     "Rotating plastic wheel/fan",
+     "It keeps turning at a fixed distance around a particular central part (axis)",
+     "Motion around a central point",
+     "Circular Motion"
+    ],
+    [
+     "4",
+     "Swinging pendulum",
+     "It moves back and forth along the same path at specific intervals of time (Regular Intervals)",
+     "The time is regular (Periodic)",
+     "Periodic Motion"
+    ]
+   ]
+  },
+  "questions": [
+   "Motion on the road: When a cow suddenly comes in the way, the driver turns the car away from the straight road. Here, the motion of the car changed from rectilinear motion to which motion? Why?",
+   "Playground: Compare and write the types of motion seen in the 'swing' and the 'slide' that children play on in the playground.",
+   "Household work: The pulley turning when drawing water from a well, and the machine needle moving up and down in a sewing machine. Which motions can be seen in these, respectively?",
+   "Space and planets: How would you say that both circular and periodic motions are present in the Earth going around the Sun and in the hands of a clock turning?",
+   "Mixed Motion: While riding a bicycle, observe the motion of the cycle's wheel and the motion of the road on which the cycle moves. How is it possible to have more than one motion in a single bicycle? Explain."
+  ],
+  "tryit": "In your school playground, try running in a straight line, running along a curved path, and sitting on a see-saw or slide and swinging back and forth; and make a list identifying which of rectilinear, curvilinear or periodic motions the movement of your body in each game belongs to.",
+  "outcomes": [
+   "Identification: Students observe the path of motion of different objects and correctly identify the different types of motion.",
+   "Experimental test: With the help of models, students directly test rectilinear, curvilinear, circular and periodic motions.",
+   "Application in daily life: Students analyse the motion of vehicles, machines and planets around them by relating it to the principles of science."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 6",
+  "title": "दूरी का मापन और गति",
+  "intro": "हमारे आसपास की वस्तुएँ अलग-अलग तरीकों से गति करती हैं। इस प्रयोग में, हम साधारण सामग्री से एक ही मॉडल/बोर्ड पर सीधी गति, वक्र गति, वृत्ताकार गति और आवर्ती गति को प्रत्यक्ष रूप से दिखाने वाला जादुई कार्यशील मॉडल तैयार करेंगे और गति के प्रकारों को सीखेंगे।",
+  "materials": [
+   "आधार के लिए मोटा लकड़ी का तख़्ता",
+   "सीधे और वक्र आकार के चैनल/ट्रैक",
+   "कंचे",
+   "छोटा प्लास्टिक का पंखा",
+   "लटकाने के लिए धागा और छोटी भारी गेंद",
+   "खिलौना लट्टू",
+   "गोंद / गम"
+  ],
+  "steps": [
+   {
+    "t": "मॉडल बोर्ड तैयार करना",
+    "d": "एक मोटा कार्डबोर्ड या लकड़ी का तख़्ता आधार (Base Board) के रूप में लीजिए, और उस पर सीधे और वक्र ट्रैक, पेंडुलम का स्टैंड तथा पंखा/चक्र जोड़कर 'गति के प्रकार दिखाने वाला कार्यशील मॉडल' तैयार कीजिए।"
+   },
+   {
+    "t": "सीधी गति",
+    "d": "बोर्ड पर ढलान वाले सीधे ट्रैक में कंचा छोड़िए, उसे ऊपर से नीचे लुढ़कने दीजिए और उसे सीधी रेखा में चलते हुए देखिए।"
+   },
+   {
+    "t": "वक्र गति",
+    "d": "कंचे को वक्र (S आकार के) ट्रैक में छोड़िए और देखिए कि वह घुमावदार या टेढ़े-मेढ़े मार्ग पर चलता है।"
+   },
+   {
+    "t": "वृत्ताकार गति",
+    "d": "मॉडल में लगे प्लास्टिक के चक्र/पंखे को हाथ से घुमाइए और देखिए कि वह केंद्र बिंदु के चारों ओर गोल घूमता है।"
+   },
+   {
+    "t": "आवर्ती गति",
+    "d": "स्टैंड में बँधी पेंडुलम की गेंद को एक ओर खींचकर छोड़ दीजिए। देखिए कि वह नियमित अंतराल पर उसी मार्ग में आगे-पीछे झूलती है।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "वस्तु/मॉडल का घटक",
+    "गति की विशेष विशेषता (Key Characteristics)",
+    "क्या निश्चित समय/केंद्र बिंदु है?",
+    "गति का प्रकार (Type of Motion)"
+   ],
+   "rows": [
+    [
+     "1",
+     "सीधे ट्रैक में चलने वाला कंचा",
+     "गति की दिशा कभी नहीं बदलती और वह एक ही सीधी रेखा में है",
+     "कोई स्थिर केंद्र नहीं, सीधा मार्ग",
+     "सरल रेखीय गति (Rectilinear Motion)"
+    ],
+    [
+     "2",
+     "S आकार के ट्रैक में लुढ़कने वाली गेंद",
+     "चलने का मार्ग मोड़ों और घुमावों से भरा है",
+     "दिशा बार-बार बदलती है",
+     "वक्र गति (Curvilinear Motion)"
+    ],
+    [
+     "3",
+     "घूमता प्लास्टिक का चक्र/पंखा",
+     "एक निश्चित मध्य भाग (अक्ष) के चारों ओर स्थिर दूरी पर घूमता रहता है",
+     "केंद्र बिंदु के चारों ओर गति",
+     "वृत्ताकार गति (Circular Motion)"
+    ],
+    [
+     "4",
+     "झूलता पेंडुलम",
+     "निश्चित समय के अंतराल (Regular Intervals) पर उसी मार्ग में आगे-पीछे चलता है",
+     "समय नियमित है (Periodic)",
+     "आवर्ती गति (Periodic Motion)"
+    ]
+   ]
+  },
+  "questions": [
+   "सड़क की गति: जब अचानक कोई गाय रास्ते में आ जाती है, तो चालक कार को सीधी सड़क से मोड़ देता है। यहाँ कार की गति सरल रेखीय गति से किस गति में बदल गई? क्यों?",
+   "खेल का मैदान: मैदान में बच्चे जिस 'झूले' (Swing) और 'फिसलपट्टी' (Slide) पर खेलते हैं - इन दोनों में दिखने वाली गतियों के प्रकारों की तुलना करके लिखिए।",
+   "घर के काम: कुएँ से पानी खींचते समय घिरनी (Pulley) का घूमना और सिलाई मशीन की सुई का ऊपर-नीचे चलना - इनमें क्रमशः कौन-सी गतियाँ देखी जा सकती हैं?",
+   "पृथ्वी और ग्रह: सूर्य के चारों ओर पृथ्वी का घूमना और घड़ी की सुइयों का घूमना, इन दोनों में वृत्ताकार और आवर्ती दोनों गतियाँ हैं, यह आप कैसे कहेंगे?",
+   "मिश्र गति (Mixed Motion): साइकिल चलाते समय साइकिल के पहिये की गति और जिस सड़क पर साइकिल चल रही है उसकी गति को देखिए। एक ही साइकिल में एक से अधिक गतियाँ कैसे संभव हैं? समझाइए।"
+  ],
+  "tryit": "अपने स्कूल के मैदान में सीधी रेखा में दौड़कर, टेढ़े रास्ते पर दौड़कर, तथा सीसॉ या फिसलपट्टी पर बैठकर आगे-पीछे झूलकर देखिए; और हर खेल में आपके शरीर की गति सरल रेखीय, वक्र या आवर्ती गतियों में से किसमें आती है, यह पहचानकर सूची बनाइए।",
+  "outcomes": [
+   "पहचान: विद्यार्थी अलग-अलग वस्तुओं की गति के मार्ग को देखकर गति के विभिन्न प्रकारों को सही ढंग से पहचानते हैं।",
+   "प्रायोगिक जाँच: विद्यार्थी मॉडलों की सहायता से सरल रेखीय, वक्र, वृत्ताकार और आवर्ती गतियों की प्रत्यक्ष जाँच करते हैं।",
+   "दैनिक जीवन में अनुप्रयोग: विद्यार्थी अपने आसपास के वाहनों, मशीनों और ग्रहों की गति को विज्ञान के सिद्धांतों से जोड़कर उसका विश्लेषण करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन कीजिए।"
+ },
+ "assets": {
+  "even": true,
+  "mat": "calendar/img/mat03.webp",
+  "centers": [
+   7.1,
+   21.4,
+   35.7,
+   50.0,
+   64.3,
+   78.6,
+   92.9
+  ],
+  "aspect": 9.353
+ }
+}

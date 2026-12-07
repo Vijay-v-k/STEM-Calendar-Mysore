@@ -1,0 +1,235 @@
+{
+ "page": 5,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 7",
+  "title": "Changes Around Us: Physical and Chemical",
+  "intro": "Many changes take place around us every day. In some changes no new substance is formed; these are called physical changes. In some other changes, new substances with completely new properties are formed; these are called chemical changes. Through this experiment, let us analyse examples from daily life and identify the types of changes.",
+  "materials": [
+   "Transparent cup",
+   "Rock salt",
+   "Baking soda",
+   "Vinegar",
+   "Candle",
+   "New nail and rusted nail",
+   "Lemon juice",
+   "Balloon",
+   "Marker"
+  ],
+  "steps": [
+   {
+    "t": "Observation and preparation",
+    "d": "Observe all the materials given, and observe their original form and state."
+   },
+   {
+    "t": "Dissolving and bubbling",
+    "d": "First pour rock salt into a glass of water and stir; then in a bottle, mix vinegar and baking soda and immediately put a balloon over the mouth of the bottle."
+   },
+   {
+    "t": "Burning and rust test",
+    "d": "Light the candle and observe it for a few minutes; note the difference between the new nail and the rusted nail."
+   },
+   {
+    "t": "Test of chemical reaction",
+    "d": "Put the rusted nail in lemon juice in a small container, keep it for a little while and observe."
+   },
+   {
+    "t": "Air test",
+    "d": "Blow air into a balloon, then slowly let the air out and observe its shape."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Experiment / Activity",
+    "Observation (what happened?)",
+    "Type of change (Physical / Chemical)",
+    "Reason / Clue"
+   ],
+   "rows": [
+    [
+     "1",
+     "Dissolving rock salt in water",
+     "The salt dissolved in the water",
+     "Physical change",
+     "No new substance is formed"
+    ],
+    [
+     "2",
+     "Baking soda + vinegar (using the balloon)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Burning a candle",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Comparison of a new nail and a rusted nail",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Putting the rusted nail in lemon juice",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "Blowing air into a balloon and letting it out",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "When salt dissolves in water, its taste remains salty. But why does the gas formed on adding vinegar and baking soda not have the properties of the original substances?",
+   "The iron grills of windows/doors of buildings in the seacoast areas get rusted very quickly. What measures can be used to prevent this?",
+   "Curd is made from milk, and ice cream is made from milk. Which of these is a physical change and which is a chemical change? Explain.",
+   "How would you justify that both physical and chemical changes take place together when a candle burns?",
+   "Just as lemon juice dissolves rust on an iron nail, why do people use lemon to clean the copper vessels in our homes?"
+  ],
+  "tryit": "Pour a few drops of lemon juice onto a small spoonful of milk and observe what happens. Tear a piece of paper into small pieces. Burn another piece of paper and blow it out. Identify the changes (physical or chemical) that took place in these two experiments, and prepare your answer along with the reasons.",
+  "outcomes": [
+   "Students analyse the basic differences between physical and chemical changes through experimental evidence.",
+   "Students develop the skill of identifying chemical reactions on the basis of gas formation, colour change and differences in temperature."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 7",
+  "title": "हमारे आसपास के परिवर्तन: भौतिक और रासायनिक",
+  "intro": "हमारे आसपास हर दिन कई परिवर्तन होते रहते हैं। कुछ परिवर्तनों में कोई नया पदार्थ नहीं बनता, इन्हें भौतिक परिवर्तन कहा जाता है। कुछ अन्य परिवर्तनों में बिल्कुल नए गुणों वाले नए पदार्थ बनते हैं, इन्हें रासायनिक परिवर्तन कहा जाता है। इस प्रयोग के माध्यम से, आइए रोज़मर्रा के जीवन के उदाहरणों का विश्लेषण करके परिवर्तनों के प्रकारों को पहचानें।",
+  "materials": [
+   "पारदर्शी कप",
+   "सेंधा/मोटा नमक",
+   "बेकिंग सोडा",
+   "सिरका (विनेगर)",
+   "मोमबत्ती",
+   "नई कील और जंग लगी कील",
+   "नींबू का रस",
+   "गुब्बारा",
+   "मार्कर"
+  ],
+  "steps": [
+   {
+    "t": "निरीक्षण और तैयारी",
+    "d": "दी गई सभी सामग्रियों को देखिए, और उनके मूल रूप तथा अवस्था का निरीक्षण कीजिए।"
+   },
+   {
+    "t": "घोलना और बुलबुले बनाना",
+    "d": "पहले एक गिलास पानी में नमक डालकर हिलाइए; फिर एक बोतल में सिरका और बेकिंग सोडा मिलाइए और तुरंत बोतल के मुँह पर गुब्बारा लगा दीजिए।"
+   },
+   {
+    "t": "जलना और जंग की जाँच",
+    "d": "मोमबत्ती जलाकर कुछ मिनट तक देखिए; नई कील और जंग लगी कील के बीच का अंतर नोट कीजिए।"
+   },
+   {
+    "t": "रासायनिक क्रिया की जाँच",
+    "d": "जंग लगी कील को एक छोटे बर्तन में नींबू के रस में डालकर थोड़ी देर रखिए और देखिए।"
+   },
+   {
+    "t": "हवा की जाँच",
+    "d": "एक गुब्बारे में हवा फूँकिए, फिर धीरे से हवा बाहर निकाल दीजिए और उसके आकार को देखिए।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "प्रयोग / गतिविधि",
+    "निरीक्षण (क्या हुआ?)",
+    "परिवर्तन का प्रकार (भौतिक / रासायनिक)",
+    "कारण / संकेत"
+   ],
+   "rows": [
+    [
+     "1",
+     "सेंधा/मोटे नमक को पानी में घोलना",
+     "नमक पानी में घुल गया",
+     "भौतिक परिवर्तन",
+     "कोई नया पदार्थ नहीं बना"
+    ],
+    [
+     "2",
+     "बेकिंग सोडा + सिरका (गुब्बारे का उपयोग करके)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "मोमबत्ती जलाना",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "नई कील और जंग लगी कील की तुलना",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "जंग लगी कील को नींबू के रस में डालना",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "गुब्बारे में हवा फूँकना और बाहर निकालना",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "नमक के पानी में घुलने पर उसका स्वाद नमकीन ही रहता है। लेकिन सिरका और बेकिंग सोडा मिलाने पर बनने वाली गैस में मूल पदार्थों के गुण क्यों नहीं होते?",
+   "समुद्र तट के क्षेत्रों में इमारतों की खिड़कियों/दरवाज़ों की लोहे की जालियों में बहुत जल्दी जंग लग जाती है। इसे रोकने के लिए कौन-से उपाय अपनाए जा सकते हैं?",
+   "दूध से दही बनता है और दूध से आइसक्रीम बनती है - इनमें से कौन-सा भौतिक परिवर्तन है और कौन-सा रासायनिक परिवर्तन? समझाइए।",
+   "मोमबत्ती जलते समय भौतिक और रासायनिक दोनों परिवर्तन एक साथ होते हैं, इसका समर्थन आप कैसे करेंगे?",
+   "जिस तरह नींबू का रस लोहे की कील की जंग को घोल देता है, उसी तरह हमारे घरों के ताँबे के बर्तन साफ़ करने के लिए लोग नींबू का उपयोग क्यों करते हैं?"
+  ],
+  "tryit": "एक छोटे चम्मच दूध में नींबू के रस की कुछ बूँदें डालकर देखिए कि क्या होता है। एक कागज़ के टुकड़े को फाड़कर छोटे टुकड़े कीजिए। दूसरे कागज़ के टुकड़े को जलाकर फूँक मारकर बुझा दीजिए। इन दोनों प्रयोगों में हुए परिवर्तनों (भौतिक या रासायनिक) को पहचानिए, और कारणों के साथ अपना उत्तर तैयार कीजिए।",
+  "outcomes": [
+   "विद्यार्थी प्रायोगिक प्रमाणों के आधार पर भौतिक और रासायनिक परिवर्तनों के बीच के मूल अंतर का विश्लेषण करते हैं।",
+   "विद्यार्थी गैस बनने, रंग बदलने और तापमान में अंतर के आधार पर रासायनिक क्रियाओं को पहचानने का कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन कीजिए।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat05.webp",
+  "centers": [
+   5.6,
+   18.0,
+   30.0,
+   39.5,
+   50.1,
+   60.2,
+   73.0,
+   83.4,
+   94.9
+  ],
+  "aspect": 8.673,
+  "qr": [
+   "calendar/img/qr05_1.webp"
+  ]
+ }
+}

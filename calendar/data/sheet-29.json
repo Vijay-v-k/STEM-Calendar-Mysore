@@ -1,0 +1,201 @@
+{
+ "page": 29,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 8",
+  "title": "Multiple reflections and calculation of angle using two plane mirrors",
+  "intro": "When an object is placed in front of one plane mirror, one image is seen. But when two plane mirrors are joined at a specific angle, for example ninety degrees, sixty degrees and forty-five degrees, and an object is placed between them, many images are formed. In this activity, using a protractor, students change the angle between the mirrors, count the number of images, and discover for themselves the mathematical rule that the number of images is equal to 360 degrees divided by the angle, minus one.",
+  "materials": [
+   "Plane mirrors",
+   "Cellophane tape",
+   "White paper",
+   "Protractor",
+   "Pencil and scale",
+   "Small doll"
+  ],
+  "steps": [
+   {
+    "t": "Joining the mirrors",
+    "d": "Join the back edges of the two plane mirrors with cellophane tape so that they can be turned to any angle like a book. Stick the edges straight and tightly so that no light passes between the two mirrors."
+   },
+   {
+    "t": "Marking the angles",
+    "d": "On the white paper, using a protractor, draw lines for the angles of ninety degrees, sixty degrees, forty-five degrees and thirty degrees. Using a pencil, write down the measure of the angle clearly beside each line."
+   },
+   {
+    "t": "Testing the ninety degree angle",
+    "d": "Stand the joined mirrors on the paper exactly on the lines. Place a doll at the middle. Make sure the mirrors do not shake and the doll is at an equal distance from both mirrors."
+   },
+   {
+    "t": "Counting the images",
+    "d": "Carefully count the total number of images seen in the mirrors and record it in the table. Do not leave out the images seen at the two corners of the mirrors, and observe them exactly."
+   },
+   {
+    "t": "Changing the angle and the rule",
+    "d": "Change the angle between the mirrors to sixty degrees, forty-five degrees and thirty degrees, and count the images. Observe how the images increase as the angle decreases, and discover the rule of mathematics."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "S.No.",
+    "Angle between the mirrors",
+    "Value (360° ÷ θ)",
+    "Number of images seen in the mirrors (n)",
+    "Does the formula found (n = 360°/θ - 1) match?"
+   ],
+   "rows": [
+    [
+     "1",
+     "120°",
+     "3",
+     "2",
+     "Yes (3 - 1 = 2)"
+    ],
+    [
+     "2",
+     "90°",
+     "4"
+    ],
+    [
+     "3",
+     "60°",
+     "6"
+    ],
+    [
+     "4",
+     "45°",
+     "8"
+    ],
+    [
+     "5",
+     "30°",
+     "12"
+    ]
+   ]
+  },
+  "questions": [
+   "As the angle between the two mirrors decreases, does the number of images increase or decrease?",
+   "If the mirrors are placed at an angle of 180° (in one straight line), how many images are seen?",
+   "If the mirrors are placed parallel to each other (at 0° angle, facing each other), how many images are formed?",
+   "How is this principle used in a barber shop or trial rooms to show the back of the head?",
+   "In a kaleidoscope, how many mirrors are joined, and at what angle?"
+  ],
+  "tryit": "At home, students use 3 old mirror pieces or a shiny plastic sheet and coloured glass bangle pieces to make a simple triangular 'kaleidoscope' with a 60° angle and display it in class.",
+  "outcomes": [
+   "They observe the principle of multiple reflection through an experiment and understand it.",
+   "They develop the skill of accurately measuring angles using a protractor and forming the mathematical formula (n=360°/θ - 1) from the data.",
+   "They recognise that one image behaves as an object for another mirror.",
+   "They discuss the arrangement of optical instruments such as the kaleidoscope and the periscope."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "दो समतल दर्पणों से बहु प्रतिबिंब और कोण की गणना",
+  "intro": "एक समतल दर्पण के सामने वस्तु रखने पर एक प्रतिबिंब दिखता है। लेकिन दो समतल दर्पणों को निश्चित कोण पर, जैसे नब्बे डिग्री, साठ डिग्री और पैंतालीस डिग्री पर जोड़कर उनके बीच वस्तु रखने से कई प्रतिबिंब बनते हैं। इस गतिविधि में विद्यार्थी कोणमापक की मदद से दर्पणों के बीच का कोण बदलते हुए प्रतिबिंबों की संख्या गिनते हैं और स्वयं यह गणितीय नियम खोजते हैं कि प्रतिबिंबों की संख्या तीन सौ साठ डिग्री को कोण से भाग देने पर आए उत्तर में से एक घटाने के बराबर होती है।",
+  "materials": [
+   "समतल दर्पण",
+   "सेलोफ़न टेप",
+   "सफ़ेद काग़ज़",
+   "कोणमापक",
+   "पेंसिल और स्केल",
+   "छोटी गुड़िया"
+  ],
+  "steps": [
+   {
+    "t": "दर्पणों को जोड़ना",
+    "d": "दो समतल दर्पणों के पिछले किनारों को सेलोफ़न टेप से जोड़ें ताकि वे किताब की तरह किसी भी कोण पर मुड़ सकें। किनारों को सीधा और कसकर चिपकाएँ ताकि दोनों दर्पणों के बीच से रोशनी न निकले।"
+   },
+   {
+    "t": "कोणों को चिह्नित करना",
+    "d": "सफ़ेद काग़ज़ पर कोणमापक की मदद से नब्बे डिग्री, साठ डिग्री, पैंतालीस डिग्री और तीस डिग्री के कोणों की रेखाएँ खींचें। पेंसिल से हर रेखा के पास कोण का माप साफ़ लिखें।"
+   },
+   {
+    "t": "नब्बे डिग्री कोण की जाँच",
+    "d": "जुड़े हुए दर्पणों को काग़ज़ पर रेखाओं के ठीक ऊपर सीधा खड़ा करें। बीच में एक गुड़िया रखें। ध्यान रखें कि दर्पण हिलें नहीं और गुड़िया दोनों दर्पणों से बराबर दूरी पर हो।"
+   },
+   {
+    "t": "प्रतिबिंबों की गिनती",
+    "d": "दर्पणों में दिखने वाले कुल प्रतिबिंबों की संख्या ध्यान से गिनकर तालिका में दर्ज करें। दर्पणों के दोनों कोनों में दिखने वाले प्रतिबिंबों को भी छोड़े बिना ठीक से देखें।"
+   },
+   {
+    "t": "कोण बदलना और नियम",
+    "d": "दर्पणों के बीच के कोण को साठ डिग्री, पैंतालीस डिग्री और तीस डिग्री में बदलकर प्रतिबिंब गिनें। देखें कि कोण घटने पर प्रतिबिंब कैसे बढ़ते हैं, और गणित का नियम खोजें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "दर्पणों के बीच का कोण",
+    "मान (360° ÷ θ)",
+    "दर्पणों में दिखे प्रतिबिंबों की संख्या (n)",
+    "क्या खोजा गया सूत्र (n = 360°/θ - 1) सही बैठता है?"
+   ],
+   "rows": [
+    [
+     "1",
+     "120°",
+     "3",
+     "2",
+     "हाँ (3 - 1 = 2)"
+    ],
+    [
+     "2",
+     "90°",
+     "4"
+    ],
+    [
+     "3",
+     "60°",
+     "6"
+    ],
+    [
+     "4",
+     "45°",
+     "8"
+    ],
+    [
+     "5",
+     "30°",
+     "12"
+    ]
+   ]
+  },
+  "questions": [
+   "दो दर्पणों के बीच का कोण घटने पर प्रतिबिंबों की संख्या बढ़ती है या घटती है?",
+   "दर्पणों को 180° के कोण पर (एक ही सीधी रेखा में) रखने पर कितने प्रतिबिंब दिखते हैं?",
+   "दर्पणों को एक-दूसरे के समानांतर (0° कोण पर, आमने-सामने) रखने पर कितने प्रतिबिंब बनते हैं?",
+   "नाई की दुकान (Barber Shop) या ट्रायल रूम में सिर का पिछला हिस्सा दिखाने के लिए इस सिद्धांत का उपयोग कैसे होता है?",
+   "बहुरूपदर्शी (Kaleidoscope) में कितने दर्पण किस कोण पर जोड़े जाते हैं?"
+  ],
+  "tryit": "विद्यार्थी घर पर पुराने 3 दर्पणों के टुकड़ों या चमकदार प्लास्टिक शीट और रंगीन चूड़ियों के टुकड़ों से 60° कोण वाला त्रिकोणाकार सरल 'बहुरूपदर्शी' (Kaleidoscope) बनाकर कक्षा में प्रदर्शित करते हैं।",
+  "outcomes": [
+   "वे बहु प्रतिबिंब (Multiple Reflection) के सिद्धांत को प्रयोग द्वारा देखकर समझते हैं।",
+   "वे कोणमापक से कोणों को सटीक मापने और आँकड़ों से गणितीय सूत्र (n=360°/θ - 1) बनाने का कौशल विकसित करते हैं।",
+   "वे पहचानते हैं कि एक प्रतिबिंब दूसरे दर्पण के लिए वस्तु की तरह व्यवहार करता है।",
+   "वे पेरिस्कोप और कैलिडोस्कोप जैसे प्रकाशीय उपकरणों की बनावट पर चर्चा करते हैं।"
+  ],
+  "resourcesNote": "मूल पत्रक पर दिए गए QR कोड स्कैन करके वीडियो संसाधन देखें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat29.webp",
+  "centers": [
+   8.1,
+   27.0,
+   41.9,
+   60.9,
+   79.6,
+   92.4
+  ],
+  "aspect": 8.063,
+  "qr": [
+   "calendar/img/qr29_1.webp",
+   "calendar/img/qr29_2.webp"
+  ]
+ }
+}

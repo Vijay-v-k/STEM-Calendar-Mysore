@@ -1,0 +1,178 @@
+{
+ "page": 24,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 6",
+  "title": "Separating oil and water - A separating funnel we make ourselves",
+  "intro": "Two liquids like water and cooking oil do not mix with each other (immiscible liquids). When they are put together, because of the difference in density, the oil stays in the upper layer and the water in the lower layer. When the tumbler is simply tilted and poured, a little water may come along with the oil. A model of a 'separating funnel' that lets out the lower liquid in a controlled way from the bottom is made in this activity, and we learn to separate oil and water accurately.",
+  "materials": [
+   "Plastic bottle",
+   "Plastic straws",
+   "Clay",
+   "Water",
+   "Cooking oil",
+   "Glass tumblers",
+   "Food colours"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the separating funnel",
+    "d": "Cut off the bottom of the plastic bottle and turn the bottle upside down. Make a small hole in the middle of the cap, pass a straw about 3 cm long through it and fix it firmly with clay. Close the tip of the straw with a finger or a clip."
+   },
+   {
+    "t": "Preparing the mixture",
+    "d": "Take 100 ml of water in a tumbler and add 2 drops of food colour. Add 50 ml of cooking oil to it and stir well. Adding colour to the water makes it easy to identify the lower layer of water. When stirred well, small oil droplets are seen scattered in the water."
+   },
+   {
+    "t": "Forming the layers",
+    "d": "Hold the bottle upside down with its neck facing down, and pour the oil and coloured water mixture into it. Keep it steady without disturbing it for 3 minutes. During this time the coloured water, which has more density, goes down and the lighter oil rises to the top and forms a separate layer. Wait until the boundary between the two layers can be seen clearly."
+   },
+   {
+    "t": "Separating the lower layer",
+    "d": "Once clear layers have formed, with coloured water at the bottom and oil on top, place an empty tumbler under the funnel. Slowly loosen the finger on the straw and let only the coloured water at the bottom fall into the tumbler. To control the speed of the flow of water, loosen the finger only a little. As soon as the layer of oil reaches the tip, close the straw."
+   },
+   {
+    "t": "Separating the oil and observing",
+    "d": "Collect the remaining oil in another tumbler. Examine the purity of the two liquids. Observe whether the water collected in the first tumbler is pure and whether any oil is mixed in it. Record how accurate this separating funnel method is."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying the results",
+   "cols": [
+    "Sl. No.",
+    "Component liquid",
+    "Position in the mixture (top/bottom)",
+    "Method of separation",
+    "Purity of the collected liquid"
+   ],
+   "rows": [
+    [
+     "1",
+     "Coloured water",
+     "Lower layer",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Cooking oil",
+     "Upper layer",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Why do oil and water stand as separate layers even after being mixed well?",
+   "What is the reason for oil floating on water?",
+   "Why is it better to remove the water from the bottom through a straw than to pour it off carefully from the top?",
+   "Can a mixture of water and milk be separated by this method? Why?",
+   "What method will you use in the kitchen to separate the oil/ghee floating on top of sambar or rasam?"
+  ],
+  "tryit": "At home, take half a transparent tumbler of water, add 2 spoons of coconut oil and 2 spoons of mustard oil or cooking oil, and observe. Then keep the tumbler in the freezer for 15 minutes and see. (When the coconut oil becomes solid, it can be separated by lifting it out with the hand or a spoon!) Record how the method of separation changes between the liquid and the solid state.",
+  "outcomes": [
+   "Students learn that immiscible (non-mixing) liquids can be separated on the basis of the difference in density.",
+   "Students understand how a separating funnel works through a low-cost model.",
+   "Students compare the accuracy of the settling method and the separating funnel method.",
+   "Students develop the engineering skill of making a science device from a waste plastic bottle."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "तेल और पानी को अलग करना - हमारा अपना बनाया पृथक्करण कीप (सेपरेटिंग फ़नल)",
+  "intro": "पानी और खाना पकाने के तेल जैसे दो द्रव आपस में नहीं मिलते (अमिश्रणीय द्रव)। उन्हें एक साथ रखने पर घनत्व के अंतर के कारण तेल ऊपरी परत में और पानी निचली परत में रहता है। केवल गिलास को टेढ़ा करके उँडेलने पर तेल के साथ थोड़ा पानी भी आ सकता है। इस गतिविधि में नीचे से नियंत्रित ढंग से निचला द्रव बाहर निकालने वाले 'पृथक्करण कीप' (Separating Funnel) का एक मॉडल बनाया जाता है और तेल तथा पानी को सटीक रूप से अलग करना सीखा जाता है।",
+  "materials": [
+   "प्लास्टिक की बोतल",
+   "प्लास्टिक की स्ट्रॉ",
+   "चिकनी मिट्टी",
+   "पानी",
+   "खाना पकाने का तेल",
+   "काँच के गिलास",
+   "खाद्य रंग"
+  ],
+  "steps": [
+   {
+    "t": "पृथक्करण कीप तैयार करना",
+    "d": "प्लास्टिक की बोतल का निचला भाग काट दें और बोतल को उलटा कर लें। ढक्कन के बीच में एक छोटा छेद करें, उसमें लगभग 3 सेमी लंबी स्ट्रॉ डालें और चिकनी मिट्टी से मजबूती से जमा दें। स्ट्रॉ के सिरे को उँगली या क्लिप से बंद कर दें।"
+   },
+   {
+    "t": "मिश्रण तैयार करना",
+    "d": "एक गिलास में 100 मि.ली. पानी लें और उसमें खाद्य रंग की 2 बूँदें डालें। उसमें 50 मि.ली. खाना पकाने का तेल मिलाकर अच्छी तरह चलाएँ। पानी में रंग मिलाने से नीचे की पानी की परत को पहचानना आसान हो जाता है। अच्छी तरह चलाने पर तेल की छोटी बूँदें पानी में बिखरी हुई दिखाई देती हैं।"
+   },
+   {
+    "t": "परतों का बनना",
+    "d": "बोतल को गर्दन नीचे की ओर करके उलटा पकड़ें और उसमें तेल और रंगीन पानी का मिश्रण डालें। उसे बिना हिलाए 3 मिनट तक स्थिर रखें। इस दौरान अधिक घनत्व वाला रंगीन पानी नीचे चला जाता है और हल्का तेल ऊपर आकर अलग परत बना लेता है। दोनों परतों के बीच की सीमा साफ़ दिखाई देने तक प्रतीक्षा करें।"
+   },
+   {
+    "t": "निचली परत को अलग करना",
+    "d": "जब रंगीन पानी नीचे और तेल ऊपर की साफ़ परतें बन जाएँ, तो कीप के नीचे एक खाली गिलास रखें। स्ट्रॉ पर रखी उँगली को धीरे-धीरे ढीला करें और केवल नीचे का रंगीन पानी गिलास में गिरने दें। पानी के बहाव की गति को नियंत्रित करने के लिए उँगली को थोड़ा ही ढीला करें। तेल की परत के सिरे तक आते ही स्ट्रॉ को बंद कर दें।"
+   },
+   {
+    "t": "तेल को अलग करना और अवलोकन",
+    "d": "बचा हुआ तेल दूसरे गिलास में इकट्ठा करें। दोनों द्रवों की शुद्धता की जाँच करें। देखें कि पहले गिलास में इकट्ठा किया गया पानी शुद्ध है या नहीं और उसमें तेल मिला है या नहीं। दर्ज करें कि यह पृथक्करण कीप की विधि कितनी सटीक है।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "घटक द्रव",
+    "मिश्रण में स्थान (ऊपर/नीचे)",
+    "अलग करने की विधि",
+    "इकट्ठा किए गए द्रव की शुद्धता"
+   ],
+   "rows": [
+    [
+     "1",
+     "रंगीन पानी",
+     "निचली परत",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "खाना पकाने का तेल",
+     "ऊपरी परत",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "तेल और पानी को अच्छी तरह मिलाने के बाद भी वे अलग-अलग परतों में क्यों टिकते हैं?",
+   "तेल के पानी पर तैरने का क्या कारण है?",
+   "ऊपर से सावधानी से उँडेलने की तुलना में नीचे से स्ट्रॉ द्वारा पानी निकालना अधिक अच्छा क्यों है?",
+   "क्या पानी और दूध के मिश्रण को इस विधि से अलग किया जा सकता है? क्यों?",
+   "रसोई में सांभर या रसम के ऊपर तैरते तेल/घी को अलग करने के लिए आप कौन-सी विधि अपनाएँगे?"
+  ],
+  "tryit": "घर में ही एक पारदर्शी गिलास में आधा पानी लें, उसमें 2 चम्मच नारियल का तेल और 2 चम्मच सरसों का तेल या खाना पकाने का तेल डालकर देखें। फिर गिलास को 15 मिनट के लिए फ़्रीज़र में रखकर देखें। (जब नारियल का तेल जम जाए, तो उसे हाथ या चम्मच से उठाकर अलग किया जा सकता है!) दर्ज करें कि द्रव और ठोस अवस्था में अलग करने की विधि कैसे बदलती है।",
+  "outcomes": [
+   "विद्यार्थी जानते हैं कि न मिलने वाले (अमिश्रणीय) द्रवों को घनत्व के अंतर के आधार पर अलग किया जा सकता है।",
+   "विद्यार्थी कम लागत वाले मॉडल से पृथक्करण कीप की कार्यप्रणाली समझते हैं।",
+   "विद्यार्थी बैठने देने की विधि और पृथक्करण कीप की विधि की सटीकता की तुलना करते हैं।",
+   "विद्यार्थी बेकार प्लास्टिक की बोतल से विज्ञान का उपकरण बनाने का इंजीनियरिंग कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat24.webp",
+  "centers": [
+   6.0,
+   19.0,
+   30.8,
+   45.3,
+   59.9,
+   75.2,
+   92.0
+  ],
+  "aspect": 8.017,
+  "qr": [
+   "calendar/img/qr24_1.webp",
+   "calendar/img/qr24_2.webp"
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "page": 4,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 7",
+  "title": "The World of Metals and Non-metals",
+  "intro": "Metals allow heat to spread (conduct) through them. In this experiment, we will stick small tacks (pins) with the help of wax on rods of different metals (copper, iron) and a non-metal (plastic/wood), heat one end, and learn the property of thermal conductivity by observing how fast the heat travels through the rod, melts the wax and makes the tacks fall down.",
+  "materials": [
+   "Copper strip/wire",
+   "Iron rod",
+   "Wooden ice-cream stick",
+   "Tacks (drawing pins)",
+   "Wax",
+   "Spirit lamp",
+   "Stopwatch"
+  ],
+  "steps": [
+   {
+    "t": "Sticking the tacks",
+    "d": "Put drops of melted wax on the copper, iron and plastic rods at equal distances (one every 2 cm), and stick 2-3 tacks. Leave the wax for 1 minute to harden."
+   },
+   {
+    "t": "Fixing the rods safely",
+    "d": "Fix one end of each rod safely in a Safety Holder or a stand so that your hand does not burn, and keep it so that the tacks hang downwards."
+   },
+   {
+    "t": "Giving heat",
+    "d": "Place the flame of a candle or spirit lamp under the free end of the rod and begin heating it. Keep the amount of heat given to all three rods the same."
+   },
+   {
+    "t": "Observation and recording the time",
+    "d": "Observe how the heat travels from the end near the flame to the cold end, as if heating it. Note in the stopwatch the time at which the first tack falls from each rod."
+   },
+   {
+    "t": "Cooling and cleaning",
+    "d": "After the experiment, switch off the flame and do not touch the rods until they cool. Clean the remaining wax from the rods and keep them safely."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Rod / object tested",
+    "Did the tack fall in 2 minutes? (Yes / No)",
+    "Time taken for the first tack to fall",
+    "Nature of thermal conductivity"
+   ],
+   "rows": [
+    [
+     "1",
+     "Copper Rod",
+     "Yes",
+     "Very fast (about 20 - 30 seconds)",
+     "Best conductor of heat (Best Conductor)"
+    ],
+    [
+     "2",
+     "Iron Rod",
+     "Yes",
+     "At normal speed (about 70 seconds)",
+     "Conductor of heat (Good Conductor)"
+    ],
+    [
+     "3",
+     "Plastic / wooden rod",
+     "No",
+     "Does not fall (the wax does not melt)",
+     "Insulator / poor conductor of heat (Insulator)"
+    ]
+   ]
+  },
+  "questions": [
+   "The tack near the flame fell first, and the tack far away fell later. What is the reason? (Explain the direction of heat conduction.)",
+   "Although copper and iron are both metals, why did the tack fall quickly in the copper rod? What do you learn from this?",
+   "A plastic spoon kept in sunlight becomes hot on the surface, but in this experiment, why did heat not conduct in the plastic rod? What is the difference between heat conduction and absorption?",
+   "Why are the base of the cooker or frying pan that we use in the kitchen made of copper or aluminium, and its handle made of Bakelite/plastic?",
+   "In winter, a steel bench feels much colder than a wooden chair when we sit on it. Explain the reason for this on the basis of this STEM activity."
+  ],
+  "tryit": "At home, take a tumbler of hot water and dip a steel spoon, a plastic spoon and a wooden stick in it all at once. After about 2 minutes, touch with your finger the ends of the three things sticking out of the water. Experience for yourself which thing's end became hot and which one did not, and then share your experience and the answer you found with your teacher and friends at school.",
+  "outcomes": [
+   "Experimental skill: Students prove through experiment that metals conduct heat and non-metals are poor conductors / insulators of heat.",
+   "Analytical understanding: Students compare and analyse that not all metals conduct heat at the same speed, and that the amount of thermal conductivity differs in different metals.",
+   "Application in daily life: Students understand the science behind the design of everyday household objects."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 7",
+  "title": "धातुओं और अधातुओं की दुनिया",
+  "intro": "धातुएँ अपने भीतर से ऊष्मा को फैलने (चालन) देती हैं। इस प्रयोग में, हम अलग-अलग धातु (ताँबा, लोहा) और अधातु (प्लास्टिक/लकड़ी) की छड़ों पर मोम की सहायता से छोटे पिन चिपकाएँगे, एक सिरे को गर्म करेंगे, और यह देखकर कि ऊष्मा छड़ में कितनी तेज़ी से चलकर मोम को पिघलाती है और पिनों को नीचे गिराती है, ऊष्मा चालकता का गुण सीखेंगे।",
+  "materials": [
+   "ताँबे की पट्टी/तार",
+   "लोहे की छड़",
+   "लकड़ी की आइसक्रीम की डंडी",
+   "पिन (ड्राइंग पिन)",
+   "मोम",
+   "स्प्रिट लैंप",
+   "स्टॉपवॉच"
+  ],
+  "steps": [
+   {
+    "t": "पिन चिपकाना",
+    "d": "पिघले मोम की बूँदें ताँबे, लोहे और प्लास्टिक की छड़ों पर समान दूरी पर (हर 2 सेमी पर एक) डालकर 2-3 पिन चिपका दीजिए। मोम को सख़्त होने के लिए 1 मिनट छोड़ दीजिए।"
+   },
+   {
+    "t": "छड़ों को सुरक्षित रूप से लगाना",
+    "d": "हर छड़ का एक सिरा हाथ न जले इस तरह सुरक्षा होल्डर (Safety Holder) या स्टैंड में सुरक्षित रूप से कस दीजिए, और ऐसे रखिए कि पिन नीचे की ओर लटके रहें।"
+   },
+   {
+    "t": "ऊष्मा देना",
+    "d": "छड़ के खुले सिरे के नीचे मोमबत्ती या स्प्रिट लैंप की लौ रखकर उसे गर्म करना शुरू कीजिए। तीनों छड़ों को दी जाने वाली ऊष्मा की मात्रा समान रखिए।"
+   },
+   {
+    "t": "निरीक्षण और समय दर्ज करना",
+    "d": "देखिए कि गर्म करते समय ऊष्मा लौ के पास वाले सिरे से ठंडे सिरे की ओर कैसे चलती है। हर छड़ से पहला पिन गिरने का समय स्टॉपवॉच में दर्ज कीजिए।"
+   },
+   {
+    "t": "ठंडा करना और सफ़ाई",
+    "d": "प्रयोग पूरा होने के बाद लौ बुझा दीजिए और छड़ों के ठंडा होने तक उन्हें मत छुइए। छड़ों से बचा हुआ मोम साफ़ कीजिए और उन्हें सुरक्षित रख दीजिए।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "जाँची गई छड़ / वस्तु",
+    "क्या 2 मिनट में पिन गिरा? (हाँ / नहीं)",
+    "पहला पिन गिरने में लगा समय",
+    "ऊष्मा चालकता का स्वभाव"
+   ],
+   "rows": [
+    [
+     "1",
+     "ताँबे की पट्टी (Copper Rod)",
+     "हाँ",
+     "बहुत तेज़ी से (लगभग 20 - 30 सेकंड)",
+     "ऊष्मा का सर्वोत्तम चालक (Best Conductor)"
+    ],
+    [
+     "2",
+     "लोहे की छड़ (Iron Rod)",
+     "हाँ",
+     "सामान्य गति से (लगभग 70 सेकंड)",
+     "ऊष्मा का चालक (Good Conductor)"
+    ],
+    [
+     "3",
+     "प्लास्टिक / लकड़ी की छड़",
+     "नहीं",
+     "गिरता नहीं (मोम नहीं पिघलता)",
+     "ऊष्मा का कुचालक / दुर्बल चालक (Insulator)"
+    ]
+   ]
+  },
+  "questions": [
+   "लौ के पास वाला पिन पहले गिरा और दूर वाला पिन बाद में गिरा। इसका क्या कारण है? (ऊष्मा चालन की दिशा समझाइए।)",
+   "ताँबा और लोहा दोनों धातुएँ होने पर भी, ताँबे की छड़ में पिन जल्दी क्यों गिरा? इससे आपको क्या पता चलता है?",
+   "धूप में रखा प्लास्टिक का चम्मच ऊपर से गर्म हो जाता है, लेकिन इस प्रयोग में प्लास्टिक की छड़ में ऊष्मा का चालन क्यों नहीं हुआ? ऊष्मा चालन और अवशोषण में क्या अंतर है?",
+   "रसोई में उपयोग होने वाले कुकर या फ्राइंग पैन का तल ताँबे या एल्यूमीनियम से और उसका हैंडल (Handle) बेकेलाइट/प्लास्टिक से क्यों बनाया जाता है?",
+   "सर्दियों में लकड़ी की कुर्सी की तुलना में स्टील की बेंच पर बैठने पर अधिक ठंड महसूस होती है। इस STEM गतिविधि के आधार पर इसका कारण समझाइए।"
+  ],
+  "tryit": "घर में एक गिलास गर्म पानी लीजिए और उसमें स्टील का चम्मच, प्लास्टिक का चम्मच और लकड़ी की डंडी एक साथ डुबोइए। लगभग 2 मिनट बाद, पानी से बाहर निकले तीनों चीज़ों के सिरों को अपनी उँगली से छूकर देखिए। खुद अनुभव कीजिए कि किस चीज़ का सिरा गर्म हुआ और किसका नहीं हुआ, फिर अपना अनुभव और पाया हुआ उत्तर स्कूल में शिक्षकों और दोस्तों के साथ साझा कीजिए।",
+  "outcomes": [
+   "प्रायोगिक कौशल: विद्यार्थी प्रयोग द्वारा सिद्ध करते हैं कि धातुएँ ऊष्मा का चालन करती हैं और अधातुएँ ऊष्मा की कुचालक / दुर्बल चालक होती हैं।",
+   "विश्लेषणात्मक समझ: विद्यार्थी तुलना करके विश्लेषण करते हैं कि सभी धातुएँ एक ही गति से ऊष्मा का चालन नहीं करतीं, और अलग-अलग धातुओं में ऊष्मा चालकता की मात्रा अलग-अलग होती है।",
+   "दैनिक जीवन में अनुप्रयोग: विद्यार्थी रोज़मर्रा की घरेलू वस्तुओं की बनावट के पीछे के विज्ञान को समझते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन कीजिए।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat04.webp",
+  "centers": [
+   6.8,
+   22.9,
+   37.9,
+   52.3,
+   66.3,
+   80.5,
+   94.2
+  ],
+  "aspect": 8.62,
+  "qr": [
+   "calendar/img/qr04_1.webp"
+  ]
+ }
+}

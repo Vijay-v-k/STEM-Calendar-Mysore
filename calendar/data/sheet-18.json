@@ -1,0 +1,188 @@
+{
+ "page": 18,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 6",
+  "title": "Nature of Matter - Heat and Its Measurement",
+  "intro": "When things are heated they expand, and when they are cooled they contract. Using this principle, let us make a simple bottle thermometer. When the coloured water inside the bottle is heated it expands, rises up in the straw, and when it cools it goes down. Through this experiment, let us observe the difference that arises in the volume of a liquid with a change in temperature, and learn about heat expansion and contraction.",
+  "materials": [
+   "Plastic bottle",
+   "Transparent plastic straw",
+   "Rubber cork",
+   "Water",
+   "Food colours",
+   "Hot water",
+   "Ice water",
+   "Marker pen"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the coloured solution",
+    "d": "Take a small plastic bottle and fill it halfway with water. Add a few drops of red or blue food colour to the water and mix well. This makes the movement of the water easy to see."
+   },
+   {
+    "t": "Fit the straw",
+    "d": "Make a small hole in the middle of a rubber cork and insert the transparent straw. Make sure the lower part of the straw is immersed in the water inside the bottle. Now close the mouth of the bottle tightly so that no air can get in. Make sure that no air escapes around the straw and the cork."
+   },
+   {
+    "t": "Mark the initial level",
+    "d": "Keep the bottle at normal room temperature for some minutes. Then observe at what level the coloured water stands in the straw. Mark that level with a marker pen. This is the starting level of our experiment."
+   },
+   {
+    "t": "Test in hot water",
+    "d": "Take hot water in a vessel. Place the bottle upright in that vessel. After a short time, observe the level of the coloured water in the straw. The water level can be seen rising upward. This shows that the water inside the bottle has expanded due to heat."
+   },
+   {
+    "t": "Test in cold water",
+    "d": "Now take the bottle out of the hot water vessel and place it in a vessel with ice water. After a few minutes, observe the level in the straw. The water level can be seen going down. This shows that the water volume has decreased as it became cold."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying Results",
+   "cols": [
+    "Sl. No.",
+    "Condition of the bottle",
+    "Change in the straw",
+    "Scientific reason"
+   ],
+   "rows": [
+    [
+     "1",
+     "At normal room temperature",
+     "Stays at the starting level",
+     "The level remains steady because there is no large change in temperature"
+    ],
+    [
+     "2",
+     "When kept in hot water",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "When kept in ice water",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Why does the water level in the straw rise when the bottle is placed in hot water?",
+   "Why does the water level in the straw go down when the bottle is placed in ice water?",
+   "Why is it necessary to close the mouth of the bottle so that no air can get in?",
+   "If a wide-diameter pipe is used instead of a straw, what difference might there be in the change of the water level?",
+   "When the bottle thermometer is taken out of hot water and placed in cold water, does the water level go down again? Why?"
+  ],
+  "tryit": "At home, fill a bottle with a little water and fit a straw in it. Place the bottle in hot water and in cold water. Observe the change in the water level in the straw.\nRecord your observations and answer these questions: Why does the water level in the straw rise in hot water? Why does it go down in cold water? What did you learn about heat expansion and contraction from this experiment?",
+  "outcomes": [
+   "They understand the scientific concept of heat expansion and contraction.",
+   "They identify the difference that arises in the volume of a liquid due to a change in temperature.",
+   "They develop the skill of making a bottle thermometer model using simple materials.",
+   "They develop observation, comparison and analysis skills through the experiment.",
+   "They learn to identify the effects of temperature changes in daily life."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "पदार्थ का स्वभाव - ऊष्मा और उसका मापन",
+  "intro": "वस्तुओं को गर्म करने पर वे फैलती हैं और ठंडा करने पर सिकुड़ती हैं। इस सिद्धांत का उपयोग करके एक सरल बोतल थर्मामीटर बनाएँ। बोतल के अंदर का रंगीन पानी गर्म करने पर फैलता है, स्ट्रॉ में ऊपर चढ़ता है और ठंडा होने पर नीचे उतरता है। इस प्रयोग से तापमान बदलने पर द्रव के आयतन में आने वाले अंतर को देखें और ऊष्मीय प्रसार तथा संकुचन के बारे में जानें।",
+  "materials": [
+   "प्लास्टिक की बोतल",
+   "पारदर्शी प्लास्टिक स्ट्रॉ",
+   "रबर का कॉर्क",
+   "पानी",
+   "खाने के रंग",
+   "गर्म पानी",
+   "बर्फ़ का पानी",
+   "मार्कर पेन"
+  ],
+  "steps": [
+   {
+    "t": "रंगीन घोल तैयार करें",
+    "d": "एक छोटी प्लास्टिक की बोतल लें और उसे आधा पानी से भरें। पानी में लाल या नीले खाने के रंग की कुछ बूँदें डालकर अच्छी तरह मिलाएँ। इससे पानी की गति आसानी से दिखाई देती है।"
+   },
+   {
+    "t": "स्ट्रॉ लगाएँ",
+    "d": "रबर के कॉर्क के बीच में एक छोटा छेद करके पारदर्शी स्ट्रॉ डालें। ध्यान रखें कि स्ट्रॉ का निचला हिस्सा बोतल के अंदर के पानी में डूबा रहे। अब बोतल का मुँह कसकर बंद करें ताकि हवा अंदर न जा सके। सुनिश्चित करें कि स्ट्रॉ और कॉर्क के आसपास से हवा बाहर न निकले।"
+   },
+   {
+    "t": "प्रारंभिक स्तर चिह्नित करें",
+    "d": "बोतल को कुछ मिनट तक सामान्य कमरे के तापमान पर रखें। फिर देखें कि स्ट्रॉ में रंगीन पानी किस स्तर पर खड़ा है। उस स्तर को मार्कर पेन से चिह्नित करें। यह हमारे प्रयोग का प्रारंभिक स्तर है।"
+   },
+   {
+    "t": "गर्म पानी में परीक्षण",
+    "d": "एक बर्तन में गर्म पानी लें। बोतल को उस बर्तन में सीधा रखें। थोड़ी देर बाद स्ट्रॉ में रंगीन पानी का स्तर देखें। पानी का स्तर ऊपर की ओर चढ़ता दिखाई देता है। यह दर्शाता है कि बोतल के अंदर का पानी गर्मी से फैल गया है।"
+   },
+   {
+    "t": "ठंडे पानी में परीक्षण",
+    "d": "अब बोतल को गर्म पानी के बर्तन से निकालकर बर्फ़ के पानी वाले बर्तन में रखें। कुछ मिनट बाद स्ट्रॉ में स्तर देखें। पानी का स्तर नीचे उतरता दिखाई देता है। यह दर्शाता है कि ठंडा होने पर पानी का आयतन कम हो गया है।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "बोतल की स्थिति",
+    "स्ट्रॉ में बदलाव",
+    "वैज्ञानिक कारण"
+   ],
+   "rows": [
+    [
+     "1",
+     "सामान्य कमरे के तापमान पर",
+     "प्रारंभिक स्तर पर रहता है",
+     "तापमान में बड़ा बदलाव न होने के कारण स्तर स्थिर रहता है"
+    ],
+    [
+     "2",
+     "गर्म पानी में रखने पर",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "बर्फ़ के पानी में रखने पर",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "बोतल को गर्म पानी में रखने पर स्ट्रॉ में पानी का स्तर ऊपर क्यों चढ़ता है?",
+   "बोतल को बर्फ़ के पानी में रखने पर स्ट्रॉ में पानी का स्तर नीचे क्यों उतरता है?",
+   "बोतल का मुँह इस तरह बंद करना कि हवा अंदर न जा सके, क्यों ज़रूरी है?",
+   "स्ट्रॉ की जगह बड़े व्यास की पाइप का उपयोग करने पर पानी के स्तर के बदलाव में क्या अंतर हो सकता है?",
+   "बोतल थर्मामीटर को गर्म पानी से निकालकर ठंडे पानी में रखने पर क्या पानी का स्तर फिर से नीचे उतरता है? क्यों?"
+  ],
+  "tryit": "घर पर एक बोतल में थोड़ा पानी भरें और उसमें स्ट्रॉ लगाएँ। बोतल को गर्म पानी और ठंडे पानी में रखें। स्ट्रॉ में पानी के स्तर में आने वाले बदलाव को देखें।\nअपने अवलोकन दर्ज करें और इन प्रश्नों के उत्तर दें: गर्म पानी में स्ट्रॉ में पानी का स्तर क्यों चढ़ता है? ठंडे पानी में वह क्यों उतरता है? इस प्रयोग से आपने ऊष्मीय प्रसार और संकुचन के बारे में क्या सीखा?",
+  "outcomes": [
+   "वे ऊष्मीय प्रसार और संकुचन की वैज्ञानिक अवधारणा को समझते हैं।",
+   "वे तापमान बदलने से द्रव के आयतन में आने वाले अंतर को पहचानते हैं।",
+   "वे सरल सामग्री से बोतल थर्मामीटर का मॉडल बनाने का कौशल विकसित करते हैं।",
+   "वे प्रयोग के माध्यम से अवलोकन, तुलना और विश्लेषण के कौशल विकसित करते हैं।",
+   "वे दैनिक जीवन में तापमान के बदलाव के प्रभावों को पहचानना सीखते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्र पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat18.webp",
+  "centers": [
+   7.1,
+   19.8,
+   31.6,
+   43.6,
+   56.2,
+   70.3,
+   81.4,
+   93.5
+  ],
+  "aspect": 8.473,
+  "qr": [
+   "calendar/img/qr18_1.webp"
+  ]
+ }
+}

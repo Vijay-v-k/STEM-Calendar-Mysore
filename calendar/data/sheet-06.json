@@ -1,0 +1,195 @@
+{
+ "page": 6,
+ "en": {
+  "month": "August 2026",
+  "grade": "Grade 8",
+  "title": "Force and Friction",
+  "intro": "Force means pushing or pulling an object. It brings about a change in the object's motion, speed, direction or shape. Similarly, the force that opposes the motion of an object is called friction. Through this experiment, let us understand how different forces and surfaces in our daily life affect the motion of an object.",
+  "materials": [
+   "Plastic bottle",
+   "Bottle caps",
+   "Thin sticks",
+   "Small toy car",
+   "Measuring scale",
+   "Marker",
+   "Different surfaces"
+  ],
+  "steps": [
+   {
+    "t": "Preparation",
+    "d": "Fix the sticks and four caps to the plastic bottle as wheels, and make a simple 'bottle car'."
+   },
+   {
+    "t": "Experiment with less force",
+    "d": "Place the bottle car on level ground and push it gently with less force. Measure the distance it moved with a scale."
+   },
+   {
+    "t": "Experiment with more force",
+    "d": "Place the same bottle car on level ground and, this time, push it with more force (fast). Measure the distance it moved with the scale and compare it with the experiment using less force."
+   },
+   {
+    "t": "Arranging different surfaces",
+    "d": "Spread paper, cloth and rough paper (sandpaper) side by side on the ground."
+   },
+   {
+    "t": "Testing friction",
+    "d": "Place the toy car on each surface, push it with the same amount of force each time, and measure the distance the car moves."
+   }
+  ],
+  "results": [
+   "Second table, column headings: Sl. No. | Method of experiment | Amount of force | Distance moved by car (cm) | Result / observation",
+   "1 | When pushed gently | Less force | ________ cm | The car moves a short distance.",
+   "2 | When pushed fast | More force | ________ cm | The car moves a longer distance."
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Surface",
+    "Distance moved by car (cm)",
+    "Level of friction",
+    "Result"
+   ],
+   "rows": [
+    [
+     "1",
+     "Paper",
+     "________ cm",
+     "Less friction",
+     "The car moves a very long distance."
+    ],
+    [
+     "2",
+     "Cloth",
+     "________ cm",
+     "Medium friction",
+     "The car moves a moderate distance."
+    ],
+    [
+     "3",
+     "Rough paper (sandpaper)",
+     "________ cm",
+     "More friction",
+     "The car moves a short distance."
+    ]
+   ]
+  },
+  "questions": [
+   "Why do vehicles skid on the road when it rains? How does the friction between the road and the vehicle's tyres help prevent this?",
+   "If you wrap a rubber band around the wheels of your bottle car, will the distance the car moves increase or decrease? Why?",
+   "How can friction be reduced to move heavy furniture or equipment in the house easily from one place to another?",
+   "If, instead of pushing the bottle car, you pull it with a string (pulling force), what changes can you observe in the speed and distance of the car's motion?",
+   "If the force called 'friction' did not exist at all on our Earth, how would our daily life be? Explain with two examples."
+  ],
+  "tryit": "Roll a small marble or coin on the tiles with oil applied, the cement floor and the carpet in your house. Observe on which surface the coin stops the fastest, and note it down.",
+  "outcomes": [
+   "Understand through experiment that as the amount of force increases, the speed and distance of an object change.",
+   "Analyse the nature of friction of different surfaces and understand the importance of friction in daily activities."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अगस्त 2026",
+  "grade": "कक्षा 8",
+  "title": "बल और घर्षण",
+  "intro": "बल का अर्थ है किसी वस्तु को धकेलना या खींचना। इससे वस्तु की गति, चाल, दिशा या आकार में बदलाव आता है। इसी प्रकार, वस्तु की गति का विरोध करने वाले बल को घर्षण कहते हैं। इस प्रयोग के माध्यम से हम समझेंगे कि हमारे दैनिक जीवन में अलग-अलग बल और सतहें किसी वस्तु की गति को कैसे प्रभावित करती हैं।",
+  "materials": [
+   "प्लास्टिक की बोतल",
+   "बोतल के ढक्कन",
+   "पतली डंडियाँ",
+   "छोटी खिलौना कार",
+   "मापने का स्केल",
+   "मार्कर",
+   "अलग-अलग सतहें"
+  ],
+  "steps": [
+   {
+    "t": "तैयारी",
+    "d": "प्लास्टिक की बोतल में डंडियाँ और चार ढक्कन पहियों की तरह जोड़कर एक सरल 'बोतल कार' बनाएँ।"
+   },
+   {
+    "t": "कम बल का प्रयोग",
+    "d": "बोतल कार को समतल ज़मीन पर रखकर कम बल से (धीरे से) धकेलें। वह कितनी दूर चली, इसे स्केल से मापें।"
+   },
+   {
+    "t": "अधिक बल का प्रयोग",
+    "d": "उसी बोतल कार को समतल ज़मीन पर रखकर इस बार अधिक बल से (तेज़ी से) धकेलें। वह कितनी दूर चली, इसे स्केल से मापें और कम बल वाले प्रयोग से तुलना करें।"
+   },
+   {
+    "t": "अलग-अलग सतहों को जोड़ना",
+    "d": "ज़मीन पर कागज़, कपड़ा और खुरदरा कागज़ (सैंडपेपर) साथ-साथ बिछाएँ।"
+   },
+   {
+    "t": "घर्षण की जाँच",
+    "d": "खिलौना कार को हर सतह पर रखकर हर बार समान बल से धकेलें और कार कितनी दूर चलती है, इसे मापें।"
+   }
+  ],
+  "results": [
+   "दूसरी तालिका के स्तंभ: क्रम संख्या | प्रयोग की विधि | बल की मात्रा | कार द्वारा चली गई दूरी (cm) | परिणाम / देखी गई बात",
+   "1 | धीरे से धकेलने पर | कम बल | ________ cm | कार कम दूरी तक चलती है।",
+   "2 | तेज़ी से धकेलने पर | अधिक बल | ________ cm | कार अधिक दूरी तक चलती है।"
+  ],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्रम संख्या",
+    "सतह",
+    "कार द्वारा चली गई दूरी (cm)",
+    "घर्षण का स्तर",
+    "परिणाम"
+   ],
+   "rows": [
+    [
+     "1",
+     "कागज़",
+     "________ cm",
+     "कम घर्षण",
+     "कार बहुत अधिक दूरी तक चलती है।"
+    ],
+    [
+     "2",
+     "कपड़ा",
+     "________ cm",
+     "मध्यम घर्षण",
+     "कार सामान्य दूरी तक चलती है।"
+    ],
+    [
+     "3",
+     "खुरदरा कागज़ (सैंडपेपर)",
+     "________ cm",
+     "अधिक घर्षण",
+     "कार कम दूरी तक चलती है।"
+    ]
+   ]
+  },
+  "questions": [
+   "बारिश होने पर सड़क पर वाहन क्यों फिसलते हैं? इसे रोकने में सड़क और वाहन के टायरों के बीच का घर्षण कैसे मदद करता है?",
+   "यदि आप अपनी बोतल कार के पहियों पर रबर बैंड लपेट दें, तो कार के चलने की दूरी बढ़ेगी या घटेगी? क्यों?",
+   "घर में भारी फर्नीचर या उपकरणों को एक जगह से दूसरी जगह आसानी से खिसकाने के लिए घर्षण को कैसे कम किया जा सकता है?",
+   "बोतल कार को धकेलने के बजाय यदि उसे धागे से खींचा जाए (खिंचाव बल), तो कार की गति की चाल और दूरी में क्या बदलाव देखे जा सकते हैं?",
+   "यदि हमारी पृथ्वी पर 'घर्षण' नामक बल बिल्कुल न होता, तो हमारा दैनिक जीवन कैसा होता? दो उदाहरणों सहित समझाइए।"
+  ],
+  "tryit": "अपने घर में तेल लगी टाइल, सीमेंट के फर्श और कालीन पर छोटी गोली या सिक्का लुढ़काकर देखें। किस सतह पर सिक्का सबसे जल्दी रुकता है, इसे देखकर लिखें।",
+  "outcomes": [
+   "प्रयोग के द्वारा समझते हैं कि बल की मात्रा बढ़ने पर वस्तु की चाल और दूरी बदलती है।",
+   "अलग-अलग सतहों के घर्षण के स्वभाव का विश्लेषण करते हैं और दैनिक कार्यों में घर्षण का महत्व समझते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat06.webp",
+  "centers": [
+   5.5,
+   22.8,
+   37.7,
+   52.3,
+   66.3,
+   80.5,
+   93.2
+  ],
+  "aspect": 8.726,
+  "qr": [
+   "calendar/img/qr06_1.webp"
+  ]
+ }
+}

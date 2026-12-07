@@ -1,0 +1,208 @@
+{
+ "page": 23,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 8",
+  "title": "The wonderful world of solutes, solvents and solutions",
+  "intro": "When sugar is dissolved in water, the concentration of the solution changes. The more sugar dissolved in the water, the higher the concentration of the solution. In this activity, we will prepare four coloured solutions using different amounts of sugar, and build a density tower in a glass in which the solutions stand one above the other in layers, based on their difference in concentration.",
+  "materials": [
+   "Four transparent cups",
+   "Warm water",
+   "Tall transparent glass tumbler",
+   "Sugar",
+   "Colours",
+   "Dropper",
+   "Measuring spoons"
+  ],
+  "steps": [
+   {
+    "t": "Mixing the solvent",
+    "d": "Take four separate glasses and pour 50 ml of warm water into each of them. Make sure all four glasses have the same amount of water."
+   },
+   {
+    "t": "Preparing solutions of different strengths",
+    "d": "Do not add sugar to the first glass. Add 2 spoons of sugar to the second glass, 4 spoons to the third glass and 6 spoons to the fourth glass. Stir each solution well until the sugar dissolves completely. In this way, solutions of different concentrations are ready."
+   },
+   {
+    "t": "Adding colours",
+    "d": "Add red colour to the first glass, yellow to the second glass, green to the third glass and blue food colour to the fourth glass. Stir slowly so that the colour of each solution can be seen clearly."
+   },
+   {
+    "t": "Building the density tower",
+    "d": "Take the tall transparent glass tumbler. First pour the blue solution, which has the most sugar, slowly along the bottom of the tumbler. Then, using a syringe or dropper, pour the green, yellow and finally the red solution slowly one after another along the inner wall of the tumbler. Take care that the solutions do not mix with one another."
+   },
+   {
+    "t": "Observing the layers of colours",
+    "d": "After adding all the solutions, keep the glass tumbler steady. Observe the four coloured solutions standing as separate layers. Identify which colour is at the top and which is at the bottom and record your observations."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying the results",
+   "cols": [
+    "Sl. No.",
+    "Cup and colour",
+    "Amount of sugar",
+    "Concentration of the solution",
+    "Position in the glass tumbler"
+   ],
+   "rows": [
+    [
+     "1",
+     "Cup 4 - Blue",
+     "6 spoons",
+     "Maximum concentration",
+     "The lowest layer"
+    ],
+    [
+     "2",
+     "Cup 3 - Green",
+     "4 spoons",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Cup 2 - Yellow",
+     "2 spoons",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Cup 1 - Red",
+     "0 spoons",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Although all four cups contain water, what makes the sugar particles prevent them from mixing with one another and form layers?",
+   "If we first pour red water and then pour the blue solution on top of it, will layers form? Why?",
+   "If we keep adding more sugar to cup 4, at one stage the sugar does not dissolve and stays at the bottom. What is such a solution called?",
+   "Why is it easier to float in the salt water of the sea than in the water of an ordinary river? Explain on the basis of concentration.",
+   "In the lemon sherbet that we prepare in summer, identify the solute, the solvent and the solution."
+  ],
+  "tryit": "At home, take three transparent glasses. Pour the same amount of water into each glass. Add 1 spoon of salt to the first glass, 3 spoons to the second glass and 5 spoons to the third glass, and stir well. Add different colours to the three solutions. Then pour the solution with the most salt into a big transparent glass first, and add the remaining solutions slowly with the back of a spoon. Observe and record the layers of the solutions.",
+  "outcomes": [
+   "Students understand the difference between solute, solvent and solution.",
+   "Students learn that the concentration of a solution depends on the amount of solute dissolved in it.",
+   "Students develop the skill of preparing solutions of different concentrations and comparing them.",
+   "Students understand the principle that solutions stand in different layers because of the difference in concentration.",
+   "Students recognise and explain the uses of the principle of concentration in daily life."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "विलेय, विलायक और विलयनों की अद्भुत दुनिया",
+  "intro": "पानी में चीनी घोलने पर विलयन की सांद्रता में बदलाव आता है। पानी में जितनी अधिक चीनी घुलती है, विलयन की सांद्रता उतनी ही अधिक होती है। इस गतिविधि में हम अलग-अलग मात्रा की चीनी से चार रंगीन विलयन तैयार करेंगे और उनकी सांद्रता के अंतर के आधार पर, एक के ऊपर एक परतों में टिकने वाला काँच के गिलास में सांद्रता का मीनार बनाएँगे।",
+  "materials": [
+   "चार पारदर्शी कप",
+   "गुनगुना पानी",
+   "पारदर्शी काँच का लंबा गिलास",
+   "चीनी",
+   "रंग",
+   "ड्रॉपर",
+   "मापने के चम्मच"
+  ],
+  "steps": [
+   {
+    "t": "विलायक को मिलाना",
+    "d": "चार अलग-अलग गिलास लें और हर गिलास में 50 मि.ली. गुनगुना पानी डालें। सुनिश्चित करें कि चारों गिलासों में पानी की मात्रा बराबर हो।"
+   },
+   {
+    "t": "अलग-अलग सांद्रता के विलयन तैयार करना",
+    "d": "पहले गिलास में चीनी न डालें। दूसरे गिलास में 2 चम्मच, तीसरे गिलास में 4 चम्मच और चौथे गिलास में 6 चम्मच चीनी डालें। चीनी पूरी तरह घुलने तक हर विलयन को अच्छी तरह चलाएँ। इस प्रकार अलग-अलग सांद्रता के विलयन तैयार हो जाते हैं।"
+   },
+   {
+    "t": "रंग मिलाना",
+    "d": "पहले गिलास में लाल, दूसरे गिलास में पीला, तीसरे गिलास में हरा और चौथे गिलास में नीला खाद्य रंग मिलाएँ। धीरे-धीरे चलाएँ ताकि हर विलयन का रंग साफ़ दिखाई दे।"
+   },
+   {
+    "t": "सांद्रता का मीनार बनाना",
+    "d": "काँच का लंबा पारदर्शी गिलास लें। सबसे पहले सबसे अधिक चीनी वाले नीले विलयन को गिलास की तली के पास धीरे से डालें। फिर सिरिंज या ड्रॉपर की मदद से हरे, पीले और अंत में लाल विलयन को एक-एक करके गिलास की भीतरी दीवार के सहारे धीरे से डालें। ध्यान रखें कि विलयन आपस में न मिलें।"
+   },
+   {
+    "t": "रंगों की परतों का अवलोकन",
+    "d": "सभी विलयन डालने के बाद गिलास को स्थिर रखें। चारों रंगीन विलयनों को अलग-अलग परतों में टिके हुए देखें। कौन-सा रंग ऊपर है और कौन-सा नीचे, यह पहचानें और अपने अवलोकन दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "कप और रंग",
+    "चीनी की मात्रा",
+    "विलयन की सांद्रता",
+    "काँच के गिलास में स्थान"
+   ],
+   "rows": [
+    [
+     "1",
+     "कप 4 - नीला",
+     "6 चम्मच",
+     "अधिकतम सांद्रता",
+     "सबसे निचली परत"
+    ],
+    [
+     "2",
+     "कप 3 - हरा",
+     "4 चम्मच",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "कप 2 - पीला",
+     "2 चम्मच",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "कप 1 - लाल",
+     "0 चम्मच",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "चारों कपों में पानी ही होने पर भी, चीनी के कण उन्हें आपस में मिलने से रोककर परतें बनने का कारण कैसे बनते हैं?",
+   "यदि हम पहले लाल पानी डालें और उसके ऊपर नीला विलयन डालें, तो क्या परतें बनेंगी? क्यों?",
+   "यदि हम कप 4 में और अधिक चीनी डालते जाएँ, तो एक अवस्था में चीनी नहीं घुलती और तली में बैठ जाती है। ऐसे विलयन को क्या कहते हैं?",
+   "साधारण नदी के पानी की तुलना में समुद्र के नमकीन पानी में तैरना अधिक आसान क्यों होता है? सांद्रता के आधार पर समझाएँ।",
+   "गर्मियों में हम जो नींबू का शरबत बनाते हैं, उसमें विलेय, विलायक और विलयन कौन-से हैं, पहचानें।"
+  ],
+  "tryit": "घर में तीन पारदर्शी गिलास लें। हर गिलास में बराबर मात्रा में पानी डालें। पहले गिलास में 1 चम्मच, दूसरे में 3 चम्मच और तीसरे में 5 चम्मच नमक डालकर अच्छी तरह चलाएँ। तीनों विलयनों में अलग-अलग रंग मिलाएँ। फिर एक बड़े पारदर्शी गिलास में सबसे अधिक नमक वाला विलयन पहले डालें और बाकी विलयनों को चम्मच की पीठ की मदद से धीरे-धीरे डालें। विलयनों की परतों को देखें और दर्ज करें।",
+  "outcomes": [
+   "विद्यार्थी विलेय, विलायक और विलयन के बीच का अंतर समझते हैं।",
+   "विद्यार्थी जानते हैं कि विलयन की सांद्रता उसमें घुले विलेय की मात्रा पर निर्भर करती है।",
+   "विद्यार्थी अलग-अलग सांद्रता के विलयन तैयार करने और उनकी तुलना करने का कौशल विकसित करते हैं।",
+   "विद्यार्थी सांद्रता के अंतर के कारण विलयनों के अलग-अलग परतों में टिकने का सिद्धांत समझते हैं।",
+   "विद्यार्थी दैनिक जीवन में सांद्रता के सिद्धांत के उपयोगों को पहचानकर उन्हें समझाते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat23.webp",
+  "centers": [
+   5.8,
+   18.4,
+   30.2,
+   44.9,
+   59.3,
+   74.7,
+   91.3
+  ],
+  "aspect": 8.157,
+  "qr": [
+   "calendar/img/qr23_1.webp",
+   "calendar/img/qr23_2.webp"
+  ]
+ }
+}

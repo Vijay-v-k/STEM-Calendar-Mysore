@@ -1,0 +1,191 @@
+{
+ "page": 9,
+ "en": {
+  "month": "September 2026",
+  "grade": "Grade 8",
+  "title": "Nature of Particles of Matter",
+  "intro": "The force of attraction between the particles of all liquids is not the same. In this activity, let us learn the intermolecular force of attraction and the friction between particles in different liquids by racing liquids such as water, cooking oil, honey or soap liquid on a slippery surface.",
+  "materials": [
+   "Plastic tray",
+   "Dropper",
+   "Water",
+   "Cooking oil",
+   "Handwash liquid",
+   "Wooden blocks",
+   "Stopwatch",
+   "Measuring scale"
+  ],
+  "steps": [
+   {
+    "t": "Making a slippery surface and keeping it stable",
+    "d": "Place a fine plastic or glass tray on the table. Keep 2-3 books carefully under one end of the tray so that it stands firmly at an angle of about 30 degrees, in a slope, without moving. Keep the surface completely clean and dry."
+   },
+   {
+    "t": "Marking the start and finish lines accurately",
+    "d": "Using a marker pen, draw a straight start line (Start Line) on the slippery tray, 2 cm below the top. Then, using a scale, measure exactly 10 cm downward from the start line, and draw the finish line (Finish Line)."
+   },
+   {
+    "t": "Preparing the sample liquids and putting the drops",
+    "d": "Take three separate droppers and fill one with water, the second with cooking oil, and the third with honey. Leaving a gap of 2 to 3 cm above the start line, put one drop of each liquid, of equal volume, side by side at the same moment."
+   },
+   {
+    "t": "Recording the time and observing the motion",
+    "d": "As soon as the drops are put, start the stopwatch. Note down separately the time (in seconds) taken by each liquid drop to reach the 10 cm finish line, and record it in the observation table."
+   },
+   {
+    "t": "Analysing results and comparing",
+    "d": "Compare which liquid moved 10 cm the fastest and which took the most time. Based on the force of attraction between particles, internal friction and differences in viscosity (Viscosity) of the liquids, come to a scientific conclusion."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Liquid tested",
+    "Time taken to cover 10 cm",
+    "Speed of flow",
+    "Force of attraction between particles / internal friction"
+   ],
+   "rows": [
+    [
+     "1",
+     "Water",
+     "Very little (1-2 seconds)",
+     "Very fast",
+     "Low force of attraction (particles move easily)"
+    ],
+    [
+     "2",
+     "Cooking oil",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Honey / liquid soap",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Even though all three are in the liquid state, how do the force of attraction between their particles and the internal friction cause honey to flow less fast than water?",
+   "In winter, thickened honey or coconut oil flows easily when heated. Describe the change in the motion of the particles of a liquid when the temperature rises.",
+   "What is the science of the viscosity of liquids behind using thick oil (Engine Oil) instead of water to stop the engine parts of vehicles from rubbing against each other?",
+   "When there is grease or sticky oil on the hands, how is it easily removed by using soap liquid rather than washing with water alone?",
+   "If dosa batter is too thick, it does not spread easily on the pan, but when a little water is sprinkled it spreads smoothly. What is the reason for this, based on the density of particles and the speed of flow?"
+  ],
+  "tryit": "Take some water in one bottle and some honey in another. Drop a marble of the same weight into both from the same height. Observe in which liquid the marble sinks faster, test the resistance the particles of the liquid offer to the motion of the object, and write a note.",
+  "outcomes": [
+   "Practical knowledge: they gain the skill of comparing the flow speed of liquids on the basis of exact time measurement.",
+   "Analytical understanding: they clearly grasp the concept that the force of attraction between particles and the viscosity (Viscosity) are different in different liquids."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "सितंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "द्रव्य के कणों का स्वभाव",
+  "intro": "सभी द्रवों के कणों के बीच आकर्षण बल एक जैसा नहीं होता। इस गतिविधि में पानी, खाना पकाने के तेल, शहद या साबुन के द्रव जैसे द्रवों को फिसलन भरी सतह पर दौड़ाकर अलग-अलग द्रवों के अंतरकण आकर्षण बल और कणों के बीच के घर्षण के बारे में सीखेंगे।",
+  "materials": [
+   "प्लास्टिक की ट्रे",
+   "ड्रॉपर",
+   "पानी",
+   "खाना पकाने का तेल",
+   "हैंडवॉश लिक्विड",
+   "लकड़ी के टुकड़े",
+   "स्टॉपवॉच",
+   "मापने का स्केल"
+  ],
+  "steps": [
+   {
+    "t": "फिसलन भरी सतह बनाना और उसे स्थिर रखना",
+    "d": "मेज़ पर बारीक प्लास्टिक या काँच की ट्रे रखें। ट्रे के एक सिरे के नीचे 2-3 किताबें सावधानी से रखें ताकि ट्रे लगभग 30 डिग्री के कोण पर ढलान में बिना हिले मज़बूती से टिकी रहे। सतह को पूरी तरह साफ़ और सूखी रखें।"
+   },
+   {
+    "t": "शुरुआती और अंतिम रेखाओं का सटीक निशान",
+    "d": "फिसलन भरी ट्रे पर ऊपर से 2 cm नीचे मार्कर पेन से सीधी शुरुआती रेखा (Start Line) खींचें। फिर स्केल से शुरुआती रेखा से नीचे की ओर ठीक 10 cm नापकर अंतिम रेखा (Finish Line) खींचें।"
+   },
+   {
+    "t": "द्रवों के नमूने तैयार करना और बूँदें डालना",
+    "d": "तीन अलग-अलग ड्रॉपर लें और एक में पानी, दूसरे में खाना पकाने का तेल और तीसरे में शहद भर लें। शुरुआती रेखा के ऊपर 2 से 3 cm की दूरी छोड़कर, एक ही क्षण में हर द्रव की समान मात्रा की एक-एक बूँद अगल-बगल डालें।"
+   },
+   {
+    "t": "समय दर्ज करना और गति का अवलोकन",
+    "d": "बूँदें डालते ही स्टॉपवॉच चालू करें। हर द्रव की बूँद को 10 cm की अंतिम रेखा तक पहुँचने में लगे समय (सेकंड में) को अलग-अलग नोट करें और अवलोकन तालिका में दर्ज करें।"
+   },
+   {
+    "t": "परिणामों का विश्लेषण और तुलना",
+    "d": "तुलना करें कि कौन-सा द्रव सबसे तेज़ी से 10 cm चला और किसने सबसे अधिक समय लिया। कणों के बीच आकर्षण बल, आंतरिक घर्षण और द्रवों की श्यानता (Viscosity) के अंतर के आधार पर वैज्ञानिक निष्कर्ष पर पहुँचें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "परीक्षित द्रव",
+    "10 cm तय करने में लिया गया समय",
+    "बहने की गति",
+    "कणों के बीच आकर्षण बल / आंतरिक घर्षण"
+   ],
+   "rows": [
+    [
+     "1",
+     "पानी",
+     "बहुत कम (1-2 सेकंड)",
+     "बहुत तेज़",
+     "कम आकर्षण बल (कणों की आसान गति)"
+    ],
+    [
+     "2",
+     "खाना पकाने का तेल",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "शहद / लिक्विड सोप",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "तीनों द्रव अवस्था में होने पर भी, शहद पानी जितनी तेज़ी से क्यों नहीं बहता? इसमें कणों के बीच आकर्षण बल और आंतरिक घर्षण की क्या भूमिका है?",
+   "सर्दियों में जमा हुआ शहद या नारियल का तेल गर्म करने पर आसानी से बहने लगता है। तापमान बढ़ने पर द्रव के कणों की गति में होने वाले बदलाव का वर्णन कीजिए।",
+   "वाहनों के इंजन के पुर्ज़ों को आपस में रगड़ने से रोकने के लिए पानी के बजाय गाढ़े तेल (Engine Oil) का उपयोग करने के पीछे द्रवों की श्यानता का क्या विज्ञान है?",
+   "हाथ में ग्रीस या चिपचिपा तेल लगा हो, तो केवल पानी से धोने की तुलना में साबुन के द्रव का उपयोग करने पर वह आसानी से कैसे छूट जाता है?",
+   "डोसे का घोल ज़्यादा गाढ़ा हो तो तवे पर आसानी से नहीं फैलता, लेकिन थोड़ा पानी छिड़कने पर चिकना फैलता है। कणों की सघनता और बहने की गति के आधार पर इसका क्या कारण है?"
+  ],
+  "tryit": "एक बोतल में थोड़ा पानी और दूसरी बोतल में थोड़ा शहद लें। दोनों में समान वज़न की गोली एक ही ऊँचाई से छोड़ें। देखें कि किस द्रव में गोली अधिक तेज़ी से डूबती है, द्रव के कणों द्वारा वस्तु की गति में डाली गई रुकावट की जाँच करें और एक टिप्पणी लिखें।",
+  "outcomes": [
+   "प्रायोगिक ज्ञान: सटीक समय मापन के आधार पर द्रवों की बहने की गति की तुलना करने का कौशल प्राप्त करते हैं।",
+   "विश्लेषणात्मक समझ: अलग-अलग द्रवों में कणों के बीच आकर्षण बल और श्यानता (Viscosity) अलग-अलग होती है, इस अवधारणा को स्पष्ट रूप से समझते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "even": true,
+  "mat": "calendar/img/mat09.webp",
+  "centers": [
+   6.2,
+   18.8,
+   31.2,
+   43.8,
+   56.2,
+   68.8,
+   81.2,
+   93.8
+  ],
+  "aspect": 9.353,
+  "qr": [
+   "calendar/img/qr09_1.webp"
+  ]
+ }
+}

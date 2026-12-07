@@ -1,0 +1,185 @@
+{
+ "page": 10,
+ "en": {
+  "month": "September 2026",
+  "grade": "Grade 7",
+  "title": "Adolescence: A Stage of Growth and Change",
+  "intro": "Adolescence is a natural stage in every person's life in which physical, mental and hormone-based rapid changes take place. The main aim of this activity is to understand, scientifically and mathematically, the rate of changes in height and body during adolescence through data collection and line graph analysis.",
+  "materials": [
+   "Measuring tape for height",
+   "Scale and pencil",
+   "Graph paper",
+   "Coloured pencils",
+   "Cello tape",
+   "Data notebook"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the measuring centre",
+    "d": "Near a flat wall in the classroom, fix a measuring tape vertically with cello tape from the ground up to 180 cm. Get ready a place where students can stand with their footwear removed and their heels touching the wall."
+   },
+   {
+    "t": "Measuring the height of friends/classmates",
+    "d": "In the class, take 3 boys and 3 girls. Make each of them stand straight near the wall. Place a scale exactly on top of their head, mark the exact height on the tape (in cm) and measure it."
+   },
+   {
+    "t": "Recording in the data notebook",
+    "d": "Record the measured readings in the notebook, in order, with the friend's name, sex, age and the exact height measured."
+   },
+   {
+    "t": "Studying the data and drawing a growth line graph",
+    "d": "Study the data in the notebook. On graph paper, mark 'Age' on the X-axis and 'Height (cm)' on the Y-axis. With a red pencil mark the height points of the girls, and with a blue pencil mark the height points of the boys, and draw the lines."
+   },
+   {
+    "t": "Analysis and conclusion",
+    "d": "Compare the friend's measurement with the general growth line. Analyse at what age who is growing faster in height (Growth Spurt), and why there is a difference in height even among friends of the same age."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Name of friend",
+    "Sex (boy / girl)",
+    "Age (in years)",
+    "Height measured (cm)",
+    "Compared with average height (more / less / equal)"
+   ],
+   "rows": [
+    [
+     "1",
+     "",
+     "Boy",
+     "13 years",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "",
+     "",
+     "13 years",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "",
+     "",
+     "13 years",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "If you find a difference in the height of two classmates of the same age that you measured, how do genetics (Genetics) and nutrients affect it?",
+   "What are the changes in the endocrine glands and hormones that cause girls between the ages of 11 and 13 to grow in height faster than boys?",
+   "Why is a balanced diet rich in proteins, calcium and zinc (Zinc), and not just carbohydrates, essential for sportspersons and growing adolescent children?",
+   "At about 18 to 20 years of age, the increase in height stops when the 'epiphyseal plates' (growth plates) at the ends of human bones close. How would you explain this on the basis of the graph line?",
+   "What effect can eating junk food, lack of sleep and lack of physical exercise have on the natural growth and hormonal balance of adolescents?"
+  ],
+  "tryit": "Using a measuring tape, measure the heights of 3 children of different ages (for example: 9, 13 and 16 years) in your home or neighbourhood, and prepare a data table. Using the data of their ages and heights, prepare line graphs on separate graph paper and compare them.",
+  "outcomes": [
+   "Practical and mathematical skills: they develop the skills of measuring a friend's height accurately, maintaining a data notebook, and drawing a line graph.",
+   "Scientific understanding: they understand that the natural acceptance of the pituitary and sex hormones is the basic cause of an adolescent's physical growth.",
+   "Social and personal acceptance: they understand that every person's rate of growth and difference in height is entirely natural, and become free from inferiority."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to know the average height and to watch the video resources."
+ },
+ "hi": {
+  "month": "सितंबर 2026",
+  "grade": "कक्षा 7",
+  "title": "किशोरावस्था: वृद्धि और बदलाव का एक चरण",
+  "intro": "किशोरावस्था हर व्यक्ति के जीवन का वह प्राकृतिक चरण है जिसमें शारीरिक, मानसिक और हार्मोन पर आधारित तेज़ बदलाव होते हैं। आँकड़े इकट्ठा करने और रेखाग्राफ के विश्लेषण के द्वारा किशोरावस्था में ऊँचाई और शरीर में होने वाले बदलावों की गति को वैज्ञानिक और गणितीय रूप से समझना इस गतिविधि का मुख्य उद्देश्य है।",
+  "materials": [
+   "ऊँचाई मापने का टेप",
+   "स्केल और पेंसिल",
+   "ग्राफ़ पेपर",
+   "रंगीन पेंसिलें",
+   "सेलो टेप",
+   "आँकड़ों की कॉपी"
+  ],
+  "steps": [
+   {
+    "t": "मापन केंद्र की तैयारी",
+    "d": "कक्षा में समतल दीवार के पास ऊँचाई मापने का टेप ज़मीन से 180 cm तक सीधा सेलो टेप से चिपकाएँ। विद्यार्थियों के जूते-चप्पल उतारकर एड़ियाँ दीवार से लगाकर खड़े होने के लिए जगह तैयार करें।"
+   },
+   {
+    "t": "दोस्तों/सहपाठियों की ऊँचाई मापना",
+    "d": "कक्षा में से 3 लड़कों और 3 लड़कियों को लें। हर एक को दीवार के पास सीधा खड़ा करें। उनके सिर के ऊपर ठीक स्केल रखकर टेप पर सही ऊँचाई (cm में) का निशान लगाएँ और मापें।"
+   },
+   {
+    "t": "आँकड़ों की कॉपी में दर्ज करना",
+    "d": "मापी गई रीडिंग को दोस्त के नाम, लिंग, उम्र और मापी गई सही ऊँचाई के साथ क्रम से कॉपी में दर्ज करें।"
+   },
+   {
+    "t": "आँकड़ों का अध्ययन और वृद्धि रेखाग्राफ बनाना",
+    "d": "कॉपी में आँकड़ों का अध्ययन करें। ग्राफ़ पेपर पर X-अक्ष में 'उम्र' और Y-अक्ष में 'ऊँचाई (cm)' अंकित करें। लाल पेंसिल से लड़कियों की ऊँचाई के बिंदु और नीली पेंसिल से लड़कों की ऊँचाई के बिंदु चिह्नित करके रेखाएँ खींचें।"
+   },
+   {
+    "t": "विश्लेषण और निष्कर्ष",
+    "d": "दोस्त की माप की तुलना सामान्य वृद्धि रेखा से करें। विश्लेषण करें कि किस उम्र में कौन ऊँचाई में तेज़ी से बढ़ रहा है (वृद्धि में उछाल, Growth Spurt) और एक ही उम्र के दोस्तों में भी ऊँचाई में अंतर क्यों होता है।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "दोस्त का नाम",
+    "लिंग (लड़का / लड़की)",
+    "उम्र (वर्षों में)",
+    "मापी गई ऊँचाई (cm)",
+    "औसत ऊँचाई से तुलना (अधिक / कम / बराबर)"
+   ],
+   "rows": [
+    [
+     "1",
+     "",
+     "लड़का",
+     "13 वर्ष",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "",
+     "",
+     "13 वर्ष",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "",
+     "",
+     "13 वर्ष",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "यदि आपने जिन दो सहपाठियों की ऊँचाई मापी वे एक ही उम्र के हों और उनकी ऊँचाई में अंतर मिले, तो उस पर वंशानुगत गुणों (Genetics) और पोषक तत्वों का क्या प्रभाव पड़ता है?",
+   "11 से 13 वर्ष की आयु में लड़कियों की ऊँचाई लड़कों से तेज़ी से बढ़ने का कारण अंतःस्रावी ग्रंथियों और हार्मोनों में होने वाले कौन-से बदलाव हैं?",
+   "खिलाड़ियों और बढ़ते किशोर बच्चों के लिए केवल कार्बोहाइड्रेट ही नहीं, बल्कि प्रोटीन, कैल्शियम और ज़िंक (Zinc) से भरपूर संतुलित आहार क्यों ज़रूरी है?",
+   "लगभग 18 से 20 वर्ष की आयु के बाद मानव की हड्डियों के सिरों पर स्थित 'एपिफिसियल प्लेट' (वृद्धि की प्लेट) बंद हो जाने पर ऊँचाई का बढ़ना रुक जाता है। इसे आप ग्राफ रेखा के आधार पर कैसे समझाएँगे?",
+   "जंक फ़ूड खाने, नींद की कमी और शारीरिक व्यायाम की कमी का किशोरों की प्राकृतिक वृद्धि और हार्मोनों के संतुलन पर क्या असर पड़ सकता है?"
+  ],
+  "tryit": "अपने घर या पड़ोस में अलग-अलग उम्र (जैसे: 9, 13 और 16 वर्ष) के 3 बच्चों की ऊँचाई मापने वाले टेप से मापकर आँकड़ों की तालिका तैयार करें। उनकी उम्र और ऊँचाई के आँकड़ों से अलग-अलग ग्राफ़ पेपर पर रेखाग्राफ बनाकर तुलना करें।",
+  "outcomes": [
+   "प्रायोगिक और गणितीय कौशल: दोस्त की ऊँचाई सटीक मापने, आँकड़ों की कॉपी रखने और रेखाग्राफ बनाने के कौशल विकसित करते हैं।",
+   "वैज्ञानिक समझ: किशोर के शारीरिक विकास का मूल कारण पीयूष ग्रंथि और लैंगिक हार्मोनों की प्राकृतिक स्वीकृति है, यह समझते हैं।",
+   "सामाजिक और व्यक्तिगत स्वीकार्यता: हर व्यक्ति की वृद्धि की गति और ऊँचाई में अंतर पूरी तरह प्राकृतिक है, इस बात को समझकर हीनभावना से मुक्त होते हैं।"
+  ],
+  "resourcesNote": "औसत ऊँचाई जानने और वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "qr": [
+   "calendar/img/qr10_1.webp",
+   "calendar/img/qr10_2.webp"
+  ]
+ }
+}

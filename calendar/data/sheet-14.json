@@ -1,0 +1,185 @@
+{
+ "page": 14,
+ "en": {
+  "month": "October 2026",
+  "grade": "Grade 6",
+  "title": "Heat and its measurement",
+  "intro": "In daily life we use various substances such as hot water, cold water and hot milk. Some substances are hot and some are cold. To know how hot or cold an object is, its temperature must be measured. A thermometer or temperature measuring device is used to measure temperature. In this activity, let us measure the temperature of hot and cold water and observe and record the changes in their temperature after a few minutes.",
+  "materials": [
+   "Two glasses",
+   "Thermometer",
+   "Hot water",
+   "Cold water",
+   "Paper and pen",
+   "Timer"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the materials",
+    "d": "Take two clean glasses, and mark one as A and the other as B. Pour hot water in glass A and cold water in glass B. Keep both glasses side by side on the table."
+   },
+   {
+    "t": "Measure the temperature of hot water",
+    "d": "Place the sensor of the thermometer in the water of glass A. Make sure it does not touch the bottom of the glass. After the temperature becomes steady, observe the reading shown by the thermometer and record it."
+   },
+   {
+    "t": "Measure the temperature of cold water",
+    "d": "Place the sensor of the thermometer in the water of glass B. Wait until the temperature becomes steady. Note and record the temperature shown by the thermometer. Compare the temperatures of both waters."
+   },
+   {
+    "t": "Observe the change in temperature",
+    "d": "Keep both glasses at the same place for about 5 minutes. Then measure the temperature of both waters again. Note the difference between the first and the second measurement."
+   },
+   {
+    "t": "Compare and classify",
+    "d": "Compare the temperatures you recorded. Observe whether the temperature of hot water has decreased and whether the temperature of cold water has increased. Write the result based on your observations."
+   },
+   {
+    "t": "Safety",
+    "d": "Do not use boiling water. Use only hot water prepared with the help of a teacher or an adult."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Water tested",
+    "Initial temperature (°C)",
+    "Temperature after 5 minutes (°C)"
+   ],
+   "rows": [
+    [
+     "3",
+     "Hot water",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Cold water",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Comparison of both waters",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "What instrument do you use to measure the temperature of hot water and cold water?",
+   "Which of the hot water and cold water has the higher temperature? Explain based on your measurement.",
+   "When hot water is kept as it is for a few minutes, what change is seen in its temperature?",
+   "When cold water taken out of the fridge is kept in a room, what change can occur in its temperature? Why?",
+   "Why is it important to measure the temperature of water, milk or the human body in daily life? Explain with an example."
+  ],
+  "tryit": "At home or at school, with the help of a teacher, take water kept in a room and measure its temperature and record it. After ten minutes, measure the temperature again. Compare both measurements, and observe the change that has occurred in the temperature. Record your observation and discuss it with your classmates.",
+  "outcomes": [
+   "Practical skill: Measure the temperature of hot and cold water using a thermometer.",
+   "Scientific understanding: Learn to record temperature in degrees Celsius (°C).",
+   "Observation and analysis: Compare and record the changes that occur in the temperature of water over time.",
+   "Connection to daily life: Understand the uses of devices that measure body temperature, drinking water and weather temperature."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अक्टूबर 2026",
+  "grade": "कक्षा 6",
+  "title": "ताप और उसका मापन",
+  "intro": "हम रोज़मर्रा के जीवन में गर्म पानी, ठंडा पानी, गर्म दूध जैसे कई पदार्थों का उपयोग करते हैं। कुछ पदार्थ गर्म होते हैं और कुछ ठंडे। कोई वस्तु कितनी गर्म या ठंडी है, यह जानने के लिए उसका तापमान मापना पड़ता है। तापमान मापने के लिए थर्मामीटर या तापमान मापक यंत्र का उपयोग किया जाता है। इस गतिविधि में गर्म और ठंडे पानी का तापमान मापकर कुछ मिनट बाद उनके तापमान में होने वाले बदलावों को देखें और दर्ज करें।",
+  "materials": [
+   "दो गिलास",
+   "थर्मामीटर",
+   "गर्म पानी",
+   "ठंडा पानी",
+   "कागज़ और पेन",
+   "टाइमर"
+  ],
+  "steps": [
+   {
+    "t": "सामग्री तैयार करें",
+    "d": "दो साफ़ गिलास लें, एक पर A और दूसरे पर B लिखें। गिलास A में गर्म पानी और गिलास B में ठंडा पानी डालें। दोनों गिलासों को मेज़ पर एक-दूसरे के पास रखें।"
+   },
+   {
+    "t": "गर्म पानी का तापमान मापें",
+    "d": "थर्मामीटर के संवेदक को गिलास A के पानी में रखें। ध्यान रखें कि वह गिलास की तली को न छुए। तापमान स्थिर होने के बाद थर्मामीटर द्वारा दिखाया गया पाठ्यांक देखें और दर्ज करें।"
+   },
+   {
+    "t": "ठंडे पानी का तापमान मापें",
+    "d": "थर्मामीटर के संवेदक को गिलास B के पानी में रखें। तापमान के स्थिर होने तक प्रतीक्षा करें। थर्मामीटर द्वारा दिखाया गया तापमान नोट करें और दर्ज करें। दोनों पानी के तापमानों की तुलना करें।"
+   },
+   {
+    "t": "तापमान में बदलाव देखें",
+    "d": "दोनों गिलासों को लगभग 5 मिनट तक उसी स्थान पर रखें। फिर दोनों पानी का तापमान दोबारा मापें। पहले और दूसरे मापन के बीच का अंतर नोट करें।"
+   },
+   {
+    "t": "तुलना करें और वर्गीकरण करें",
+    "d": "आपने जो तापमान दर्ज किए हैं उनकी तुलना करें। देखें कि क्या गर्म पानी का तापमान कम हुआ है और क्या ठंडे पानी का तापमान बढ़ा है। अपने निरीक्षणों के आधार पर परिणाम लिखें।"
+   },
+   {
+    "t": "सुरक्षा",
+    "d": "उबलते पानी का उपयोग न करें। केवल शिक्षक या बड़ों की सहायता से तैयार किया गया गुनगुना गर्म पानी ही उपयोग करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "जाँचा गया पानी",
+    "प्रारंभिक तापमान (°C)",
+    "5 मिनट बाद का तापमान (°C)"
+   ],
+   "rows": [
+    [
+     "3",
+     "गर्म पानी",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "ठंडा पानी",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "दोनों पानी की तुलना",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "गर्म पानी और ठंडे पानी का तापमान मापने के लिए आप किस उपकरण का उपयोग करते हैं?",
+   "गर्म पानी और ठंडे पानी में से किसका तापमान अधिक है? अपने मापन के आधार पर समझाइए।",
+   "गर्म पानी को कुछ मिनट ऐसे ही रखने पर उसके तापमान में क्या बदलाव दिखता है?",
+   "फ़्रिज से निकाले गए ठंडे पानी को कमरे में रखने पर उसके तापमान में क्या बदलाव हो सकता है? क्यों?",
+   "रोज़मर्रा के जीवन में पानी, दूध या मानव शरीर का तापमान मापना क्यों ज़रूरी है? उदाहरण सहित समझाइए।"
+  ],
+  "tryit": "घर पर या स्कूल में शिक्षक की सहायता से कमरे में रखा हुआ पानी लें, उसका तापमान मापकर दर्ज करें। दस मिनट बाद फिर से तापमान मापें। दोनों मापनों की तुलना करें और तापमान में हुए बदलाव को देखें। अपना निरीक्षण दर्ज करें और साथियों के साथ चर्चा करें।",
+  "outcomes": [
+   "प्रायोगिक कौशल: थर्मामीटर का उपयोग करके गर्म और ठंडे पानी का तापमान मापते हैं।",
+   "वैज्ञानिक समझ: तापमान को डिग्री सेल्सियस (°C) में दर्ज करना सीखते हैं।",
+   "निरीक्षण और विश्लेषण: समय बीतने के साथ पानी के तापमान में होने वाले बदलावों की तुलना करके उन्हें दर्ज करते हैं।",
+   "दैनिक जीवन से संबंध: शरीर के तापमान, पीने के पानी और मौसम के तापमान को मापने वाले उपकरणों के उपयोग को समझते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat14.webp",
+  "centers": [
+   9.3,
+   24.8,
+   41.4,
+   58.0,
+   74.7,
+   91.1
+  ],
+  "aspect": 8.277
+ }
+}

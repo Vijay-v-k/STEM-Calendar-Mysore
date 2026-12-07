@@ -1,0 +1,200 @@
+{
+ "page": 17,
+ "en": {
+  "month": "October 2026",
+  "grade": "Grade 8",
+  "title": "Nature of Matter - Metals, Compounds and Mixtures",
+  "intro": "Around us there are many substances such as salt, sugar, sand, iron and water. Some substances are metals and some are compounds. When two or more substances are mixed together, a mixture can be formed.\nIn this activity, students mix different substances in water and observe their dissolving properties. Then they learn to separate the substances in mixtures using methods such as filtration and evaporation. They apply the learned principles to everyday life problems.",
+  "materials": [
+   "Transparent cups",
+   "Water",
+   "Salt",
+   "Sugar",
+   "Sand",
+   "Iron nail",
+   "Spoon",
+   "Filter paper",
+   "Paper and pen"
+  ],
+  "steps": [
+   {
+    "t": "Identify the substances",
+    "d": "Observe salt, sugar, sand and iron nails separately. Record their colour, shape and other properties. Discuss whether every substance is the same in the same way or has different properties."
+   },
+   {
+    "t": "Mix in water",
+    "d": "Take an equal amount of water in separate cups. Put salt in one, sugar in another, sand in another, and an iron nail in another, and stir. Observe which substances dissolve and which remain separate."
+   },
+   {
+    "t": "Observe the properties of the mixtures",
+    "d": "Observe how salt and sugar form a solution when mixed in water. Examine whether the particles of sand are seen separately in the water and whether the iron nail remains a separate object without dissolving in water. Record your observations."
+   },
+   {
+    "t": "Use separation methods",
+    "d": "Filter the sand-water mixture through filter paper or a clean cloth. Observe whether the sand remains on the filter and the water drips down. Learn from the teacher's safe demonstration how salt can be obtained from salt solution by evaporation."
+   },
+   {
+    "t": "Compare and apply the results",
+    "d": "Compare the observations of all the substances. Note which substances dissolved in water and which did not, and by which methods they can be separated. Explain with scientific reasons what procedure should be followed to separate a mixture of salt and sand."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying Results",
+   "cols": [
+    "Sl. No.",
+    "Substance",
+    "Dissolves in water?",
+    "Observed result",
+    "Suitable method"
+   ],
+   "rows": [
+    [
+     "1",
+     "Salt",
+     "Yes",
+     "Forms a solution",
+     "Evaporation"
+    ],
+    [
+     "2",
+     "Sugar",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Sand",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Iron nail",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "What method will you use to get salt back from salty water? Why?",
+   "When sand mixed with water is filtered, the sand remains on the filter. What is the reason for this?",
+   "After salt dissolves in water it cannot be seen with the eye. Can we then say that the salt has been destroyed? Give a reason.",
+   "When cooking at home, is the property of dissolving in water alone enough to identify salt and sugar? Why?",
+   "What methods will you use to clean water mixed with mud? What could be the reasons for filtration alone not being enough?"
+  ],
+  "tryit": "Mix a little salt and sand together. Add water to this mixture and stir. Then separate the sand by filtration. With the help of the teacher, explain the method of getting salt back from the remaining salt solution.\nRecord your observations and answer this question: How can two substances in the same mixture be separated using their different properties?",
+  "outcomes": [
+   "They learn the basic difference between metals, compounds and mixtures.",
+   "They identify substances that dissolve and do not dissolve in water.",
+   "They learn the situations in which separation methods such as filtration and evaporation are used.",
+   "They plan a suitable method to separate mixtures.",
+   "They apply scientific knowledge to everyday life problems."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "अक्टूबर 2026",
+  "grade": "कक्षा 8",
+  "title": "पदार्थ का स्वभाव - धातुएँ, यौगिक और मिश्रण",
+  "intro": "हमारे आसपास नमक, चीनी, रेत, लोहा और पानी जैसे कई पदार्थ हैं। कुछ पदार्थ धातुएँ हैं और कुछ यौगिक हैं। दो या अधिक पदार्थों को मिलाने पर मिश्रण बन सकता है।\nइस गतिविधि में विद्यार्थी अलग-अलग पदार्थों को पानी में मिलाकर उनके घुलने के गुणों का अवलोकन करते हैं। फिर वे छानने और वाष्पीकरण जैसी विधियों से मिश्रण के पदार्थों को अलग करना सीखते हैं। सीखे हुए सिद्धांतों को वे रोज़मर्रा के जीवन की समस्याओं पर लागू करते हैं।",
+  "materials": [
+   "पारदर्शी कप",
+   "पानी",
+   "नमक",
+   "चीनी",
+   "रेत",
+   "लोहे की कील",
+   "चम्मच",
+   "फ़िल्टर पेपर",
+   "कागज़ और पेन"
+  ],
+  "steps": [
+   {
+    "t": "पदार्थों की पहचान करें",
+    "d": "नमक, चीनी, रेत और लोहे की कील को अलग-अलग देखें। उनका रंग, आकार और अन्य गुण दर्ज करें। चर्चा करें कि क्या सभी पदार्थ एक जैसे हैं या उनके गुण अलग-अलग हैं।"
+   },
+   {
+    "t": "पानी में मिलाएँ",
+    "d": "अलग-अलग कपों में बराबर मात्रा में पानी लें। एक में नमक, दूसरे में चीनी, तीसरे में रेत और चौथे में लोहे की कील डालकर हिलाएँ। देखें कि कौन-से पदार्थ घुलते हैं और कौन-से अलग रहते हैं।"
+   },
+   {
+    "t": "मिश्रणों के गुणों का अवलोकन करें",
+    "d": "देखें कि नमक और चीनी पानी में मिलाने पर कैसे विलयन बनाते हैं। जाँचें कि क्या रेत के कण पानी में अलग दिखते हैं और क्या लोहे की कील पानी में घुले बिना अलग वस्तु के रूप में बनी रहती है। अपने अवलोकन दर्ज करें।"
+   },
+   {
+    "t": "अलग करने की विधियों का उपयोग करें",
+    "d": "रेत और पानी के मिश्रण को फ़िल्टर पेपर या साफ़ कपड़े से छानें। देखें कि क्या रेत फ़िल्टर पर रह जाती है और पानी नीचे टपकता है। शिक्षक के सुरक्षित प्रदर्शन से सीखें कि नमक के विलयन से वाष्पीकरण द्वारा नमक कैसे वापस प्राप्त किया जा सकता है।"
+   },
+   {
+    "t": "परिणामों की तुलना करें और उन्हें लागू करें",
+    "d": "सभी पदार्थों के अवलोकनों की तुलना करें। नोट करें कि कौन-से पदार्थ पानी में घुले और कौन-से नहीं, और उन्हें किन विधियों से अलग किया जा सकता है। वैज्ञानिक कारणों के साथ समझाएँ कि नमक और रेत के मिश्रण को अलग करने के लिए कौन-सी प्रक्रिया अपनानी चाहिए।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "पदार्थ",
+    "क्या पानी में घुलता है?",
+    "देखा गया परिणाम",
+    "उपयुक्त विधि"
+   ],
+   "rows": [
+    [
+     "1",
+     "नमक",
+     "हाँ",
+     "विलयन बनता है",
+     "वाष्पीकरण"
+    ],
+    [
+     "2",
+     "चीनी",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "रेत",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "लोहे की कील",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "नमकीन पानी से नमक वापस पाने के लिए आप कौन-सी विधि अपनाएँगे? क्यों?",
+   "पानी में मिली रेत को छानने पर रेत फ़िल्टर पर रह जाती है। इसका कारण क्या है?",
+   "नमक पानी में घुलने के बाद आँख से दिखाई नहीं देता। तो क्या हम कह सकते हैं कि नमक नष्ट हो गया है? कारण दीजिए।",
+   "घर में खाना बनाते समय नमक और चीनी को पहचानने के लिए क्या केवल उनका पानी में घुलने का गुण पर्याप्त है? क्यों?",
+   "कीचड़ मिले पानी को साफ़ करने के लिए आप कौन-सी विधियाँ अपनाएँगे? केवल छानना पर्याप्त न होने के क्या कारण हो सकते हैं?"
+  ],
+  "tryit": "थोड़ा नमक और रेत एक साथ मिलाएँ। इस मिश्रण में पानी डालकर हिलाएँ। फिर छानकर रेत को अलग करें। शिक्षक की सहायता से बचे हुए नमक के विलयन से नमक वापस पाने की विधि समझाएँ।\nअपने अवलोकन दर्ज करें और इस प्रश्न का उत्तर दें: एक ही मिश्रण के दो पदार्थों को उनके अलग-अलग गुणों का उपयोग करके कैसे अलग किया जा सकता है?",
+  "outcomes": [
+   "वे धातुओं, यौगिकों और मिश्रणों के बीच का मूल अंतर जानते हैं।",
+   "वे पानी में घुलने वाले और न घुलने वाले पदार्थों की पहचान करते हैं।",
+   "वे जानते हैं कि छानने और वाष्पीकरण जैसी पृथक्करण विधियों का उपयोग किन स्थितियों में होता है।",
+   "वे मिश्रणों को अलग करने के लिए उपयुक्त विधि की योजना बनाते हैं।",
+   "वे वैज्ञानिक ज्ञान को रोज़मर्रा के जीवन की समस्याओं पर लागू करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्र पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "qr": [
+   "calendar/img/qr17_1.webp"
+  ]
+ }
+}

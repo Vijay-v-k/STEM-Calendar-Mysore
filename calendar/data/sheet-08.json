@@ -1,0 +1,184 @@
+{
+ "page": 8,
+ "en": {
+  "month": "September 2026",
+  "grade": "Grade 8",
+  "title": "Nature of Particles of Matter",
+  "intro": "In this activity, transparent bottles and thermocol balls (or small beads) are used to directly observe the arrangement of particles, the force of attraction between them, the empty space and the kinetic energy in the solid, liquid and gas states. Students make their own 3D models and understand, through the experiment, the differences in the spacing between particles and in their movement.",
+  "materials": [
+   "Plastic bottles",
+   "Thermocol balls",
+   "Marker",
+   "Scissors",
+   "Cello tape",
+   "Measuring scale"
+  ],
+  "steps": [
+   {
+    "t": "Preparing and labelling the bottles",
+    "d": "Clean three transparent bottles. Using a marker pen, write on them in order: Bottle 1 solid, Bottle 2 liquid, and Bottle 3 gas. Then measure half the height of the second bottle (the liquid model) with a scale and mark it with the marker."
+   },
+   {
+    "t": "Solid model",
+    "d": "First, fill the bottle with thermocol balls, pressing them down so that no empty space is left anywhere. Close the lid, and seal it tightly around the lid with cello tape."
+   },
+   {
+    "t": "Liquid model",
+    "d": "Fill the second bottle only up to the half-height line marked with the scale with thermocol balls (leaving enough room for the balls to roll over one another). Close the lid and fix it tightly with cello tape."
+   },
+   {
+    "t": "Gas model",
+    "d": "In the third bottle, put only 5 to 6 thermocol balls. So that the balls can move about freely, close the lid and seal it tightly with cello tape so that nothing comes out."
+   },
+   {
+    "t": "Testing vibration and motion",
+    "d": "Shake all three bottles with the same force, side to side. Observe in which bottle the particles move easily, in which they bounce against the walls, and in which they only vibrate in their own places, and record it in the observation table."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Bottle (state model)",
+    "Movement of particles when shaken",
+    "Intermolecular space",
+    "Force of attraction between particles"
+   ],
+   "rows": [
+    [
+     "1",
+     "Bottle 1 (solid state)",
+     "The particles do not move; they vibrate slightly in their fixed positions (Vibration).",
+     "Very minimum (no empty space).",
+     "Maximum force of attraction and a very tight bond."
+    ],
+    [
+     "2",
+     "Bottle 2 (liquid state)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Bottle 3 (gas state)",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "When an incense stick is lit in a corner of a room, its fragrance spreads to the whole room in a few moments. How would you support this phenomenon with the help of Bottle 3 (the gas model)?",
+   "When water is poured into a pot it takes the shape of the pot, but a stone does not change shape. What is the reason for this, based on the arrangement of particles in Bottle 1 and Bottle 2?",
+   "A syringe filled with stones cannot be pressed in, but a syringe filled with air can be pressed easily. How would you explain this based on the gaps between particles in this activity?",
+   "A cycle tube filled with full air may burst in hot sunshine. How would you relate the motion of the particles of Bottle 3 and the effect of temperature to this?",
+   "While building iron bridges, a small empty space (Expansion Gap) is left between two pillars. How would you relate the change in the vibration of the particles of a solid to this?"
+  ],
+  "tryit": "Take an empty glass jar at home and fill it with small marbles. Even after the marbles are completely filled, if a little water is poured in, does the water go inside? Observe how the particles of water occupy the space between the marbles, and write a note.",
+  "outcomes": [
+   "Practical skill: through 3D models, they directly demonstrate the structure of the particles of matter.",
+   "Analytical understanding: they analyse that the density of particles and the empty space determine the state of matter."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "सितंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "द्रव्य के कणों का स्वभाव",
+  "intro": "इस गतिविधि में पारदर्शी बोतलों और थर्माकोल की गेंदों (या छोटे मोतियों) का उपयोग करके ठोस, द्रव और गैस अवस्थाओं में कणों की व्यवस्था, उनके बीच आकर्षण बल, खाली स्थान और गतिज ऊर्जा को सीधे देखा जाता है। विद्यार्थी स्वयं 3D मॉडल बनाकर कणों के बीच की दूरी और उनकी गति में अंतर को प्रयोग के द्वारा समझते हैं।",
+  "materials": [
+   "प्लास्टिक की बोतलें",
+   "थर्माकोल की गेंदें",
+   "मार्कर",
+   "कैंची",
+   "सेलो टेप",
+   "मापने का स्केल"
+  ],
+  "steps": [
+   {
+    "t": "बोतलों की तैयारी और पहचान",
+    "d": "तीन पारदर्शी बोतलों को साफ़ करें। मार्कर पेन से उन पर क्रम से लिखें: बोतल 1 ठोस, बोतल 2 द्रव और बोतल 3 गैस। फिर दूसरी बोतल (द्रव मॉडल) की आधी ऊँचाई स्केल से मापकर मार्कर से निशान लगाएँ।"
+   },
+   {
+    "t": "ठोस मॉडल",
+    "d": "पहले बोतल में थर्माकोल की गेंदें दबा-दबाकर इस तरह भरें कि कहीं भी खाली जगह न बचे। ढक्कन बंद करें और ढक्कन के चारों ओर सेलो टेप से कसकर चिपका दें।"
+   },
+   {
+    "t": "द्रव मॉडल",
+    "d": "दूसरी बोतल में स्केल से लगाए गए आधी ऊँचाई के निशान तक ही थर्माकोल की गेंदें भरें (ताकि गेंदें एक-दूसरे के ऊपर लुढ़कने के लिए पर्याप्त जगह रहे)। ढक्कन बंद करें और सेलो टेप से कसकर चिपका दें।"
+   },
+   {
+    "t": "गैस मॉडल",
+    "d": "तीसरी बोतल में केवल 5 से 6 थर्माकोल की गेंदें डालें। ताकि गेंदें खुलकर घूम सकें, ढक्कन बंद करें और सेलो टेप से कसकर चिपका दें ताकि कुछ बाहर न निकले।"
+   },
+   {
+    "t": "कंपन और गति की जाँच",
+    "d": "तीनों बोतलों को एक ही बल से अगल-बगल हिलाएँ। देखें कि किस बोतल में कण आसानी से चलते हैं, किसमें दीवारों से टकराते हैं और किसमें केवल अपनी जगह पर ही कंपन करते हैं, और इसे अवलोकन तालिका में दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "बोतल (अवस्था मॉडल)",
+    "हिलाने पर कणों की गति",
+    "अंतरकण स्थान (Intermolecular Space)",
+    "कणों के बीच आकर्षण बल"
+   ],
+   "rows": [
+    [
+     "1",
+     "बोतल 1 (ठोस अवस्था)",
+     "कण चलते नहीं हैं, अपने निश्चित स्थान पर ही हल्का-सा कंपन करते हैं (Vibration)।",
+     "अत्यंत कम (खाली जगह नहीं)।",
+     "सबसे अधिक आकर्षण बल और बहुत मज़बूत बंधन।"
+    ],
+    [
+     "2",
+     "बोतल 2 (द्रव अवस्था)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "बोतल 3 (गैस अवस्था)",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "कमरे के कोने में अगरबत्ती जलाने पर उसकी सुगंध कुछ ही क्षणों में पूरे कमरे में फैल जाती है। इस घटना का समर्थन आप बोतल 3 (गैस मॉडल) की मदद से कैसे करेंगे?",
+   "पानी को बर्तन में डालने पर वह बर्तन का आकार ले लेता है, लेकिन पत्थर आकार नहीं बदलता। बोतल 1 और बोतल 2 के कणों की व्यवस्था के आधार पर इसका क्या कारण है?",
+   "पत्थरों से भरी सिरिंज को दबाया नहीं जा सकता, लेकिन हवा से भरी सिरिंज को आसानी से दबाया जा सकता है। इस गतिविधि में कणों के बीच की जगह के आधार पर आप इसे कैसे समझाएँगे?",
+   "पूरी हवा से भरी साइकिल की ट्यूब तेज़ धूप में फट सकती है। बोतल 3 के कणों की गति और तापमान के प्रभाव को आप इससे कैसे जोड़ेंगे?",
+   "लोहे के पुल बनाते समय दो खंभों के बीच छोटी खाली जगह (Expansion Gap) छोड़ी जाती है। ठोस के कणों के कंपन में बदलाव को आप इससे कैसे जोड़ेंगे?"
+  ],
+  "tryit": "घर में एक खाली काँच का जार लेकर उसमें छोटी गोलियाँ भरें। गोलियाँ पूरी तरह भर जाने के बाद भी यदि उसमें थोड़ा पानी डालें, तो क्या पानी अंदर जाता है? देखें कि पानी के कण गोलियों के बीच की जगह को कैसे घेर लेते हैं, और एक टिप्पणी लिखें।",
+  "outcomes": [
+   "प्रायोगिक कौशल: 3D मॉडल के माध्यम से द्रव्य के कणों की संरचना को प्रत्यक्ष रूप से प्रदर्शित करते हैं।",
+   "विश्लेषणात्मक समझ: कणों की सघनता और खाली स्थान ही पदार्थ की अवस्था तय करते हैं, इसका विश्लेषण करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat08.webp",
+  "centers": [
+   8.1,
+   24.4,
+   41.8,
+   58.2,
+   73.8,
+   90.4
+  ],
+  "aspect": 8.62,
+  "qr": [
+   "calendar/img/qr08_1.webp"
+  ]
+ }
+}

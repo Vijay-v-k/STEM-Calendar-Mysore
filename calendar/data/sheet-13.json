@@ -1,0 +1,196 @@
+{
+ "page": 13,
+ "en": {
+  "month": "September 2026",
+  "grade": "Grade 6",
+  "title": "Classifying waste as biodegradable and non-biodegradable",
+  "intro": "Disposing of waste properly is very important to keep the environment clean and safe. Some waste materials gradually decay in the soil with the help of microscopic organisms and turn into manure by mixing with the soil. Such materials are called biodegradable materials. Some other materials do not decay easily in the soil and remain in the environment for a long time. These are called non-biodegradable materials. Through this activity, let us classify different waste materials as biodegradable and non-biodegradable based on their ability to decompose.",
+  "materials": [
+   "Plastic container",
+   "Flower pot",
+   "Vegetable peels",
+   "Dry leaves",
+   "Plastic cover",
+   "Bottle cap",
+   "Piece of paper"
+  ],
+  "steps": [
+   {
+    "t": "Prepare the containers",
+    "d": "Take two small containers marked A and B, and fill both with equal amounts of soil with moisture. Keep both containers in the same kind of environment."
+   },
+   {
+    "t": "Put in the waste",
+    "d": "In container A, put vegetable peels, dry leaves and pieces of paper separately in the soil. In container B, put a plastic cover, a piece of a chocolate wrapper and a metal piece into the soil. Make sure each material is completely covered by soil."
+   },
+   {
+    "t": "Maintain moisture",
+    "d": "Sprinkle a little water on the soil of both containers when needed so that the soil does not dry out. Take care not to add too much water to the containers. Keep them like that for about two weeks, and observe the changes seen in the materials in between."
+   },
+   {
+    "t": "Observe",
+    "d": "After two weeks, take out the soil carefully and look at the buried materials. Note whether there is any change in their colour, shape and structure. Observe that some materials have decayed and mixed with the soil, while some remain almost as they were."
+   },
+   {
+    "t": "Classify",
+    "d": "Record your observations. Classify the materials that decay in the soil with the help of microscopic organisms and mix with the soil as biodegradable, and the materials that remain almost unchanged without decaying easily as non-biodegradable."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "Sl. No.",
+    "Waste material",
+    "Condition after 2 weeks",
+    "Classification"
+   ],
+   "rows": [
+    [
+     "1",
+     "Vegetable peels",
+     "Decays / changes",
+     "Biodegradable"
+    ],
+    [
+     "2",
+     "Plastic bag",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Paper scraps",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Chocolate cover",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Dry leaves",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Which waste materials started decaying quickly in the soil?",
+   "In which waste materials was no noticeable change seen?",
+   "Give two examples of biodegradable waste.",
+   "What effect can be caused on the environment by throwing non-biodegradable waste anywhere and everywhere?",
+   "Why is it important to separate waste into biodegradable and non-biodegradable at home?"
+  ],
+  "tryit": "Collect the dry leaves fallen in your school garden, put them in a small pit, cover them with soil and protect the moisture by sprinkling a little water. After about 3 weeks, open the pit and observe the changes that have occurred in the leaves. Observe how they gradually decay and turn into manure, and record your experience.",
+  "outcomes": [
+   "Identify biodegradable and non-biodegradable waste and classify them correctly.",
+   "Understand the method of making compost manure from waste.",
+   "Develop the responsibility to reduce, reuse and keep the environment clean.",
+   "Observe how waste materials decompose in the soil and record their changes."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "सितंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "जैविक रूप से अपघटित होने वाले और न होने वाले कचरे का वर्गीकरण",
+  "intro": "पर्यावरण को स्वच्छ और सुरक्षित रखने के लिए कचरे का सही ढंग से निपटान करना बहुत ज़रूरी है। कुछ कचरे की वस्तुएँ मिट्टी में सूक्ष्म जीवों की सहायता से धीरे-धीरे सड़कर मिट्टी में मिल जाती हैं और खाद में बदल जाती हैं। ऐसी वस्तुओं को जैविक रूप से अपघटित होने वाली (जैव-अपघटनीय) वस्तुएँ कहते हैं। कुछ अन्य वस्तुएँ मिट्टी में आसानी से नहीं सड़तीं और लंबे समय तक पर्यावरण में बनी रहती हैं। इन्हें जैव-अपघटनीय न होने वाली वस्तुएँ कहते हैं। इस गतिविधि के द्वारा विभिन्न कचरे की वस्तुओं को उनके अपघटित होने की क्षमता के आधार पर जैव-अपघटनीय और जैव-अपघटनीय न होने वाली वस्तुओं में वर्गीकृत करें।",
+  "materials": [
+   "प्लास्टिक का डिब्बा",
+   "फूलों का गमला",
+   "सब्ज़ियों के छिलके",
+   "सूखे पत्ते",
+   "प्लास्टिक की थैली",
+   "बोतल का ढक्कन",
+   "कागज़ का टुकड़ा"
+  ],
+  "steps": [
+   {
+    "t": "बर्तन तैयार करें",
+    "d": "A और B चिह्नित दो छोटे बर्तन लें और दोनों में बराबर मात्रा में नमी वाली मिट्टी भरें। दोनों बर्तनों को एक जैसे वातावरण में रखें।"
+   },
+   {
+    "t": "कचरा डालें",
+    "d": "बर्तन A की मिट्टी में सब्ज़ियों के छिलके, सूखे पत्ते और कागज़ के टुकड़े अलग-अलग डालें। बर्तन B की मिट्टी में प्लास्टिक की थैली, चॉकलेट के रैपर का टुकड़ा और धातु का टुकड़ा डालें। सुनिश्चित करें कि हर वस्तु मिट्टी से पूरी तरह ढकी हो।"
+   },
+   {
+    "t": "नमी बनाए रखें",
+    "d": "ज़रूरत पड़ने पर दोनों बर्तनों की मिट्टी पर थोड़ा पानी छिड़कें ताकि मिट्टी सूख न जाए। ध्यान रखें कि बर्तनों में बहुत ज़्यादा पानी न पड़े। उन्हें लगभग दो सप्ताह तक ऐसे ही रखें और बीच-बीच में वस्तुओं में दिखने वाले बदलावों को देखें।"
+   },
+   {
+    "t": "निरीक्षण करें",
+    "d": "दो सप्ताह के बाद मिट्टी को सावधानी से निकालकर दबाई गई वस्तुओं को देखें। उनके रंग, आकार और बनावट में कोई बदलाव हुआ या नहीं, यह देखें। ध्यान दें कि कुछ वस्तुएँ सड़कर मिट्टी में मिल गई हैं, जबकि कुछ लगभग वैसी ही बनी हुई हैं।"
+   },
+   {
+    "t": "वर्गीकरण करें",
+    "d": "अपने निरीक्षण दर्ज करें। जो वस्तुएँ मिट्टी में सूक्ष्म जीवों की सहायता से सड़कर मिट्टी में मिल जाती हैं उन्हें जैव-अपघटनीय और जो आसानी से न सड़कर लगभग वैसी ही रहती हैं उन्हें जैव-अपघटनीय न होने वाली वस्तुओं में वर्गीकृत करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "कचरे की वस्तु",
+    "2 सप्ताह बाद की स्थिति",
+    "वर्गीकरण"
+   ],
+   "rows": [
+    [
+     "1",
+     "सब्ज़ियों के छिलके",
+     "सड़ते हैं / बदलाव होता है",
+     "जैव-अपघटनीय"
+    ],
+    [
+     "2",
+     "प्लास्टिक की थैली",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "कागज़ के टुकड़े",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "चॉकलेट का रैपर",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "सूखे पत्ते",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "कौन-सी कचरे की वस्तुएँ मिट्टी में जल्दी सड़ने लगीं?",
+   "किन कचरे की वस्तुओं में कोई ध्यान देने योग्य बदलाव नहीं दिखा?",
+   "जैव-अपघटनीय कचरे के दो उदाहरण दीजिए।",
+   "जैव-अपघटनीय न होने वाले कचरे को जहाँ-तहाँ फेंकने से पर्यावरण पर क्या प्रभाव पड़ सकता है?",
+   "घर में कचरे को जैव-अपघटनीय और जैव-अपघटनीय न होने वाले में अलग-अलग करना क्यों ज़रूरी है?"
+  ],
+  "tryit": "अपने स्कूल के बगीचे में गिरे हुए सूखे पत्तों को इकट्ठा करें, उन्हें एक छोटे गड्ढे में डालकर मिट्टी से ढक दें और थोड़ा पानी छिड़ककर नमी बनाए रखें। लगभग 3 सप्ताह बाद गड्ढे को खोलकर पत्तों में हुए बदलावों को देखें। देखें कि वे कैसे धीरे-धीरे सड़कर खाद में बदल जाते हैं और अपना अनुभव दर्ज करें।",
+  "outcomes": [
+   "जैव-अपघटनीय और जैव-अपघटनीय न होने वाले कचरे को पहचानकर सही ढंग से वर्गीकृत करते हैं।",
+   "कचरे से कंपोस्ट खाद बनाने की विधि को समझते हैं।",
+   "कचरा कम करने, दोबारा उपयोग करने और पर्यावरण को स्वच्छ रखने की ज़िम्मेदारी विकसित करते हैं।",
+   "देखते हैं कि कचरे की वस्तुएँ मिट्टी में कैसे अपघटित होती हैं और उनके बदलावों को दर्ज करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "qr": [
+   "calendar/img/qr13_1.webp"
+  ]
+ }
+}

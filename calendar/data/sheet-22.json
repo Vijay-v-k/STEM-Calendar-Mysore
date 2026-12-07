@@ -1,0 +1,162 @@
+{
+ "page": 22,
+ "en": {
+  "month": "November 2026",
+  "grade": "Grade 8",
+  "title": "Nature of matter: Metals, compounds and mixtures",
+  "intro": "Many things we see around us are not pure substances but mixtures of different substances. For example, black sketch pen ink looks like a single colour, but it may be a mixture of several colours. The different components in a mixture can be separated by a scientific method called Chromatography. In this activity, we will use the paper chromatography method to separate and observe the different colours present in black ink.",
+  "materials": [
+   "Filter paper",
+   "Black sketch pen",
+   "Transparent glass tumbler",
+   "Water",
+   "Pencil",
+   "Thread"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the paper",
+    "d": "Take a strip of filter paper. About 2 cm above its bottom edge, make a thick dot with the black sketch pen. Mark the dot clearly and take care that the paper does not get torn."
+   },
+   {
+    "t": "Attaching the paper",
+    "d": "Tie the top end of the filter paper to the pencil and hang it vertically in the glass tumbler. Make sure the paper hangs straight and that the bottom of the paper just touches the bottom of the tumbler."
+   },
+   {
+    "t": "Touching the water",
+    "d": "Pour water about 1 cm deep into the tumbler. The bottom edge of the paper should just touch the water. Take care that the ink dot does not sink in the water."
+   },
+   {
+    "t": "Movement of water",
+    "d": "Observe the water rising up the filter paper by capillary action. See the water carrying the ink along as it moves up. Observe the ink colour particles moving upward along with the water as it rises."
+   },
+   {
+    "t": "Separation of colours",
+    "d": "Observe the different colours in the ink separating and appearing as different bands on the paper, as the water moves up. Compare the position, colour and distance travelled by each coloured band and record your observations."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying the results",
+   "cols": [
+    "Sl. No.",
+    "Ink tested",
+    "How the water moved",
+    "Colours observed on the filter paper",
+    "Scientific conclusion"
+   ],
+   "rows": [
+    [
+     "1",
+     "Black sketch pen ink",
+     "The colours separated as the water moved upward",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "If the ink dot of the sketch pen is directly dipped in the water, will the colours separate properly in this experiment? Why?",
+   "For what purpose is the chromatography method used by scientists and in crime investigation (Forensic Science)?",
+   "What is the basic difference between an element, a compound and a mixture?",
+   "What is the difference between the dissolving of sugar in water and the mixing of sand and water?",
+   "What methods will you use to separate a mixture of salt and sand? Explain the suitable steps."
+  ],
+  "tryit": "At home, take a little sand and salt and make a mixture in a container. Add a little water to this mixture and stir well. Observe that the salt dissolves in the water and the sand does not dissolve but remains. Then filter the liquid with the help of filter paper or a clean cloth. The sand remains in the filter paper. Under the supervision of a teacher or a guardian, heat the filtered salt water and let the water evaporate. Observe that the salt remains in the container.",
+  "outcomes": [
+   "Students understand the difference between pure substances and mixtures.",
+   "Students learn about the chromatography method and its uses.",
+   "Students understand the principle of separating the different components in a mixture.",
+   "Students observe water rising up the paper by capillary action.",
+   "Students develop observation, comparison and analysis skills through the experiment."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "नवंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "द्रव्य का स्वभाव: धातुएँ, यौगिक और मिश्रण",
+  "intro": "हमारे आसपास दिखने वाली कई वस्तुएँ शुद्ध पदार्थ नहीं होतीं, बल्कि अलग-अलग पदार्थों का मिश्रण होती हैं। उदाहरण के लिए, काले स्केच पेन की स्याही देखने में एक ही रंग की लगती है, परंतु उसमें कई रंगों का मिश्रण हो सकता है। क्रोमैटोग्राफी (Chromatography) नामक वैज्ञानिक विधि से मिश्रण के अलग-अलग घटकों को अलग किया जा सकता है। इस गतिविधि में हम कागज़ क्रोमैटोग्राफी विधि से काली स्याही में मौजूद अलग-अलग रंगों को अलग करके देखेंगे।",
+  "materials": [
+   "फ़िल्टर पेपर",
+   "काला स्केच पेन",
+   "पारदर्शी काँच का गिलास",
+   "पानी",
+   "पेंसिल",
+   "धागा"
+  ],
+  "steps": [
+   {
+    "t": "कागज़ की तैयारी",
+    "d": "फ़िल्टर पेपर की एक पट्टी लें। उसके निचले किनारे से लगभग 2 सेमी ऊपर काले स्केच पेन से एक गाढ़ी बिंदी लगाएँ। बिंदी साफ़ दिखाई दे, इस तरह निशान लगाएँ और ध्यान रखें कि कागज़ फटे नहीं।"
+   },
+   {
+    "t": "कागज़ को जोड़ना",
+    "d": "फ़िल्टर पेपर के ऊपरी सिरे को पेंसिल से बाँधकर गिलास में सीधा लटका दें। ध्यान रखें कि कागज़ सीधा लटके और उसका निचला भाग गिलास की तली को बस छूता रहे।"
+   },
+   {
+    "t": "पानी का स्पर्श",
+    "d": "गिलास में लगभग 1 सेमी ऊँचाई तक पानी डालें। कागज़ का निचला किनारा बस पानी को छूता रहे। ध्यान रखें कि स्याही की बिंदी पानी में डूबे नहीं।"
+   },
+   {
+    "t": "पानी की गति",
+    "d": "केशनलिका क्रिया (Capillary Action) से पानी को फ़िल्टर पेपर में ऊपर चढ़ते हुए देखें। देखें कि पानी स्याही को अपने साथ ले जाता है। पानी के ऊपर चढ़ने पर स्याही के रंगीन कण उसके साथ ऊपर की ओर चलते हुए देखें।"
+   },
+   {
+    "t": "रंगों का अलग होना",
+    "d": "जैसे-जैसे पानी ऊपर चढ़ता है, स्याही के अलग-अलग रंग अलग होकर कागज़ पर अलग-अलग पट्टियों के रूप में दिखाई देते हैं, इसे देखें। हर रंगीन पट्टी का स्थान, रंग और तय की गई दूरी की तुलना करके अपने अवलोकन दर्ज करें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "परखी गई स्याही",
+    "पानी की गति कैसी रही",
+    "फ़िल्टर पेपर पर दिखे रंग",
+    "वैज्ञानिक निष्कर्ष"
+   ],
+   "rows": [
+    [
+     "1",
+     "काले स्केच पेन की स्याही",
+     "पानी के ऊपर चढ़ने के साथ रंग अलग हो गए",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "यदि स्केच पेन की स्याही की बिंदी को सीधे पानी में डुबो दिया जाए, तो क्या इस प्रयोग में रंग ठीक से अलग होंगे? क्यों?",
+   "वैज्ञानिक और अपराध जाँच (फ़ॉरेंसिक विज्ञान) में क्रोमैटोग्राफी विधि का उपयोग किस उद्देश्य से किया जाता है?",
+   "तत्व (Element), यौगिक (Compound) और मिश्रण (Mixture) में मूल अंतर क्या है?",
+   "चीनी का पानी में घुलना और रेत का पानी में मिलना, इन दोनों में क्या अंतर है?",
+   "नमक और रेत के मिश्रण को अलग करने के लिए आप कौन-सी विधियाँ अपनाएँगे? उचित चरणों का वर्णन करें।"
+  ],
+  "tryit": "घर में थोड़ी रेत और नमक लेकर एक बर्तन में मिश्रण बनाएँ। इस मिश्रण में थोड़ा पानी मिलाकर अच्छी तरह घोलें। देखें कि नमक पानी में घुल जाता है और रेत नहीं घुलती, बची रहती है। फिर फ़िल्टर पेपर या साफ़ कपड़े की मदद से घोल को छान लें। रेत फ़िल्टर पेपर में रह जाती है। शिक्षक या अभिभावक की देखरेख में छने हुए नमक के पानी को गर्म करें और पानी को भाप बनकर उड़ने दें। देखें कि बर्तन में नमक बचा रहता है।",
+  "outcomes": [
+   "विद्यार्थी शुद्ध पदार्थों और मिश्रणों के बीच का अंतर समझते हैं।",
+   "विद्यार्थी क्रोमैटोग्राफी विधि और उसके उपयोगों को जानते हैं।",
+   "विद्यार्थी मिश्रण के विभिन्न घटकों को अलग करने का सिद्धांत समझते हैं।",
+   "विद्यार्थी केशनलिका क्रिया से पानी को कागज़ पर ऊपर चढ़ते हुए देखते हैं।",
+   "विद्यार्थी प्रयोग द्वारा अवलोकन, तुलना और विश्लेषण के कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat22.webp",
+  "centers": [
+   6.0,
+   28.2,
+   43.2,
+   61.1,
+   75.4,
+   91.9
+  ],
+  "aspect": 8.401,
+  "qr": [
+   "calendar/img/qr22_1.webp"
+  ]
+ }
+}

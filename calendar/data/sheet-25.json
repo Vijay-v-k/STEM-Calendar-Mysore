@@ -1,0 +1,177 @@
+{
+ "page": 25,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 6",
+  "title": "Effect of temperature on seed germination",
+  "intro": "We have learned in lessons that water and air are necessary for a seed to germinate. But does the temperature of the surroundings affect seed germination? Do seeds germinate at the same speed in winter and in summer? In this activity, green gram or fenugreek seeds are kept in a cold (chilled), normal room temperature and warm environment, to investigate how temperature determines the rate of seed germination.",
+  "materials": [
+   "Pulses (seeds)",
+   "Three small plastic cups",
+   "Tissue paper",
+   "Water",
+   "Ice cubes"
+  ],
+  "steps": [
+   {
+    "t": "Soaking the seeds",
+    "d": "Take 30 green gram seeds and soak them in water at normal temperature for about 4 hours. This makes the seed coat soft. After soaking, drain off the excess water. Select only the healthy seeds that are ready to germinate."
+   },
+   {
+    "t": "Preparing the moist base",
+    "d": "Place the same amount of tissue paper at the bottom of the three cups. Add the same amount (1 spoon) of water to each and moisten the tissue. The tissue should be moist but the water should not be so much that it floods. This way the seeds get the required moisture, and air also reaches them directly."
+   },
+   {
+    "t": "Placing the seeds",
+    "d": "Place 10 soaked seeds on the damp tissue in each cup. Write 1, 2 and 3 on the cups. Spread the seeds evenly over the tissue without piling them one on top of another. Make sure each cup has the same number of seeds."
+   },
+   {
+    "t": "Keeping them at different temperatures",
+    "d": "Keep cup 1 in a cold place (such as the school or home refrigerator or a vessel of cold water). Keep cup 2 at normal room temperature. Keep cup 3 in a warm place. Make sure that the three cups have the same amount of moisture and that only the temperature is different."
+   },
+   {
+    "t": "Daily observation and counting",
+    "d": "Observe the cups every day for 3 days continuously and see that the tissue does not dry up. Record in the table how many seeds in each cup have germinated and the length of the sprout (in mm). Sprinkle water only as much as needed. Observe at the same time every day and write it in your notebook."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "Identifying the results",
+   "cols": [
+    "Sl. No.",
+    "Component: cup number and environment",
+    "Total seeds",
+    "Number of seeds germinated (after 48 hours)",
+    "Percentage of germination (%)"
+   ],
+   "rows": [
+    [
+     "1",
+     "Cup 1 - Cold (chilled) environment",
+     "10",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Cup 2 - Normal room temperature",
+     "10",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Cup 3 - Warm environment",
+     "10",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "In which cup did the seeds germinate the fastest and in the largest number?",
+   "What is the reason why the seeds of cup 1, kept in the cold (chilled) environment, germinated slowly or did not germinate?",
+   "If the seeds are kept in boiling hot water, will they germinate? Why?",
+   "Why do farmers store grains and seeds in cool and dry places?",
+   "What mathematical formula did you use to find the percentage of germination?"
+  ],
+  "tryit": "At home, tie 10 chickpea or fenugreek seeds in a wet cloth and keep them at normal temperature, and keep another 10 seeds in the fridge. After 3 days, take both out, measure the length of the sprouts and compare. Then take the seeds that were in the fridge out and keep them at normal temperature, and observe and record whether they germinate.",
+  "outcomes": [
+   "Students understand that for a seed to germinate, a suitable temperature is necessary along with water and air.",
+   "Students learn that very low temperatures slow down life activities.",
+   "Students develop the mathematical skill of calculating the number of germinated seeds as a percentage (%).",
+   "Students understand the importance of temperature control in agriculture and food storage."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 6",
+  "title": "बीज के अंकुरण पर तापमान का प्रभाव",
+  "intro": "हमने पाठों में पढ़ा है कि बीज के अंकुरण के लिए पानी और हवा आवश्यक हैं। परंतु क्या आसपास के तापमान का बीज के अंकुरण पर प्रभाव पड़ता है? क्या सर्दी और गर्मी में बीज एक ही गति से अंकुरित होते हैं? इस गतिविधि में मूँग या मेथी के बीजों को ठंडे (शीतल), सामान्य कमरे के तापमान और गर्म वातावरण में रखकर यह जाँचा जाता है कि तापमान बीज के अंकुरण की दर को कैसे निर्धारित करता है।",
+  "materials": [
+   "दालें (बीज)",
+   "तीन छोटे प्लास्टिक के कप",
+   "टिशू पेपर",
+   "पानी",
+   "बर्फ़ के टुकड़े"
+  ],
+  "steps": [
+   {
+    "t": "बीजों को भिगोना",
+    "d": "30 मूँग के दाने लें और उन्हें सामान्य तापमान के पानी में लगभग 4 घंटे भिगो दें। इससे बीज का छिलका नरम हो जाता है। भिगोने के बाद अतिरिक्त पानी निकाल दें। अंकुरण के लिए तैयार केवल स्वस्थ दानों को ही चुनें।"
+   },
+   {
+    "t": "नम आधार तैयार करना",
+    "d": "तीनों कपों की तली में बराबर मात्रा में टिशू पेपर रखें। हर कप में बराबर मात्रा (1 चम्मच) पानी डालकर टिशू को नम करें। टिशू नम होना चाहिए, परंतु इतना पानी न हो कि वह डूब जाए। इस तरह बीजों को आवश्यक नमी मिलती है और हवा भी सीधे उन तक पहुँचती है।"
+   },
+   {
+    "t": "बीजों को रखना",
+    "d": "हर कप में नम टिशू के ऊपर 10-10 भीगे हुए दाने रखें। कपों पर 1, 2 और 3 लिखें। दानों को एक के ऊपर एक ढेर न लगाकर टिशू पर बराबर फैलाकर रखें। सुनिश्चित करें कि हर कप में दानों की संख्या बराबर हो।"
+   },
+   {
+    "t": "अलग-अलग तापमान पर रखना",
+    "d": "कप 1 को ठंडी जगह पर रखें (जैसे स्कूल या घर का फ़्रिज या ठंडे पानी का बर्तन)। कप 2 को सामान्य कमरे के तापमान पर रखें। कप 3 को गर्म जगह पर रखें। सुनिश्चित करें कि तीनों कपों में नमी बराबर हो और केवल तापमान अलग हो।"
+   },
+   {
+    "t": "प्रतिदिन अवलोकन और गिनती",
+    "d": "लगातार 3 दिन तक हर दिन कपों को देखें और ध्यान रखें कि टिशू सूखे नहीं। हर कप में कितने दाने अंकुरित हुए और अंकुर की लंबाई (मि.मी. में) कितनी है, यह तालिका में दर्ज करें। केवल आवश्यकता भर पानी छिड़कें। हर दिन एक ही समय पर अवलोकन करें और अपनी कॉपी में लिखें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "परिणामों की पहचान",
+   "cols": [
+    "क्र.सं.",
+    "घटक: कप संख्या और वातावरण",
+    "कुल बीज",
+    "अंकुरित बीजों की संख्या (48 घंटे बाद)",
+    "अंकुरण का प्रतिशत (%)"
+   ],
+   "rows": [
+    [
+     "1",
+     "कप 1 - ठंडा (शीतल) वातावरण",
+     "10",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "कप 2 - सामान्य कमरे का तापमान",
+     "10",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "कप 3 - गर्म वातावरण",
+     "10",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "किस कप के बीज सबसे तेज़ी से और सबसे अधिक संख्या में अंकुरित हुए?",
+   "ठंडे (शीतल) वातावरण में रखे कप 1 के बीज धीरे अंकुरित हुए या अंकुरित नहीं हुए, इसका क्या कारण है?",
+   "यदि बीजों को उबलते गर्म पानी में रखा जाए, तो क्या वे अंकुरित होंगे? क्यों?",
+   "किसान अनाज और बीजों को ठंडी और सूखी जगह पर क्यों रखते हैं?",
+   "अंकुरण का प्रतिशत ज्ञात करने के लिए आपने किस गणितीय सूत्र का उपयोग किया?"
+  ],
+  "tryit": "घर में ही 10 चने या मेथी के दाने गीले कपड़े में बाँधकर सामान्य तापमान पर रखें और अन्य 10 दाने फ़्रिज में रखें। 3 दिन बाद दोनों को बाहर निकालकर अंकुर की लंबाई मापें और तुलना करें। फिर फ़्रिज में रखे दानों को बाहर निकालकर सामान्य तापमान पर रखें और देखें कि वे अंकुरित होते हैं या नहीं, और दर्ज करें।",
+  "outcomes": [
+   "विद्यार्थी समझते हैं कि बीज के अंकुरण के लिए पानी और हवा के साथ उपयुक्त तापमान भी आवश्यक है।",
+   "विद्यार्थी जानते हैं कि बहुत कम तापमान जीवों की गतिविधियों को धीमा कर देता है।",
+   "विद्यार्थी अंकुरित बीजों की संख्या को प्रतिशत (%) में निकालने का गणितीय कौशल विकसित करते हैं।",
+   "विद्यार्थी कृषि और खाद्य संरक्षण में तापमान नियंत्रण का महत्व समझते हैं।"
+  ],
+  "resourcesNote": "वीडियो संसाधन देखने के लिए मूल पत्रक पर दिए गए QR कोड स्कैन करें।"
+ },
+ "assets": {
+  "qr": [
+   "calendar/img/qr25_1.webp",
+   "calendar/img/qr25_2.webp"
+  ]
+ }
+}

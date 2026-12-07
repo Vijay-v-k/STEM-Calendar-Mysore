@@ -1,0 +1,189 @@
+{
+ "page": 28,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 8",
+  "title": "Elements, compounds and mixtures",
+  "intro": "Compounds have properties different from those of their constituent elements, and when two compounds combine, new compounds are formed. In this activity, two household compounds, baking soda (sodium bicarbonate) and vinegar (acetic acid), are reacted to produce carbon dioxide (CO₂) gas. The aim is to test the properties of this gas: since it is heavier than air, it is poured over a burning candle to put out the flame.",
+  "materials": [
+   "Transparent glass jar",
+   "Candle and matchbox",
+   "Baking soda",
+   "Vinegar",
+   "Balloon",
+   "Measuring spoons"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the compounds",
+    "d": "Take a clean, white jar and put 2 spoons of baking soda in it. Look carefully to make sure the jar is completely dry. Tap lightly so that the baking soda spreads evenly at the bottom."
+   },
+   {
+    "t": "Preparing the candle",
+    "d": "Light a small candle or tea light and stand it safely on a table or inside another small container. Make sure there is no wind, the candle is in a safe place, and note that the candle's flame burns steadily and upright."
+   },
+   {
+    "t": "Chemical reaction",
+    "d": "Slowly pour 50 ml of vinegar into the jar containing baking soda. Immediately observe the bubbles that form, and touch the outside of the jar with your hand to feel the temperature. Observe the sound produced and the movement of the gas bubbles."
+   },
+   {
+    "t": "Pouring the gas",
+    "d": "Before the bubbles stop, tilt the jar carefully so that the liquid does not spill out and only the gas pours over the flame of the candle (only the gas is poured, not the liquid). Hold the mouth of the jar with the edge of a cloth and prevent the liquid from falling down."
+   },
+   {
+    "t": "Observing the flame",
+    "d": "Observe the change in the flame of the candle. Then repeat the experiment changing the amounts of vinegar and baking soda and record it. Note the time taken for the flame to go out."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "S.No.",
+    "Amount used in experiment (baking soda + vinegar)",
+    "Observation of the reaction",
+    "Feeling when touching the jar (hot / cold)",
+    "What happened to the candle flame?"
+   ],
+   "rows": [
+    [
+     "1",
+     "1 + 25 ml",
+     "Bubbles formed",
+     "Slightly cold",
+     ""
+    ],
+    [
+     "2",
+     "2 + 50 ml",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "When a balloon is fitted (optional)",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "Which gas was released in the bubbles formed when baking soda and vinegar were mixed?",
+   "Even though the liquid was not poured out of the jar, why did the candle go out?",
+   "How does this experiment prove that 'CO₂ gas is heavier than air'?",
+   "Is the action between baking soda and vinegar a mixture or a chemical combination reaction? Why?",
+   "How do fire extinguishers used to put out fires in large buildings use this principle?"
+  ],
+  "tryit": "Students fit a balloon filled with baking soda over the mouth of a bottle and let the baking soda fall into the vinegar in the bottle, and thus prepare and show at home a model in which the balloon inflates automatically.",
+  "outcomes": [
+   "Students learn that when substances react chemically, new substances with properties different from the original substances are formed.",
+   "They learn by testing themselves the physical properties of carbon dioxide (CO2) gas (heavier than air and not helping burning).",
+   "In chemical changes, they feel the endothermic change (absorption of heat) by touch.",
+   "They understand the basic science behind fire-extinguisher technology."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 8",
+  "title": "तत्व, यौगिक और मिश्रण",
+  "intro": "यौगिकों के गुण उनके घटक तत्वों से भिन्न होते हैं और दो यौगिकों के मिलने से नए यौगिक बनते हैं। इस गतिविधि में रसोई में मौजूद दो यौगिकों, बेकिंग सोडा (सोडियम बाइकार्बोनेट) और सिरका (एसिटिक अम्ल), की अभिक्रिया कराकर कार्बन डाइऑक्साइड (CO₂) गैस बनाई जाती है। यह गैस हवा से भारी होती है, इसलिए इसे जलती हुई मोमबत्ती पर उँडेलकर लौ बुझाते हुए गैस के गुण की जाँच करना इसका उद्देश्य है।",
+  "materials": [
+   "पारदर्शी काँच का जार",
+   "मोमबत्ती और माचिस",
+   "बेकिंग सोडा",
+   "सिरका",
+   "गुब्बारा",
+   "नापने के चम्मच"
+  ],
+  "steps": [
+   {
+    "t": "यौगिकों की तैयारी",
+    "d": "एक साफ़ सफ़ेद जार लेकर उसमें 2 चम्मच बेकिंग सोडा डालें। जार पूरी तरह सूखा है, यह ध्यान से देख लें। बेकिंग सोडा तली में समान रूप से फैल जाए, इसके लिए जार को हल्के से थपथपाएँ।"
+   },
+   {
+    "t": "मोमबत्ती की तैयारी",
+    "d": "एक छोटी मोमबत्ती या टी-लाइट जलाकर मेज़ पर या दूसरे छोटे बर्तन के अंदर सुरक्षित रूप से खड़ी करें। देख लें कि हवा न चल रही हो, मोमबत्ती सुरक्षित जगह पर हो, और ध्यान दें कि मोमबत्ती की लौ स्थिर और सीधी जल रही है।"
+   },
+   {
+    "t": "रासायनिक अभिक्रिया",
+    "d": "बेकिंग सोडा वाले जार में धीरे-धीरे 50 ml सिरका डालें। तुरंत बनने वाले बुलबुलों को देखें और हाथ से जार की बाहरी सतह छूकर तापमान महसूस करें। उत्पन्न होने वाली आवाज़ और गैस के बुलबुलों की गति को भी देखें।"
+   },
+   {
+    "t": "गैस उँडेलना",
+    "d": "बुलबुले रुकने से पहले जार को सावधानी से झुकाएँ ताकि द्रव बाहर न गिरे और केवल गैस मोमबत्ती की लौ पर उँडेली जाए (केवल गैस उँडेली जाए, द्रव नहीं)। जार के मुँह को कपड़े के किनारे से पकड़ें और द्रव को नीचे गिरने से रोकें।"
+   },
+   {
+    "t": "लौ का अवलोकन",
+    "d": "मोमबत्ती की लौ में होने वाले बदलाव को देखें। फिर सिरके और बेकिंग सोडा की मात्रा बदलकर प्रयोग दोहराएँ और दर्ज करें। लौ बुझने में लगा समय देखकर लिखें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "प्रयोग की मात्रा (बेकिंग सोडा + सिरका)",
+    "अभिक्रिया का अवलोकन",
+    "जार छूने पर अनुभव (गर्म / ठंडा)",
+    "मोमबत्ती की लौ का क्या हुआ?"
+   ],
+   "rows": [
+    [
+     "1",
+     "1 + 25 ml",
+     "बुलबुले बने",
+     "थोड़ा ठंडा लगा",
+     ""
+    ],
+    [
+     "2",
+     "2 + 50 ml",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "गुब्बारा लगाकर मापने पर (वैकल्पिक)",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "बेकिंग सोडा और सिरका मिलाने पर बने बुलबुलों में कौन-सी गैस निकली?",
+   "जार से द्रव न उँडेलने पर भी मोमबत्ती क्यों बुझ गई?",
+   "यह प्रयोग 'CO₂ गैस हवा से भारी है' इसे कैसे सिद्ध करता है?",
+   "बेकिंग सोडा और सिरके के बीच की क्रिया मिश्रण है या रासायनिक संयोग की अभिक्रिया? क्यों?",
+   "बड़ी इमारतों में लगी आग बुझाने वाले अग्निशामक यंत्रों (Fire Extinguisher) में इस सिद्धांत का उपयोग कैसे होता है?"
+  ],
+  "tryit": "विद्यार्थी बोतल के मुँह पर बेकिंग सोडा से भरा गुब्बारा लगाकर, बेकिंग सोडा को बोतल में रखे सिरके में गिरने देते हैं, और इस तरह घर पर गुब्बारे के अपने-आप फूलने वाला मॉडल बनाकर दिखाते हैं।",
+  "outcomes": [
+   "विद्यार्थी जानते हैं कि पदार्थ रासायनिक अभिक्रिया करें तो मूल पदार्थों से भिन्न गुणों वाले नए पदार्थ बनते हैं।",
+   "वे कार्बन डाइऑक्साइड (CO2) गैस के भौतिक गुणों (हवा से भारी और दहन में सहायक नहीं) को स्वयं परखकर सीखते हैं।",
+   "वे रासायनिक परिवर्तनों में ऊष्मा सोखने वाले (Endothermic) परिवर्तन को स्पर्श से अनुभव करते हैं।",
+   "वे अग्निशामक तकनीक के पीछे के मूलभूत विज्ञान को समझते हैं।"
+  ],
+  "resourcesNote": "मूल पत्रक पर दिए गए QR कोड स्कैन करके वीडियो संसाधन देखें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat28.webp",
+  "centers": [
+   9.1,
+   29.1,
+   47.4,
+   64.1,
+   76.1,
+   91.1
+  ],
+  "aspect": 8.205,
+  "qr": [
+   "calendar/img/qr28_1.webp",
+   "calendar/img/qr28_2.webp"
+  ]
+ }
+}

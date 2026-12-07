@@ -1,0 +1,184 @@
+{
+ "page": 27,
+ "en": {
+  "month": "December 2026",
+  "grade": "Grade 7",
+  "title": "Potato osmosis - How do roots absorb water?",
+  "intro": "How do plant roots absorb water from the soil? Without any pump or motor, water moves from the soil into the cells of the root! This is due to a process called 'Osmosis'. Water moves through a semi-permeable membrane from the place with more water (or a less concentrated solution) to the place with less water (or a more concentrated solution). In this activity, a raw potato is used as an 'Osmometer' to study the movement of water.",
+  "materials": [
+   "Potato",
+   "Sugar",
+   "Water",
+   "Transparent bowl",
+   "Spoon",
+   "Toothpick",
+   "Scale (ruler)"
+  ],
+  "steps": [
+   {
+    "t": "Preparing the potato cup",
+    "d": "Take a large potato, peel it, and make it stand upright in a bowl by cutting the base flat. Scoop out a small hole (like a cup) from the top with a spoon. (Take care that the base does not become thin.)"
+   },
+   {
+    "t": "Filling the sugar solution",
+    "d": "Dissolve 3 spoons of sugar in 2 spoons of water to make a thick sugar solution. Fill the hole of the potato about half full with this solution. Stir well until the sugar dissolves completely."
+   },
+   {
+    "t": "Marking the initial level",
+    "d": "Note the initial level of the sugar solution inside the potato hole. Insert a toothpick into the solution, push it in, and mark the level. After removing the toothpick, check that it is exactly at the level of the solution."
+   },
+   {
+    "t": "Keeping in a water bowl",
+    "d": "Pour pure water into the transparent bowl, up to a level lower than half the height of the potato (below the level of the sugar solution). Keep the potato in it. Make sure the outside water does not spill straight into the hole of the potato."
+   },
+   {
+    "t": "Measuring the change in solution level",
+    "d": "Leave it undisturbed for 2 to 3 hours. Then measure with a scale and record (in mm) how much the level of the solution in the potato hole has risen above the toothpick mark. Observe and write down the change in level every hour."
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "S.No.",
+    "Time",
+    "Level of solution in the potato hole (compared with the toothpick)",
+    "Water level outside in the bowl"
+   ],
+   "rows": [
+    [
+     "1",
+     "0 hours (start)",
+     "Equal to the toothpick mark level",
+     "Initial level"
+    ],
+    [
+     "2",
+     "After 1 hour",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "After 3 hours",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "What is the reason for the level of the sugar solution in the potato hole to rise?",
+   "What process causes water to move from the bowl into the potato hole through the potato wall?",
+   "What would have happened if pure water had been put inside the potato and a thick sugar solution in the outer bowl?",
+   "If this experiment is done with a boiled potato, will the water rise? Why?",
+   "How is this experiment related to the way plant roots absorb water from the soil?"
+  ],
+  "tryit": "At home, take 10 raisins and soak them overnight in a small bowl of pure water. In the morning, observe how the raisins have swollen. Then put those swollen raisins in thick salt water for 3 hours and record what happens to them.",
+  "outcomes": [
+   "Students understand that through osmosis, water moves from a lower concentration to a higher concentration.",
+   "They learn that living plant cells work like a semi-permeable membrane.",
+   "They understand, through an experimental model, the natural principle by which roots absorb water from the soil.",
+   "They develop the skill of measuring tiny rises in a liquid level in millimetres (mm)."
+  ],
+  "resourcesNote": "Scan the QR codes on the original sheet to watch the video resources."
+ },
+ "hi": {
+  "month": "दिसंबर 2026",
+  "grade": "कक्षा 7",
+  "title": "आलू का परासरण - जड़ें पानी कैसे सोखती हैं?",
+  "intro": "मिट्टी में मौजूद पानी को पौधे की जड़ें कैसे सोखती हैं? किसी पंप या मोटर के बिना भी पानी मिट्टी से जड़ की कोशिकाओं के अंदर पहुँच जाता है! इसका कारण 'परासरण' (Osmosis) नामक प्रक्रिया है। पानी अर्ध-पारगम्य झिल्ली के माध्यम से अधिक पानी वाली जगह (या कम सांद्रता वाले विलयन) से कम पानी वाली जगह (या अधिक सांद्रता वाले विलयन) की ओर बहता है। इस गतिविधि में कच्चे आलू को 'परासरण मापक' (Osmometer) की तरह इस्तेमाल करके पानी की गति का अध्ययन किया जाता है।",
+  "materials": [
+   "आलू",
+   "चीनी",
+   "पानी",
+   "पारदर्शी कटोरा",
+   "चम्मच",
+   "टूथपिक",
+   "स्केल (पटरी)"
+  ],
+  "steps": [
+   {
+    "t": "आलू का कप तैयार करना",
+    "d": "एक बड़ा आलू लेकर उसका छिलका उतारें और तली को समतल काटकर उसे कटोरे में सीधा खड़ा करें। ऊपर से चम्मच से खुरचकर एक छोटा गड्ढा (कप जैसा) बनाएँ। (ध्यान रखें कि तली पतली न हो जाए।)"
+   },
+   {
+    "t": "चीनी का घोल भरना",
+    "d": "2 चम्मच पानी में 3 चम्मच चीनी घोलकर गाढ़ा चीनी का घोल बनाएँ। इस घोल से आलू के गड्ढे को लगभग आधा भर दें। चीनी के पूरी तरह घुलने तक अच्छी तरह मिलाएँ।"
+   },
+   {
+    "t": "शुरुआती स्तर चिह्नित करना",
+    "d": "आलू के गड्ढे के अंदर चीनी के घोल का शुरुआती स्तर नोट करें। घोल में एक टूथपिक डालें, उसे घुसाकर स्तर पर निशान लगाएँ। टूथपिक निकालने के बाद देखें कि निशान घोल के स्तर पर ही है।"
+   },
+   {
+    "t": "पानी के कटोरे में रखना",
+    "d": "पारदर्शी कटोरे में शुद्ध पानी डालें, आलू की आधी ऊँचाई से कम स्तर तक (चीनी के घोल के स्तर से नीचे)। उसमें आलू को रखें। ध्यान रखें कि बाहर का पानी सीधे आलू के गड्ढे में न छलके।"
+   },
+   {
+    "t": "घोल के स्तर में बदलाव मापना",
+    "d": "2 से 3 घंटे बिना हिलाए रखें। फिर स्केल से मापकर (मिमी में) दर्ज करें कि आलू के गड्ढे में घोल का स्तर टूथपिक के निशान से कितना ऊपर चढ़ा। हर घंटे स्तर में आए बदलाव को देखकर लिखें।"
+   }
+  ],
+  "results": [],
+  "table": {
+   "title": "",
+   "cols": [
+    "क्र.सं.",
+    "समय",
+    "आलू के गड्ढे में घोल का स्तर (टूथपिक की तुलना में)",
+    "कटोरे में बाहर के पानी का स्तर"
+   ],
+   "rows": [
+    [
+     "1",
+     "0 घंटे (शुरुआत)",
+     "टूथपिक के निशान के स्तर के बराबर",
+     "शुरुआती स्तर"
+    ],
+    [
+     "2",
+     "1 घंटे बाद",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "3 घंटे बाद",
+     "",
+     ""
+    ]
+   ]
+  },
+  "questions": [
+   "आलू के गड्ढे में चीनी के घोल का स्तर ऊपर चढ़ने का क्या कारण है?",
+   "कटोरे से आलू की दीवार के पार पानी अंदर जाने का कारण कौन-सी प्रक्रिया है?",
+   "यदि आलू के अंदर शुद्ध पानी और बाहर के कटोरे में गाढ़ा चीनी का घोल रखा जाता तो क्या होता?",
+   "यदि यही प्रयोग उबले हुए आलू से किया जाए तो क्या पानी ऊपर चढ़ेगा? क्यों?",
+   "यह प्रयोग पौधे की जड़ों द्वारा मिट्टी से पानी सोखने की क्रिया से कैसे संबंधित है?"
+  ],
+  "tryit": "घर पर 10 किशमिश लेकर एक छोटे कटोरे में शुद्ध पानी में रात भर भिगो दें। सुबह उठकर देखें कि किशमिश कैसे फूल गई हैं। फिर उन फूली हुई किशमिशों को गाढ़े नमक के पानी में 3 घंटे रखकर देखें कि उनके साथ क्या होता है, और उसे दर्ज करें।",
+  "outcomes": [
+   "विद्यार्थी समझते हैं कि परासरण (Osmosis) प्रक्रिया द्वारा पानी कम सांद्रता से अधिक सांद्रता की ओर बहता है।",
+   "वे सीखते हैं कि जीवित पादप कोशिकाएँ अर्ध-पारगम्य झिल्ली (Semi-permeable membrane) की तरह काम करती हैं।",
+   "वे जड़ों द्वारा मिट्टी से पानी सोखने के प्राकृतिक सिद्धांत को प्रायोगिक मॉडल के माध्यम से समझते हैं।",
+   "वे द्रव के स्तर में सूक्ष्म वृद्धि को मिलीमीटर (mm) में मापने का कौशल विकसित करते हैं।"
+  ],
+  "resourcesNote": "मूल पत्रक पर दिए गए QR कोड स्कैन करके वीडियो संसाधन देखें।"
+ },
+ "assets": {
+  "mat": "calendar/img/mat27.webp",
+  "centers": [
+   8.3,
+   25.2,
+   38.5,
+   51.4,
+   67.3,
+   80.5,
+   94.9
+  ],
+  "aspect": 8.017,
+  "qr": [
+   "calendar/img/qr27_1.webp",
+   "calendar/img/qr27_2.webp"
+  ]
+ }
+}
