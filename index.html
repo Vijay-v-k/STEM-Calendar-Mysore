@@ -32,6 +32,9 @@ a{color:inherit}
 .brandbtn img{height:48px;width:48px;flex:none}
 .brandbtn b{display:block;font-size:20px;font-weight:900;color:var(--navy);line-height:1.15}
 .brandbtn small{display:block;font-size:12px;font-weight:700;color:var(--ink-2)}
+.mlogo{height:40px;width:auto;flex:none}
+.dlgrp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.dlgrp>span{font-weight:800;font-size:13px;color:var(--ink-2)}
 .pill{border:2px solid var(--navy);background:var(--surface);color:var(--navy);border-radius:999px;padding:5px 14px;font-weight:800;display:inline-flex;gap:6px;align-items:center;text-decoration:none}
 .pill:hover{background:var(--navy);color:var(--on-navy)}
 .pill svg,.btn svg{width:18px;height:18px;flex:none}
@@ -181,6 +184,7 @@ footer{padding-block:18px;color:var(--ink-2);font-size:13px;text-align:center}
 <header class="top">
   <div class="wrap">
     <button class="brandbtn" type="button" id="logo" aria-label="Home"><img src="diet-logo.png" alt="DIET Mysore"><span><b data-i="app">STEM ಚಟುವಟಿಕೆ · ಮೈಸೂರು</b><small data-i="tag">DIET Mysore · Grade-wise STEM calendar</small></span></button>
+    <img class="mlogo" src="mantra-logo.png" alt="Mantra4Change">
     <button class="pill" type="button" id="homeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span class="lbl" data-i="home">Home</span></button>
     <div class="lang" role="group" aria-label="Language" id="lang"><button type="button" data-lang="en">EN</button><button type="button" data-lang="kn">ಕನ್ನಡ</button><button type="button" data-lang="hi">हिंदी</button></div>
   </div>
@@ -2971,7 +2975,7 @@ function renderGrade(){
      '<div class="poster"><img id="poster" src="'+img(cs.p)+'" alt="'+esc(topicName(cs))+'"></div><p class="note">'+esc(t("zoom"))+' · '+esc(t("kn"))+'</p>')+'</div>';
     window.__tr=tr;
   }
-  $("#app").innerHTML='<div class="wrap gv"><div class="gbar"><div class="gsw" id="gsw" role="group" aria-label="'+esc(t("grade"))+'">'+[6,7,8].map(function(x){return '<button type="button" data-g="'+x+'" aria-pressed="'+(x===g)+'">'+esc(t("grade"))+' '+x+'</button>'}).join("")+'</div><a class="btn yel" href="calendar/grade'+g+'-calendar.pdf" download>'+ICON.dl+esc(t("dlGrade"))+'</a></div>'+
+  $("#app").innerHTML='<div class="wrap gv"><div class="gbar"><div class="gsw" id="gsw" role="group" aria-label="'+esc(t("grade"))+'">'+[6,7,8].map(function(x){return '<button type="button" data-g="'+x+'" aria-pressed="'+(x===g)+'">'+esc(t("grade"))+' '+x+'</button>'}).join("")+'</div><div class="dlgrp"><span>'+esc(t("dlGrade"))+'</span><a class="btn yel" href="calendar/grade'+g+'-calendar-kn.pdf" download>'+ICON.dl+'ಕನ್ನಡ</a><a class="btn yel" href="calendar/grade'+g+'-calendar-en.pdf" download>'+ICON.dl+'English</a><a class="btn yel" href="calendar/grade'+g+'-calendar-hi.pdf" download>'+ICON.dl+'हिंदी</a></div></div>'+
    '<div class="split"><section class="card"><div class="mtabs" id="mtabs">'+tabs+'</div>'+left+'</section><section class="card simp" id="simp"></section></div></div>';
   $("#mtabs").addEventListener("click",function(e){const b=e.target.closest("button");if(!b)return;month=+b.dataset.m;const l=sheetsFor(g,month);if(l.length){page=l[0].p;simId=l[0].sim||null;setHash()}renderGrade()});
   const ch=$("#chips");if(ch)ch.addEventListener("click",function(e){const b=e.target.closest(".chip");if(!b)return;page=+b.dataset.p;const s=currentSheet();simId=s.sim||null;setHash();renderGrade()});
